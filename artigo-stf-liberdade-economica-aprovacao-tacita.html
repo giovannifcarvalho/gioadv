@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--
+        MODELO DE ARTIGO
+        1. Duplique este arquivo e renomeie (ex.: artigo-novo-titulo.html): só letras minúsculas,
+           números e hífens, sem acentos nem espaços. O endereço público fica sem ".html"
+           (ex.: https://giovannidecarvalho.adv.br/artigo-novo-titulo).
+        2. Troque, aqui no <head>: o título (assunto principal no começo, até ~55 caracteres antes
+           do " | Giovanni de Carvalho"), a descrição (até ~155 caracteres) e, nas linhas canonical
+           e og:url, "artigo-modelo" pelo nome do novo arquivo, sem ".html".
+           Troque também o og:image pelo endereço da capa do artigo.
+        3. Troque, no <main>: categoria, título, capa, texto e a chamada final (passos 3 a 6 abaixo).
+        4. Adicione o artigo em artigos.json, com:
+             "title"    o mesmo título do <h1>
+             "category" a categoria que aparece acima do título
+             "tema"     um dos temas já usados (ex.: "Contratos", "Tributário", "LGPD e IA"),
+                        que alimenta o filtro do blog; um tema novo vira um botão novo sozinho
+             "date"     a data de publicação, no formato AAAA-MM-DD
+             "atualizado" (opcional) a data da última revisão do conteúdo, no mesmo formato
+             "image"    "/assets/capas/nome-do-artigo.png"
+             "link"     "/nome-do-artigo" (sem ".html")
+        O GitHub faz o resto sozinho depois do envio: autor e datas no topo, trilha de navegação,
+        dados estruturados, card no blog e na home, versão WebP da capa, sitemap e versões dos
+        arquivos. Os trechos entre <!-- nome:inicio --> e <!-- nome:fim --> são gerados: não edite.
+        Cabeçalho, rodapé, menu, cores, fontes e Google Analytics vêm de assets/ e NÃO
+        precisam ser copiados para o artigo.
+    -->
+    <title>Aprovação tácita: o STF e a Lei de Liberdade Econômica | Giovanni de Carvalho</title>
+    <meta name="description" content="O STF manteve a aprovação tácita e a dispensa de licença para baixo risco. Veja como o prazo conta, o que fica de fora e o que a startup deve guardar.">
+    <link rel="canonical" href="https://giovannidecarvalho.adv.br/artigo-stf-liberdade-economica-aprovacao-tacita">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Giovanni de Carvalho - Advocacia Empresarial">
+    <meta property="og:title" content="Aprovação tácita: o que a decisão do STF sobre a Lei de Liberdade Econômica muda para startups">
+    <meta property="og:description" content="O STF manteve a aprovação tácita e a dispensa de licença para baixo risco. Veja como o prazo conta, o que fica de fora e o que a startup deve guardar.">
+    <meta property="og:url" content="https://giovannidecarvalho.adv.br/artigo-stf-liberdade-economica-aprovacao-tacita">
+    <meta property="og:image" content="https://giovannidecarvalho.adv.br/assets/capas/artigo-stf-liberdade-economica-aprovacao-tacita.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <script src="/assets/head.js?v=32011f5990"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é aprovação tácita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É a regra do art. 3º, IX, da Lei 13.874/2019: se o órgão público não decide no prazo informado um pedido de licença, autorização ou alvará, o silêncio vale como aprovação, salvo nos casos vedados em lei."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que o STF decidiu na ADI 6.528?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Em 2 de dezembro de 2026, por 6 votos a 3, o Plenário manteve as regras da Lei de Liberdade Econômica sobre dispensa de licença para baixo risco, aprovação tácita e limite a compensações abusivas. O relator ressaltou que a dispensa não alcança o licenciamento ambiental e que a fiscalização posterior continua."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A aprovação tácita vale para registro de marca no INPI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A própria lei exclui a concessão de registro de marca e as questões tributárias, e o Decreto 10.178/2019 exclui o registro de propriedade intelectual em geral."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quando começa a contar o prazo para a aprovação tácita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No plano federal, o prazo começa quando o pedido tem todos os elementos necessários à instrução (Decreto 10.178/2019, art. 12). Pode ser suspenso uma vez para complemento."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Atividade de baixo risco pode ser fiscalizada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. A lei dispensa a licença prévia, mas prevê fiscalização posterior, de ofício ou por denúncia (art. 3º, § 2º)."
+      }
+    }
+  ]
+}
+    </script>
+    <!-- dados-estruturados-artigo:inicio -->
+    <!-- dados-estruturados-artigo:fim -->
+    <!-- trilha-schema:inicio -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://giovannidecarvalho.adv.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://giovannidecarvalho.adv.br/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Título do artigo",
+          "item": "https://giovannidecarvalho.adv.br/artigo-modelo"
+        }
+      ]
+    }
+    </script>
+    <!-- trilha-schema:fim -->
+</head>
+<body class="bg-white text-gray-800" data-page="article">
+    <script src="/assets/site.js?v=cb26e86390"></script>
+
+    <main>
+        <article class="py-20">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <!-- PASSO 3: Altere a categoria e o título (autor e datas são gerados a partir de artigos.json) -->
+                <!-- trilha:inicio -->
+                <nav class="trilha" aria-label="Você está em">
+                <ol>
+                    <li><a href="/">Início</a></li>
+                    <li><a href="/blog">Blog</a></li>
+                    <li><span aria-current="page">Título do artigo</span></li>
+                </ol>
+                </nav>
+                <!-- trilha:fim -->
+                <p class="text-sm text-gray-500 mb-2">REGULAÇÃO · STARTUPS E TECNOLOGIA</p>
+                <h1 class="text-4xl md:text-6xl font-bold text-brand-green leading-tight mb-4">Aprovação tácita: o que a decisão do STF sobre a Lei de Liberdade Econômica muda para startups</h1>
+                <!-- autor:inicio -->
+                <div class="artigo-autor">
+                    <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
+                    <div>
+                        <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-01-01">1º de janeiro de 2026</time></p>
+                    </div>
+                </div>
+                <!-- autor:fim -->
+                <img src="/assets/capas/artigo-stf-liberdade-economica-aprovacao-tacita.png?v=0" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Regulação · Startups e Tecnologia, título “O silêncio que vale como aprovação.” e referência STF, ADI 6.528 · Lei 13.874/2019, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600">
+                <div class="article-content text-lg text-gray-800">
+                    <p>Em 2 de dezembro de 2026, o Plenário do Supremo Tribunal Federal julgou improcedente a ADI 6.528 e manteve três regras da Lei de Liberdade Econômica (Lei 13.874/2019): a dispensa de licença para atividade de baixo risco, a <strong>aprovação tácita</strong> quando o poder público não responde no prazo e o limite às compensações cobradas em estudos de impacto urbanístico. O placar foi de 6 a 3, com o voto do relator, ministro Cristiano Zanin.</p>
+
+                    <p>A cobertura tratou o caso como disputa ambiental, e o pedido do PSB era mesmo sobre isso. Mas, para quem abre e opera uma empresa de tecnologia, o recado é outro. A regra de que o silêncio do governo vale como "sim" saiu do julgamento mais firme. E quase nenhuma startup sabe usá-la.</p>
+
+                    <h2>O que o STF decidiu sobre a Lei de Liberdade Econômica</h2>
+                    <p>A ação foi proposta pelo PSB em 2020. O partido dizia que as regras enfraqueciam o controle ambiental e os direitos de povos indígenas, quilombolas e comunidades tradicionais. A maioria rejeitou o pedido: acompanharam o relator os ministros André Mendonça, Nunes Marques, Alexandre de Moraes, Luiz Fux e Dias Toffoli. Ficaram vencidos Cármen Lúcia, Flávio Dino e Edson Fachin.</p>
+                    <p>Segundo a notícia publicada pelo próprio STF, o relator deixou três limites claros:</p>
+                    <ul>
+                        <li><strong>Baixo risco:</strong> a dispensa vale só para atividade de baixo risco, que continua sujeita à fiscalização depois de começar a funcionar. E não alcança o licenciamento ambiental.</li>
+                        <li><strong>Aprovação tácita:</strong> a lei já veda a licença ambiental automática. Fora disso, o silêncio no prazo produz aprovação.</li>
+                        <li><strong>Compensações:</strong> a regra não acaba com a compensação nem com o estudo de impacto. Ela barra exigências abusivas, sem relação com os efeitos reais do empreendimento.</li>
+                    </ul>
+                    <p>Decisão de mérito em ação direta tem eficácia contra todos e efeito vinculante para o Judiciário e a administração pública, nos três níveis (Constituição, art. 102, § 2º). O acórdão ainda não foi publicado.</p>
+
+                    <h2>Como funciona a aprovação tácita na prática</h2>
+                    <p>A regra está no art. 3º, inciso IX, da Lei 13.874/2019. Quando você pede um ato público de liberação (licença, autorização, alvará, inscrição, registro, sob qualquer nome), o órgão precisa informar um prazo para decidir. Passado o prazo sem resposta, o silêncio importa aprovação tácita "para todos os efeitos".</p>
+                    <p>No plano federal, o Decreto 10.178/2019 detalha o mecanismo:</p>
+                    <ul>
+                        <li>o prazo máximo, como regra, é de 60 dias (art. 11);</li>
+                        <li>ele só começa a correr quando o pedido tem todos os elementos necessários à instrução (art. 12);</li>
+                        <li>o órgão pode suspender o prazo uma vez para pedir complemento, e precisa dizer com clareza o que falta (art. 13);</li>
+                        <li>a partir do primeiro dia útil seguinte ao fim do prazo, você pode pedir um documento que comprova a liberação, e ele não indica que a aprovação foi tácita (art. 14).</li>
+                    </ul>
+                    <p>Estados e municípios têm regras próprias sobre prazos e classificação de risco. O decreto federal não vale automaticamente para a prefeitura onde fica seu escritório.</p>
+
+                    <h2>Quem é afetado: startups, escritórios e operações físicas</h2>
+                    <p>A maior parte das startups de software se enquadra em atividades de baixo risco, sem alvará prévio. Mas o tema chega a elas por outros caminhos:</p>
+                    <ul>
+                        <li>startups de hardware, biotecnologia ou alimentos, que dependem de laboratório, cozinha ou galpão;</li>
+                        <li>empresas que pedem autorizações e cadastros a órgãos federais para lançar produto;</li>
+                        <li>operações com loja, ponto de retirada ou centro de distribuição;</li>
+                        <li>qualquer empresa que vai passar por <a href="/glossario#due-diligence">due diligence</a> e precisa provar que funciona regularmente.</li>
+                    </ul>
+
+                    <h2>O ângulo que quase ninguém está olhando</h2>
+                    <h3>1. O relógio só anda com o pedido completo</h3>
+                    <p>O detalhe que decide tudo está no art. 12 do decreto: o prazo conta da apresentação de todos os elementos necessários. Pedido incompleto não gera silêncio que vale. Ele gera uma exigência, e o prazo fica suspenso.</p>
+                    <p class="opiniao"><strong>Minha leitura:</strong> a aprovação tácita premia quem protocola bem. Se a startup trata o pedido como formulário qualquer, entrega um documento faltando e depois discute se o prazo correu, perde a única vantagem que a regra oferece. O protocolo completo, com comprovante de data, é o ativo.</p>
+
+                    <h3>2. Marca e tributo ficam de fora</h3>
+                    <p>O § 6º do art. 3º exclui da aprovação tácita as questões tributárias de qualquer espécie e a concessão de registro de marca. O decreto federal vai além e exclui o registro de propriedade intelectual em geral (art. 10, § 3º). Também ficam de fora pedidos que gerem compromisso financeiro para o poder público.</p>
+                    <p>Ou seja: a demora do INPI não registra a sua marca. Quem conta com o silêncio para isso está contando com uma regra que não existe. O caminho continua sendo o que explicamos no guia de <a href="/artigo-registro-de-marca">registro de marca no INPI</a>: pedir cedo e acompanhar o processo.</p>
+
+                    <h3>3. Baixo risco não é "sem regra"</h3>
+                    <p>A dispensa do inciso I depende de três condições. A atividade precisa ser classificada como de baixo risco, por ato do Executivo federal ou, na falta dele, por resolução do Comitê para Gestão da Redesim (CGSIM), com regras próprias de estados e municípios (art. 3º, § 1º). O imóvel precisa ser próprio ou de terceiros que consentem com o uso. E a fiscalização vem depois, de ofício ou por denúncia (art. 3º, § 2º).</p>
+                    <p>Na prática, quem define o risco é o código de atividade (CNAE) que está no seu contrato social. Um CNAE escolhido às pressas pode tirar a empresa do baixo risco ou colocá-la nele sem que a operação real se encaixe.</p>
+                    <p class="opiniao"><strong>Na prática:</strong> o "consentimento do terceiro" pesa para quem opera em coworking, imóvel alugado ou endereço de sócio. Vale ter no contrato de locação ou de uso uma autorização clara para a atividade exercida. É o tipo de ponto que um <a href="/artigo-evtl-viabilidade-tecnica-e-legal">estudo de viabilidade técnica e legal</a> verifica antes de você assinar o aluguel.</p>
+
+                    <h3>4. O documento que não diz que foi tácito</h3>
+                    <p>O art. 14 do decreto garante um documento de liberação que não revela a natureza tácita da decisão. Parece burocracia, mas resolve um problema real: em rodada de investimento ou venda da empresa, o investidor pede prova de que a operação é regular. "O órgão não respondeu" não é prova. O documento é.</p>
+                    <p class="opiniao"><strong>Minha leitura:</strong> depois do julgamento, a discussão deixa de ser se a aprovação tácita vale e passa a ser se você consegue provar que ela aconteceu. Quem guarda protocolo, data de instrução completa e o documento do art. 14 tem uma liberação. Quem não guarda tem uma história para contar.</p>
+
+                    <h2>O que revisar na sua operação agora</h2>
+                    <ul class="checklist">
+                        <li>Confira se os CNAEs do contrato social batem com o que a empresa faz e qual nível de risco cada um recebe no seu município.</li>
+                        <li>Liste os pedidos de liberação em aberto, com data de protocolo, data em que a instrução ficou completa e prazo informado pelo órgão.</li>
+                        <li>Peça o documento de liberação do art. 14 nos pedidos federais cujo prazo já venceu sem resposta.</li>
+                        <li>Revise contratos de locação, coworking e cessão de espaço para garantir autorização expressa ao uso do imóvel.</li>
+                        <li>Organize essas provas no data room antes da próxima rodada, e não durante.</li>
+                    </ul>
+                    <p>Para ver esse ponto junto com o resto da casa, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a organizar as prioridades.</p>
+
+                    <h2>Perguntas frequentes</h2>
+                    <h3>O que é aprovação tácita?</h3>
+                    <p>É a regra do art. 3º, IX, da Lei 13.874/2019: se o órgão público não decide no prazo informado um pedido de licença, autorização ou alvará, o silêncio vale como aprovação, salvo nos casos vedados em lei.</p>
+                    <h3>O que o STF decidiu na ADI 6.528?</h3>
+                    <p>Em 2 de dezembro de 2026, por 6 votos a 3, o Plenário manteve as regras da Lei de Liberdade Econômica sobre dispensa de licença para baixo risco, aprovação tácita e limite a compensações abusivas. O relator ressaltou que a dispensa não alcança o licenciamento ambiental e que a fiscalização posterior continua.</p>
+                    <h3>A aprovação tácita vale para registro de marca no INPI?</h3>
+                    <p>Não. A própria lei exclui a concessão de registro de marca e as questões tributárias, e o Decreto 10.178/2019 exclui o registro de propriedade intelectual em geral.</p>
+                    <h3>Quando começa a contar o prazo para a aprovação tácita?</h3>
+                    <p>No plano federal, o prazo começa quando o pedido tem todos os elementos necessários à instrução (Decreto 10.178/2019, art. 12). Pode ser suspenso uma vez para complemento.</p>
+                    <h3>Atividade de baixo risco pode ser fiscalizada?</h3>
+                    <p>Sim. A lei dispensa a licença prévia, mas prevê fiscalização posterior, de ofício ou por denúncia (art. 3º, § 2º).</p>
+
+                    <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
+
+                    <h2>Fontes</h2>
+                    <ul class="fontes">
+                        <li>STF, <a href="https://noticias.stf.jus.br/postsnoticias/stf-valida-regras-da-lei-de-liberdade-economica-para-atividades-de-baixo-risco/" target="_blank" rel="noopener noreferrer">STF valida regras da Lei de Liberdade Econômica para atividades de baixo risco</a>, 02/12/2026.</li>
+                        <li>STF, <a href="https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-2-2/" target="_blank" rel="noopener noreferrer">Confira a pauta do STF desta quarta-feira (2)</a>, 02/12/2026.</li>
+                        <li>Conjur, <a href="https://conjur.com.br/2026-dez-02/stf-valida-dispensa-de-alvara-ambiental-para-atividade-economica-de-baixo-risco/" target="_blank" rel="noopener noreferrer">STF rejeita ação contra regras da Lei de Liberdade Econômica</a>, 02/12/2026.</li>
+                        <li>Planalto, <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm" target="_blank" rel="noopener noreferrer">Lei nº 13.874/2019 (Lei de Liberdade Econômica)</a>, 20/09/2019.</li>
+                        <li>Câmara dos Deputados, <a href="https://www2.camara.leg.br/legin/fed/decret/2019/decreto-10178-18-dezembro-2019-789614-normaatualizada-pe.html" target="_blank" rel="noopener noreferrer">Decreto nº 10.178/2019 (classificação de risco e prazos para aprovação tácita), texto atualizado</a>, 18/12/2019.</li>
+                    </ul>
+                </div>
+                <aside class="artigo-cta">
+                    <img src="/assets/giovanni-avatar-400.webp?v=6b3ff11231" width="104" height="104" alt="Giovanni de Carvalho" loading="lazy" class="artigo-cta-foto">
+                    <div>
+                        <p class="artigo-cta-area">Consultoria Empresarial</p>
+                        <h2 class="artigo-cta-titulo">Licenças, prazos e regras de funcionamento: sua operação está em ordem?</h2>
+                        <p class="artigo-cta-texto">Suporte jurídico recorrente para a rotina regulatória, os contratos e as mudanças de regras que afetam a empresa.</p>
+                        <a href="/servicos-consultoria-empresarial" class="artigo-cta-botao">Conhecer a consultoria empresarial &rarr;</a>
+                        <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
+                    </div>
+                </aside>
+                <div class="mt-12 border-t pt-8">
+                    <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>
