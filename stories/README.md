@@ -1,8 +1,8 @@
 # Ferramentas de stories (branch `ferramentas-stories`)
 
-Este branch não vai para o site. Ele guarda o gerador dos stories do Instagram usados pela tarefa agendada "Stories diários".
+Este branch não vai para o site. Ele guarda o gerador dos stories do Instagram usados pela tarefa agendada "Stories semanais" (toda segunda-feira, com o artigo de maior engajamento da semana anterior).
 
-- `CATALOGO.md`: os 16 formatos, o grupo de cada dia da semana e as regras de texto e da OAB.
+- `CATALOGO.md`: os 16 formatos, os grupos de tom e as regras de texto e da OAB.
 - `modelo.html`: o visual (verde #1e392a, dourado #c2a56c, Cormorant Garamond e Lato), com os layouts.
 - `gerar_stories.py`: gera os PNGs (1080 x 1920) e o roteiro dos stickers a partir de um JSON.
 - `exemplo-quarta-pode-ou-nao-pode.json`: exemplo de JSON.

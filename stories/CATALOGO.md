@@ -1,20 +1,22 @@
 # Catálogo de formatos de stories
 
-Cada artigo novo do blog vira uma sequência de stories (1080 x 1920). O formato depende do **dia da semana em que o artigo é publicado** (fuso America/Sao_Paulo) e do **conteúdo do artigo**. O último quadro é sempre o story com o link do artigo (layout `link`).
+Uma vez por semana, às segundas-feiras, o artigo do blog com **maior engajamento** entre os publicados nos 7 dias anteriores vira uma sequência de stories (1080 x 1920). O formato é o que **melhor combina com o tema do artigo** e varia de uma semana para outra. O último quadro é sempre o story com o link do artigo (layout `link`).
 
-## Grupos por dia
+## Grupos (tom)
 
-| Dia | Grupo | Objetivo | Esforço pedido ao seguidor |
-|---|---|---|---|
-| segunda e terça | CONVERSA | puxar conversa, sem densidade | um toque (enquete, termômetro) |
-| quarta e quinta | AUTORIDADE | mostrar domínio técnico, ensinar a regra | pensar um pouco (quiz, lista, comparação, pergunta) |
-| sexta, sábado e domingo | LEVE | humor, cotidiano, conversa no direct | rir, completar, contar uma história |
+| Grupo | Objetivo | Esforço pedido ao seguidor |
+|---|---|---|
+| CONVERSA | puxar conversa, sem densidade | um toque (enquete, termômetro) |
+| AUTORIDADE | mostrar domínio técnico, ensinar a regra | pensar um pouco (quiz, lista, comparação, pergunta) |
+| LEVE | humor, cotidiano, conversa no direct | rir, completar, contar uma história |
+
+Os grupos não dependem mais do dia da semana (até 10/12/2026 dependiam). Servem para variar o tom de uma semana para outra.
 
 ## Formatos
 
 Notação dos quadros: `layout (+ sticker)`. Os layouts estão descritos em `gerar_stories.py`.
 
-### CONVERSA (segunda e terça)
+### CONVERSA
 
 **C1 · Enquete rápida**: uma pergunta simples sobre o tema, com resposta de um toque.
 - Quadro 1: `pergunta` + enquete com 2 opções curtas.
@@ -41,7 +43,7 @@ Notação dos quadros: `layout (+ sticker)`. Os layouts estão descritos em `ger
 - Quadro 2: `link`.
 - Funciona quando o artigo tem uma opinião clara e defensável.
 
-### AUTORIDADE (quarta e quinta)
+### AUTORIDADE
 
 **A1 · Quiz**: uma pergunta técnica com 3 ou 4 alternativas e uma correta.
 - Quadro 1: `pergunta` + quiz.
@@ -76,7 +78,7 @@ Notação dos quadros: `layout (+ sticker)`. Os layouts estão descritos em `ger
 - Quadro 2: `link`.
 - As respostas, quando houver, são dadas em stories posteriores, sempre em termos gerais, sem analisar caso concreto.
 
-### LEVE (sexta, sábado e domingo)
+### LEVE
 
 **L1 · Analogia do cotidiano**: a regra explicada com algo do dia a dia.
 - Quadro 1: `citacao` com a analogia ("É como trocar de operadora levando o número.") + slider de emoji 😅.
@@ -97,11 +99,12 @@ Notação dos quadros: `layout (+ sticker)`. Os layouts estão descritos em `ger
 
 ## Como escolher
 
-1. Descubra o grupo pelo dia da semana da execução.
-2. Descarte os formatos usados nos últimos 7 dias (arquivo `historico.json`).
-3. Entre os que sobraram, escolha o que o conteúdo do artigo sustenta melhor: só use número, mito, caso de "pode ou não pode" ou dois caminhos se o artigo tiver isso de verdade.
-4. Se nenhum formato do grupo couber, escolha o usado há mais tempo.
-5. Registre a escolha e o motivo em uma linha.
+1. O artigo vem pronto da tarefa agendada: o de maior engajamento na semana anterior.
+2. Descarte os formatos usados nas últimas 4 semanas (arquivo `historico.json`).
+3. Entre os que sobraram, de qualquer grupo, escolha o que o conteúdo do artigo sustenta melhor: só use número, mito, caso de "pode ou não pode" ou dois caminhos se o artigo tiver isso de verdade.
+4. Se dois formatos couberem igualmente bem, prefira um grupo diferente do usado na semana anterior.
+5. Se nenhum formato couber, escolha o usado há mais tempo.
+6. Registre a escolha e o motivo em uma linha.
 
 ## Regras de texto
 
