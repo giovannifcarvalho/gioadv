@@ -1,0 +1,30 @@
+{
+  "prefixo": "story-rnds",
+  "formato": "A5 · Pode ou não pode (quarta-feira, AUTORIDADE)",
+  "categoria": "LGPD e saúde digital",
+  "quadros": [
+    {
+      "layout": "pergunta",
+      "titulo": "Cobrar por prontuário consultado: pode?",
+      "texto": "O projeto da Rede Nacional de Dados em Saúde, aprovado na Câmara, <strong>proíbe cobrar pelo acesso ao dado.</strong> Mas libera cobrar pelo serviço técnico.",
+      "sticker": {"tipo": "quiz", "pergunta": "Pelo projeto, isso pode?", "opcoes": ["Pode", "Não pode", "Depende do contrato"], "correta": 2}
+    },
+    {
+      "layout": "comparacao",
+      "titulo": "Depende de como o preço é descrito.",
+      "colunas": [
+        {"titulo": "Pode", "marca": "✓", "itens": ["Cobrar por integração", "Cobrar por processamento e hospedagem", "Cobrar por funcionalidade"]},
+        {"titulo": "Não pode", "marca": "✕", "itens": ["Vender dado compartilhado na rede", "Cobrar pelo simples acesso ao dado", "Cobrar por registro puxado (risco)"]}
+      ],
+      "sticker": {"tipo": "nenhum"},
+      "chamada": "O PROJETO AINDA VOLTA AO SENADO"
+    },
+    {
+      "layout": "link",
+      "titulo": "O prontuário que muda de app.",
+      "texto": "Para healthtechs, <strong>a forma de cobrar no contrato</strong> passa a importar tanto quanto o que o produto faz.",
+      "referencia": "PL 5.875/2013 · Lei 13.709/2018 (LGPD)",
+      "sticker": {"tipo": "link", "url": "https://giovannidecarvalho.adv.br/artigo-rnds-dados-de-saude-healthtechs", "pergunta": "Ler o artigo"}
+    }
+  ]
+}

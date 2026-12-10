@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Cormorant Garamond"; src: url("{{fontes}}/Cormorant.ttf"); font-weight: 300 700; }
+  @font-face { font-family: "Lato"; src: url("{{fontes}}/Lato-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Lato"; src: url("{{fontes}}/Lato-Bold.ttf"); font-weight: 700; }
+
+  :root { --verde: #1e392a; --verde-claro: #24483a; --dourado: #c2a56c; --creme: #efe9dc; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; }
+  body {
+    background: radial-gradient(ellipse 120% 70% at 50% 42%, var(--verde-claro) 0%, var(--verde) 70%);
+    color: var(--dourado); font-family: "Lato", sans-serif;
+    position: relative; overflow: hidden;
+    font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased;
+  }
+  .moldura { position: absolute; inset: 44px; border: 2px solid rgba(194,165,108,.55); }
+  /* área segura: fora das faixas cobertas pela interface do Instagram */
+  .seguro { position: absolute; left: 110px; right: 110px; top: 262px; bottom: 250px; display: flex; flex-direction: column; }
+
+  .cabecalho { font-weight: 700; font-size: 21px; letter-spacing: .26em; text-align: center;
+    padding-bottom: 26px; border-bottom: 1px solid rgba(194,165,108,.45); }
+  .rotulo { margin-top: 92px; display: flex; align-items: center; gap: 22px;
+    font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 30px; letter-spacing: .24em; text-transform: uppercase; }
+  .selo { font-family: "Lato", sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .22em;
+    color: var(--verde); background: var(--dourado); padding: 10px 16px 9px; white-space: nowrap; }
+
+  .ajusta { --e: 1; --t: 1; }
+  .titulo { margin-top: 44px; font-family: "Cormorant Garamond", serif; font-weight: 600;
+    font-size: calc(124px * var(--t)); line-height: 1.04; }
+  .filete { width: 96px; height: 3px; background: var(--dourado); margin-top: calc(52px * var(--e)); }
+  .texto { margin-top: calc(44px * var(--e)); font-size: calc(40px * var(--e)); line-height: 1.42; color: var(--creme); }
+  .texto strong, .item strong { font-weight: 700; color: var(--dourado); }
+  .referencia { margin-top: calc(36px * var(--e)); font-family: "Cormorant Garamond", serif; font-weight: 500;
+    font-size: 34px; color: rgba(239,233,220,.78); }
+
+  /* lista numerada ou checklist */
+  .titulo.menor { font-size: calc(92px * var(--t)); }
+  .lista { list-style: none; margin-top: calc(50px * var(--e)); display: flex; flex-direction: column; gap: calc(34px * var(--e)); }
+  .item { display: flex; gap: 30px; align-items: baseline; font-size: calc(38px * var(--e)); line-height: 1.36; color: var(--creme); }
+  .item .n { flex: 0 0 64px; font-family: "Cormorant Garamond", serif; font-weight: 600;
+    font-size: calc(76px * var(--e)); line-height: .8; color: var(--dourado); }
+  .item .check { flex: 0 0 52px; height: 52px; border: 2px solid var(--dourado); border-radius: 6px; align-self: flex-start;
+    margin-top: 4px; display: flex; align-items: center; justify-content: center; color: var(--dourado); font-size: 34px; }
+
+  /* comparação em duas colunas */
+  .comparacao { margin-top: calc(56px * var(--e)); display: grid; grid-template-columns: 1fr 1fr; }
+  .coluna { padding: 0 34px; }
+  .coluna:first-child { padding-left: 0; border-right: 2px solid rgba(194,165,108,.45); }
+  .coluna:last-child { padding-right: 0; }
+  .coluna h2 { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: calc(68px * var(--e)); line-height: 1; }
+  .coluna h2 .m { font-family: "Lato", sans-serif; font-weight: 700; font-size: .6em; margin-right: 14px; vertical-align: .12em; }
+  .coluna ul { list-style: none; margin-top: calc(34px * var(--e)); display: flex; flex-direction: column; gap: calc(28px * var(--e)); }
+  .coluna li { font-size: calc(34px * var(--e)); line-height: 1.36; color: var(--creme);
+    padding-top: calc(22px * var(--e)); border-top: 1px solid rgba(194,165,108,.3); }
+
+  /* número em destaque */
+  .numero { margin-top: calc(40px * var(--e)); font-family: "Cormorant Garamond", serif; font-weight: 600;
+    font-size: calc(380px * var(--t)); line-height: .9; letter-spacing: -.02em; }
+  .numero small { font-size: .3em; letter-spacing: 0; margin-left: 18px; }
+
+  /* revelação de quiz / mito ou verdade */
+  .veredito { margin-top: calc(40px * var(--e)); font-family: "Cormorant Garamond", serif; font-weight: 600;
+    font-size: calc(190px * var(--t)); line-height: .95; }
+  .pergunta-retomada { margin-top: calc(40px * var(--e)); font-family: "Cormorant Garamond", serif; font-weight: 500;
+    font-size: calc(44px * var(--e)); line-height: 1.2; color: rgba(239,233,220,.78); }
+
+  /* citação / opinião */
+  .aspas { margin-top: 40px; font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 300px; line-height: .55;
+    height: 140px; color: rgba(194,165,108,.55); }
+  .citacao { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: calc(92px * var(--t)); line-height: 1.1; }
+  .assinatura { margin-top: calc(40px * var(--e)); font-weight: 700; font-size: 24px; letter-spacing: .24em; color: var(--creme); }
+
+  .rodape { margin-top: auto; padding-top: 80px; }
+  .chamada { text-align: center; font-weight: 700; font-size: 24px; letter-spacing: .24em; }
+  .chamada .seta { display: block; font-size: 34px; letter-spacing: 0; margin-top: 8px; }
+  .marca { display: flex; align-items: center; justify-content: center; gap: 26px; }
+  .marca img { width: 92px; height: 92px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(194,165,108,.7); }
+  .marca .nome { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 36px; letter-spacing: .06em; line-height: 1.1; }
+  .marca .nome small { display: block; font-weight: 500; font-size: 21px; letter-spacing: .2em; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div class="moldura"></div>
+  <div class="seguro">
+    <div class="cabecalho">GIOVANNI DE CARVALHO | ADVOCACIA EMPRESARIAL</div>
+    <div class="rotulo"><span class="selo">{{selo}}</span><span>{{categoria}}</span></div>
+    <div class="ajusta" id="ajusta">{{corpo}}</div>
+    <div class="rodape">
+      {{chamada}}
+      <div style="height: {{espaco}}px"></div>
+      <div class="marca">
+        <img src="{{logo}}" alt="">
+        <div class="nome">GIOVANNI DE CARVALHO<small>ADVOCACIA EMPRESARIAL</small></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Reduz o conteúdo até caber na área segura (títulos em no máximo 3 linhas)
+    (function () {
+      const a = document.getElementById('ajusta'), s = document.querySelector('.seguro');
+      const t = a.querySelector('.titulo');
+      let e = 1, tt = 1;
+      const cabe = () => {
+        if (s.scrollHeight > s.clientHeight) return false;
+        if (t) { const lh = parseFloat(getComputedStyle(t).lineHeight); if (t.offsetHeight > lh * 3.2) return false; }
+        return true;
+      };
+      // primeiro reduz o título; só depois o texto
+      while (!cabe() && tt > 0.66) { tt -= 0.02; a.style.setProperty('--t', tt.toFixed(2)); }
+      while (!cabe() && e > 0.7) { e -= 0.02; a.style.setProperty('--e', e.toFixed(2)); }
+      document.body.dataset.escala = e.toFixed(2); document.body.dataset.titulo = tt.toFixed(2);
+      document.body.dataset.cabe = s.scrollHeight <= s.clientHeight ? 'sim' : 'nao';
+    })();
+  </script>
+</body>
+</html>
