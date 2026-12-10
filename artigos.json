@@ -53,7 +53,8 @@
     "tema": "Trabalhista e compliance",
     "date": "2026-12-01",
     "image": "/assets/capas/artigo-escala-5x2-esocial-time-senior.png",
-    "link": "/artigo-escala-5x2-esocial-time-senior"
+    "link": "/artigo-escala-5x2-esocial-time-senior",
+    "guia": "/escala-5x2"
   },
   {
     "title": "Teste grátis e cobrança automática: a lei de Mato Grosso que pode mudar o checkout do seu SaaS",
@@ -77,7 +78,8 @@
     "tema": "Tributário",
     "date": "2026-11-25",
     "image": "/assets/capas/artigo-lc-239-lucro-presumido-2027.png",
-    "link": "/artigo-lc-239-lucro-presumido-2027"
+    "link": "/artigo-lc-239-lucro-presumido-2027",
+    "guia": "/lucro-presumido"
   },
   {
     "title": "Decreto da escala 5x2: o divisor que encarece a hora extra e o que ficou em aberto",
@@ -85,7 +87,8 @@
     "tema": "Trabalhista e compliance",
     "date": "2026-11-20",
     "image": "/assets/capas/artigo-decreto-escala-5x2-divisor-hora-extra.png",
-    "link": "/artigo-decreto-escala-5x2-divisor-hora-extra"
+    "link": "/artigo-decreto-escala-5x2-divisor-hora-extra",
+    "guia": "/escala-5x2"
   },
   {
     "title": "PLP 299/2026: o ajuste fiscal que encarece o lucro presumido de quem cresce",
@@ -93,7 +96,8 @@
     "tema": "Tributário",
     "date": "2026-11-19",
     "image": "/assets/capas/artigo-ajuste-fiscal-lucro-presumido-compensacao.png",
-    "link": "/artigo-ajuste-fiscal-lucro-presumido-compensacao"
+    "link": "/artigo-ajuste-fiscal-lucro-presumido-compensacao",
+    "guia": "/lucro-presumido"
   },
   {
     "title": "Fim da escala 6x1: por que a nova jornada pode não valer para parte do seu time tech",
@@ -101,7 +105,8 @@
     "tema": "Trabalhista e compliance",
     "date": "2026-11-17",
     "image": "/assets/capas/artigo-fim-escala-6x1-time-tech.png",
-    "link": "/artigo-fim-escala-6x1-time-tech"
+    "link": "/artigo-fim-escala-6x1-time-tech",
+    "guia": "/escala-5x2"
   },
   {
     "title": "Caso Nvidia e Jensen Huang: o compliance que não alcança o fundador",
@@ -294,5 +299,21 @@
     "atualizado": "2026-10-17",
     "image": "/assets/capas/artigo-acordo-de-socios.png",
     "link": "/artigo-acordo-de-socios"
+  },
+  {
+    "title": "Escala 5x2 e fim da escala 6x1: o guia para empresas e startups",
+    "category": "TRABALHISTA · GUIA",
+    "tema": "Trabalhista e compliance",
+    "date": "2026-12-10",
+    "image": "/assets/capas/escala-5x2.png",
+    "link": "/escala-5x2"
+  },
+  {
+    "title": "Lucro presumido em 2027: o guia da LC 239/2026 para startups e empresas de serviços",
+    "category": "TRIBUTÁRIO · GUIA",
+    "tema": "Tributário",
+    "date": "2026-12-10",
+    "image": "/assets/capas/lucro-presumido.png",
+    "link": "/lucro-presumido"
   }
 ]
