@@ -1,5 +1,14 @@
 [
   {
+    "title": "Portaria MTE 2.184/2026: o que muda para o horista e para as folgas na escala 5x2",
+    "category": "TRABALHISTA · STARTUPS E TECNOLOGIA",
+    "tema": "Trabalhista e compliance",
+    "date": "2026-12-12",
+    "image": "/assets/capas/artigo-portaria-2184-horistas-escala-5x2.png",
+    "link": "/artigo-portaria-2184-horistas-escala-5x2",
+    "guia": "/escala-5x2"
+  },
+  {
     "title": "Cide-Digital: o que o PL 6.155/2026 aprovado no Congresso muda para startups",
     "category": "DIREITO TRIBUTÁRIO · STARTUPS E TECNOLOGIA",
     "tema": "Tributário",
@@ -314,7 +323,8 @@
     "tema": "Trabalhista e compliance",
     "date": "2026-12-10",
     "image": "/assets/capas/escala-5x2.png",
-    "link": "/escala-5x2"
+    "link": "/escala-5x2",
+    "atualizado": "2026-12-12"
   },
   {
     "title": "Lucro presumido em 2027: o guia da LC 239/2026 para startups e empresas de serviços",
