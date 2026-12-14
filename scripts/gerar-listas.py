@@ -9,6 +9,7 @@ entre comentários "<!-- nome:inicio -->" e "<!-- nome:fim -->" (não edite o qu
 - autor              artigos: autor, data de publicação e de atualização
 - dados-estruturados-artigo   artigos: dados estruturados (BlogPosting)
 - trilha / trilha-schema      trilha de navegação ("Início › Blog › ...") visível e nos dados estruturados
+- guia-artigos       guias (ex.: /escala-5x2): lista dos artigos que têm "guia": "/<guia>" em artigos.json
 
 Também cria a versão WebP (mais leve) da capa de cada artigo, se ainda não existir, e passa a usá-la
 na página do artigo. Se trocar a capa de um artigo, apague o .webp antigo para ele ser recriado.
@@ -206,6 +207,16 @@ def artigo_schema(texto, arquivo, post):
     return '<script type="application/ld+json">\n' + json.dumps(dados, ensure_ascii=False, indent=2) + '\n</script>'
 
 
+# ---------- Guias: lista dos artigos ligados a cada guia ----------
+def lista_guia(guia, posts):
+    """Artigos cujo campo "guia" em artigos.json aponta para este guia, do mais recente ao mais antigo."""
+    itens = [p for p in posts if p.get('guia') == guia['link']]
+    if not itens:
+        return ''
+    linhas = [f'    <li><a href="{e(p["link"])}">{e(p["title"])}</a> ({data_extenso(p["date"])})</li>' for p in itens]
+    return '<ul>\n' + '\n'.join(linhas) + '\n</ul>'
+
+
 def main():
     posts = json.load(open('artigos.json', encoding='utf-8'))
     posts.sort(key=lambda p: p['date'], reverse=True)
@@ -232,6 +243,7 @@ def main():
             novo = envolver_capa(novo)
             novo = substituir(novo, 'autor', autor_html(post), arquivo)
             novo = substituir(novo, 'dados-estruturados-artigo', artigo_schema(novo, arquivo, post), arquivo)
+            novo = substituir(novo, 'guia-artigos', lista_guia(post, posts), arquivo)
         elif arquivo == 'artigo-modelo.html':
             novo = substituir(novo, 'autor', autor_html({'date': '2026-01-01'}), arquivo)
         if novo != texto:
