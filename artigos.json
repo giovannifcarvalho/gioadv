@@ -1,5 +1,14 @@
 [
   {
+    "title": "EC 143/2026: a trava na compensação de créditos e o que muda nos incentivos fiscais",
+    "category": "DIREITO TRIBUTÁRIO · AJUSTE FISCAL",
+    "tema": "Tributário",
+    "date": "2026-12-14",
+    "image": "/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.png",
+    "link": "/artigo-ec-143-compensacao-de-creditos-tributarios",
+    "guia": "/lucro-presumido"
+  },
+  {
     "title": "Portaria MTE 2.184/2026: o que muda para o horista e para as folgas na escala 5x2",
     "category": "TRABALHISTA · STARTUPS E TECNOLOGIA",
     "tema": "Trabalhista e compliance",
@@ -332,6 +341,7 @@
     "tema": "Tributário",
     "date": "2026-12-10",
     "image": "/assets/capas/lucro-presumido.png",
-    "link": "/lucro-presumido"
+    "link": "/lucro-presumido",
+    "atualizado": "2026-12-14"
   }
 ]
