@@ -126,6 +126,7 @@ def entrada_vazia(data_: str, semana: dict) -> dict:
     return {
         "data": data_,
         "artigo": semana.get("artigo"),
+        "tema": semana.get("tema"),
         "formato": semana.get("formato"),
         "grupo": semana.get("grupo"),
         "teste": semana.get("teste"),
@@ -369,7 +370,8 @@ def cmd_analisar(a) -> None:
         out.append("Sem registro desta semana em desempenho.json: a coleta de quarta não gravou nada "
                    "(tarefa não rodou, falhou antes de gravar ou o push não entrou).")
     else:
-        out += [f"- Artigo: {e.get('artigo') or '–'}", f"- Formato: {e.get('formato') or '–'} ({e.get('grupo') or '–'})",
+        out += [f"- Artigo: {e.get('artigo') or '–'} (tema: {e.get('tema') or '–'})",
+                f"- Formato: {e.get('formato') or '–'} ({e.get('grupo') or '–'})",
                 f"- Teste da semana: {e.get('teste') or 'nenhum'}",
                 f"- Coleta: {e.get('coletado_em') or '–'}; mapeamento: {e.get('mapeamento')}",
                 f"- Seguidores na coleta: {fmt(e.get('seguidores'))}"]
@@ -450,6 +452,7 @@ def cmd_analisar(a) -> None:
             out += ["", f"## Todas as semanas medidas (n = {len(medidas)})"]
             out += grupos(medidas, lambda x, kk: x.get("grupo"), "grupo")
             out += grupos(medidas, lambda x, kk: x.get("formato"), "formato")
+            out += grupos(medidas, lambda x, kk: x.get("tema"), "tema do artigo")
             out += grupos(medidas, lambda x, kk: x.get("teste") or "sem teste", "teste")
             out += grupos(medidas, lambda x, kk: (lambda n: f"{n} quadro{'s' if n != 1 else ''}")(
                 x.get("quadros_esperados") or kk["quadros"]), "quantidade de quadros")
