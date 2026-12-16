@@ -1,6 +1,8 @@
 # Catálogo de formatos de stories
 
-Uma vez por semana, às segundas-feiras, o artigo do blog com **maior engajamento** entre os publicados nos 7 dias anteriores vira uma sequência de stories (1080 x 1920). O formato é o que **melhor combina com o tema do artigo** e varia de uma semana para outra. O último quadro é sempre o story com o link do artigo (layout `link`).
+Uma vez por semana, às terças-feiras, o artigo do blog com **maior engajamento** entre os publicados nos 7 dias anteriores vira uma sequência de stories (1080 x 1920). O formato é o que **melhor combina com o tema do artigo** e varia de uma semana para outra. O último quadro é sempre o story com o link do artigo (layout `link`).
+
+O desempenho de cada semana é medido quadro a quadro (`desempenho.json`) e o que os números ensinam fica em `APRENDIZADOS.md`. As regras aprovadas pelo Giovanni nesse arquivo valem sobre as preferências deste catálogo, mas nunca sobre os limites da OAB, a fidelidade ao artigo e o último quadro com o link.
 
 ## Grupos (tom)
 
@@ -100,9 +102,9 @@ Notação dos quadros: `layout (+ sticker)`. Os layouts estão descritos em `ger
 ## Como escolher
 
 1. O artigo vem pronto da tarefa agendada: o de maior engajamento na semana anterior.
-2. Descarte os formatos usados nas últimas 4 semanas (arquivo `historico.json`).
+2. Descarte os formatos usados nas últimas 4 semanas (arquivo `historico.json`) e os formatos em pausa em `APRENDIZADOS.md`.
 3. Entre os que sobraram, de qualquer grupo, escolha o que o conteúdo do artigo sustenta melhor: só use número, mito, caso de "pode ou não pode" ou dois caminhos se o artigo tiver isso de verdade.
-4. Se dois formatos couberem igualmente bem, prefira um grupo diferente do usado na semana anterior.
+4. Se dois formatos couberem igualmente bem, desempate pelo desempenho medido: prefira o grupo com mais gente chegando ao último quadro e mais interações por 100 pessoas, desde que cada grupo comparado tenha pelo menos 2 semanas medidas e a diferença passe do ruído (ver `APRENDIZADOS.md`). Sem isso, prefira um grupo diferente do usado na semana anterior.
 5. Se nenhum formato couber, escolha o usado há mais tempo.
 6. Registre a escolha e o motivo em uma linha.
 
