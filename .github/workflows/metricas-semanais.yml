@@ -4,7 +4,8 @@
 # Os números vão só para a planilha: nada é salvo neste repositório, que é público.
 #
 # Segredos necessários (Settings → Secrets and variables → Actions):
-#   GOOGLE_SA_KEY, GA4_PROPERTY_ID, GSC_SITE e SHEET_ID (ver scripts/metricas-semanais.py).
+#   GOOGLE_OAUTH_CLIENT_ID, GOOGLE_OAUTH_CLIENT_SECRET, GOOGLE_OAUTH_REFRESH_TOKEN,
+#   GA4_PROPERTY_ID, GSC_SITE e SHEET_ID (ver scripts/metricas-semanais.py).
 name: Métricas semanais do blog
 
 on:
@@ -31,6 +32,9 @@ jobs:
 
       - name: Copiar os números para a planilha
         env:
+          GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+          GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+          GOOGLE_OAUTH_REFRESH_TOKEN: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
           GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
           GSC_SITE: ${{ secrets.GSC_SITE }}

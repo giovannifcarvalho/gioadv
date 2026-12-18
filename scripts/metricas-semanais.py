@@ -4,8 +4,12 @@ planilha privada do Google Sheets, que a revisão semanal do blog lê às sextas
 Roda no GitHub Actions (.github/workflows/metricas-semanais.yml). Os números NÃO ficam
 no repositório, que é público: vão só para a planilha.
 
-Variáveis de ambiente (cadastradas como segredos do repositório):
-  GOOGLE_SA_KEY     conteúdo do arquivo JSON da conta de serviço do Google Cloud
+Variáveis de ambiente (cadastradas como segredos do repositório).
+Acesso com a conta Google do Giovanni (OAuth, o modo em uso):
+  GOOGLE_OAUTH_CLIENT_ID, GOOGLE_OAUTH_CLIENT_SECRET e GOOGLE_OAUTH_REFRESH_TOKEN
+Ou, alternativa, com uma conta de serviço do Google Cloud:
+  GOOGLE_SA_KEY     conteúdo do arquivo JSON da conta de serviço
+Sempre:
   GA4_PROPERTY_ID   número da propriedade do GA4 (ex.: 494492840)
   GSC_SITE          propriedade do Search Console (ex.: sc-domain:giovannidecarvalho.adv.br)
   SHEET_ID          o código da planilha (o trecho entre /d/ e /edit no endereço)
@@ -27,6 +31,7 @@ import os
 import sys
 from zoneinfo import ZoneInfo
 
+from google.oauth2 import credentials as user_credentials
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
@@ -120,12 +125,24 @@ def gravar_abas(sheets, sheet_id, abas):
 
 
 def main():
-    faltando = [v for v in ("GOOGLE_SA_KEY", "GA4_PROPERTY_ID", "GSC_SITE", "SHEET_ID") if not os.environ.get(v)]
+    oauth = ("GOOGLE_OAUTH_CLIENT_ID", "GOOGLE_OAUTH_CLIENT_SECRET", "GOOGLE_OAUTH_REFRESH_TOKEN")
+    usa_oauth = any(os.environ.get(v) for v in oauth)
+    exigidos = (oauth if usa_oauth else ("GOOGLE_SA_KEY",)) + ("GA4_PROPERTY_ID", "GSC_SITE", "SHEET_ID")
+    faltando = [v for v in exigidos if not os.environ.get(v)]
     if faltando:
         sys.exit("Faltam os segredos: " + ", ".join(faltando))
 
-    cred = service_account.Credentials.from_service_account_info(
-        json.loads(os.environ["GOOGLE_SA_KEY"]), scopes=ESCOPOS)
+    if usa_oauth:
+        cred = user_credentials.Credentials(
+            None,
+            refresh_token=os.environ["GOOGLE_OAUTH_REFRESH_TOKEN"].strip(),
+            token_uri="https://oauth2.googleapis.com/token",
+            client_id=os.environ["GOOGLE_OAUTH_CLIENT_ID"].strip(),
+            client_secret=os.environ["GOOGLE_OAUTH_CLIENT_SECRET"].strip(),
+            scopes=ESCOPOS)
+    else:
+        cred = service_account.Credentials.from_service_account_info(
+            json.loads(os.environ["GOOGLE_SA_KEY"]), scopes=ESCOPOS)
     ga = build("analyticsdata", "v1beta", credentials=cred, cache_discovery=False)
     sc = build("searchconsole", "v1", credentials=cred, cache_discovery=False)
     sheets = build("sheets", "v4", credentials=cred, cache_discovery=False)
