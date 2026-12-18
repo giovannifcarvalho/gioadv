@@ -126,7 +126,7 @@ def gravar_abas(sheets, sheet_id, abas):
 
 def main():
     oauth = ("GOOGLE_OAUTH_CLIENT_ID", "GOOGLE_OAUTH_CLIENT_SECRET", "GOOGLE_OAUTH_REFRESH_TOKEN")
-    usa_oauth = any(os.environ.get(v) for v in oauth)
+    usa_oauth = not os.environ.get("GOOGLE_SA_KEY")  # sem chave de conta de serviço, usa a conta Google
     exigidos = (oauth if usa_oauth else ("GOOGLE_SA_KEY",)) + ("GA4_PROPERTY_ID", "GSC_SITE", "SHEET_ID")
     faltando = [v for v in exigidos if not os.environ.get(v)]
     if faltando:
