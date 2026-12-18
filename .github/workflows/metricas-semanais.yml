@@ -1,0 +1,38 @@
+# Métricas semanais do blog: toda sexta-feira de manhã, copia os números do Google Analytics (GA4)
+# e do Search Console para uma planilha privada do Google Sheets, que a revisão semanal lê.
+# Também pode ser disparado à mão em Actions → "Métricas semanais do blog" → Run workflow.
+# Os números vão só para a planilha: nada é salvo neste repositório, que é público.
+#
+# Segredos necessários (Settings → Secrets and variables → Actions):
+#   GOOGLE_SA_KEY, GA4_PROPERTY_ID, GSC_SITE e SHEET_ID (ver scripts/metricas-semanais.py).
+name: Métricas semanais do blog
+
+on:
+  schedule:
+    - cron: '17 8 * * 5'   # sextas, 8h17 UTC (5h17 em Brasília), antes da revisão semanal
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependências
+        run: python -m pip install --quiet google-api-python-client google-auth
+
+      - name: Copiar os números para a planilha
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GSC_SITE: ${{ secrets.GSC_SITE }}
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+        run: python3 scripts/metricas-semanais.py
