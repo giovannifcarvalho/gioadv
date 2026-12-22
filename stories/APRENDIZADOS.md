@@ -8,7 +8,7 @@ Como ler os números: a conta é pequena (poucas dezenas de pessoas por story). 
 
 Mudanças aprovadas por ele na conversa da tarefa, com a data. Valem sobre as preferências do `CATALOGO.md`, mas nunca sobre os limites da OAB, a fidelidade ao artigo e o último quadro com o link.
 
-- Nenhuma ainda.
+- 22/12/2026, pergunta visível na imagem: todo story com enquete ou quiz traz a pergunta escrita em destaque na própria imagem (no título ou em `<strong>` no texto), não só no sticker. A chamada acima do sticker aponta para a resposta (ex.: "TOQUE NA SUA RESPOSTA"), nunca pede resposta sem pergunta visível. Motivo: no story 1 de 22/12 a pergunta estava só no sticker, e a imagem pedia "QUAL É A RESPOSTA?" sem pergunta nenhuma.
 
 ## Formatos em pausa
 
