@@ -20,7 +20,7 @@ Só com aprovação dele, com o motivo e a data de volta prevista.
 
 Uma mudança por semana, dentro das regras atuais, aplicada nos stories da semana e medida na terça seguinte.
 
-- Nenhum ainda.
+- Nenhum em 22/12/2026, de propósito: é a primeira semana medida quadro a quadro e serve de linha de base (um teste agora não teria semana sem ele para comparar). O primeiro teste sai da análise de 29/12/2026 e será comparado com esta semana.
 
 ## O que os números já mostraram
 
@@ -32,9 +32,10 @@ Só o que se repetiu em pelo menos 3 semanas medidas, com as semanas e os númer
 
 Sinais de uma ou duas semanas, ainda sem confirmação.
 
-- Nenhuma ainda.
+- Tema trabalhista com data concreta pode puxar mais interação: no feed, o Reel de 17/12/2026 sobre as 8h24 da escala 5x2 teve 22 interações (17 curtidas, 3 comentários, 2 compartilhamentos), o dobro do carrossel Apple x OpenAI de 20/12 (11). Posts do feed, formatos diferentes, n = 1 de cada: só indício. Conferir nos stories de 22/12 (mesmo tema, A6).
 
 ## Registro semanal
 
 | Semana | Formato | Alcance do 1º quadro | Chegaram ao fim | Interações por 100 | Cliques no link | Teste | Leitura em uma linha |
 |---|---|---|---|---|---|---|---|
+| 14/12/2026 | C5 · Concorda ou discorda? (Cide-Digital) | – | – | – | – | nenhum | Sem números: a medição por quadro só começa em 22/12; a conta inteira de 14/12 voltou toda zerada no Windsor.ai (dado indisponível) e o GA4 estava sem conta selecionada no Windsor.ai. |

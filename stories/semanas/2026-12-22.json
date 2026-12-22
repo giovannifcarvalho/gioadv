@@ -1,0 +1,33 @@
+{
+  "prefixo": "story-stf-escala-5x2-regras-de-transicao",
+  "formato": "A6 · O número que importa",
+  "categoria": "Trabalhista · Startups",
+  "quadros": [
+    {
+      "layout": "numero",
+      "numero": "8h24",
+      "texto": "Por dia na escala 5x2, sem hora extra e sem acordo coletivo. O STF manteve a regra, <strong>mas com prazo de validade.</strong>",
+      "sticker": {
+        "tipo": "quiz",
+        "pergunta": "Até quando vale a regra das 8h24?",
+        "opcoes": [
+          "Até março de 2027",
+          "Até 15/12/2027",
+          "Não tem prazo"
+        ],
+        "correta": 1
+      }
+    },
+    {
+      "layout": "link",
+      "titulo": "O STF e o prazo de validade da escala 5x2.",
+      "texto": "A regra das 8h24 vale até 15/12/2027. No dia seguinte, o teto cai para 40 horas. <strong>No artigo: os três prazos e o que revisar.</strong>",
+      "referencia": "EC 141/2026 · ADIs 8.041, 8.042, 8.051 e 8.052",
+      "sticker": {
+        "tipo": "link",
+        "url": "https://giovannidecarvalho.adv.br/artigo-stf-escala-5x2-regras-de-transicao?utm_source=instagram&utm_medium=stories&utm_campaign=stories-2026-12-22",
+        "pergunta": "Ler o artigo"
+      }
+    }
+  ]
+}
