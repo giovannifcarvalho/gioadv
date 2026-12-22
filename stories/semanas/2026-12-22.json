@@ -6,7 +6,7 @@
     {
       "layout": "numero",
       "numero": "8h24",
-      "texto": "Por dia na escala 5x2, sem hora extra e sem acordo coletivo. O STF manteve a regra, <strong>mas com prazo de validade.</strong>",
+      "texto": "<strong>Até quando a empresa pode fazer 8h24 por dia sem pagar hora extra?</strong> O STF manteve essa regra na escala 5x2, mesmo sem acordo coletivo.",
       "sticker": {
         "tipo": "quiz",
         "pergunta": "Até quando vale a regra das 8h24?",
@@ -16,7 +16,8 @@
           "Não tem prazo"
         ],
         "correta": 1
-      }
+      },
+      "chamada": "TOQUE NA SUA RESPOSTA"
     },
     {
       "layout": "link",
