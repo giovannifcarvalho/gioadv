@@ -1,0 +1,21 @@
+{
+  "prefixo": "story-cbs-ibs-adiadas-para-marco",
+  "formato": "C1 · Enquete rápida",
+  "categoria": "Reforma Tributária",
+  "quadros": [
+    {
+      "layout": "pergunta",
+      "titulo": "Seu contrato ainda diz que a CBS começa em janeiro?",
+      "texto": "A cobrança foi adiada para 1º de março de 2027. <strong>Cláusula de repasse presa a uma data envelhece mal.</strong>",
+      "sticker": {"tipo": "enquete", "pergunta": "Seu contrato ainda diz janeiro?", "opcoes": ["Diz, sim", "Preciso conferir"]},
+      "chamada": "TOQUE NA SUA RESPOSTA"
+    },
+    {
+      "layout": "link",
+      "titulo": "Dois meses a mais de PIS e Cofins.",
+      "texto": "Pelo acordo homologado no STF, a CBS começa em 1º de março. Mas o plenário ainda vai decidir. <strong>No artigo: quem ganha, quem perde e o que revisar.</strong>",
+      "referencia": "ADCT, art. 126 · LC 214/2025 · ADI 8.053",
+      "sticker": {"tipo": "link", "url": "https://giovannidecarvalho.adv.br/artigo-cbs-ibs-adiadas-para-marco?utm_source=instagram&utm_medium=stories&utm_campaign=stories-2026-12-29", "pergunta": "Ler o artigo"}
+    }
+  ]
+}

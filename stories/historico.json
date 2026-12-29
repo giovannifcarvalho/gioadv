@@ -20,5 +20,15 @@
     "quadros": 2,
     "teste": null,
     "utm_campaign": "stories-2026-12-22"
+  },
+  {
+    "data": "2026-12-29",
+    "artigo": "/artigo-cbs-ibs-adiadas-para-marco",
+    "tema": "Tributário",
+    "grupo": "CONVERSA",
+    "formato": "C1 · Enquete rápida",
+    "quadros": 2,
+    "teste": "Texto do 1º quadro com até 100 caracteres",
+    "utm_campaign": "stories-2026-12-29"
   }
 ]
