@@ -41,6 +41,7 @@ NOMES = {
     'servicos-lgpd-e-protecao-de-dados.html': 'LGPD e proteção de dados',
     'servicos-investimentos-e-ma.html': 'Investimentos e M&A',
     'servicos-consultoria-empresarial.html': 'Consultoria empresarial',
+    'advocacia-empresarial-bh.html': 'Advocacia empresarial em BH',
 }
 
 e = lambda t: html.escape(t or '', quote=True)
