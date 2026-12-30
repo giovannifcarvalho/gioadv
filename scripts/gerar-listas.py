@@ -8,8 +8,13 @@ entre comentários "<!-- nome:inicio -->" e "<!-- nome:fim -->" (não edite o qu
 - ultimos-artigos    home e Sobre: os 3 artigos mais recentes
 - autor              artigos: autor, data de publicação e de atualização
 - dados-estruturados-artigo   artigos: dados estruturados (BlogPosting)
+- sumario            artigos: "Neste artigo", com link para cada subtítulo (3 ou mais h2)
+- relacionados       artigos: "Leia também", os 3 artigos de tema e título mais próximos
 - trilha / trilha-schema      trilha de navegação ("Início › Blog › ...") visível e nos dados estruturados
 - guia-artigos       guias (ex.: /escala-5x2): lista dos artigos que têm "guia": "/<guia>" em artigos.json
+
+Também garante que toda página carregue as fontes do próprio site (assets/fontes.css) e a camada de
+movimento e conforto (assets/movimento.css e movimento.js), mesmo em páginas copiadas de versões antigas.
 
 Também cria a versão WebP (mais leve) da capa de cada artigo, se ainda não existir, e passa a usá-la
 na página do artigo. Se trocar a capa de um artigo, apague o .webp antigo para ele ser recriado.
@@ -18,7 +23,7 @@ Para publicar um artigo novo: crie a página a partir do artigo-modelo.html e ad
 
 Para rodar à mão: python3 scripts/gerar-listas.py
 """
-import glob, html, json, os, re, unicodedata
+import glob, html, json, math, os, re, unicodedata
 
 DOMINIO = 'https://giovannidecarvalho.adv.br'
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -168,10 +173,16 @@ def envolver_capa(texto):
 
 
 # ---------- Autor e dados estruturados dos artigos ----------
-def autor_html(post):
+def minutos_leitura(texto):
+    return max(1, round(len(texto_puro(corpo_artigo(texto))) / 200))
+
+
+def autor_html(post, minutos=None):
     data = f'Publicado em <time datetime="{post["date"]}">{data_extenso(post["date"])}</time>'
     if post.get('atualizado') and post['atualizado'] != post['date']:
         data += f' · Atualizado em <time datetime="{post["atualizado"]}">{data_extenso(post["atualizado"])}</time>'
+    if minutos:
+        data += f' · {minutos} min de leitura'
     return ('<div class="artigo-autor">\n'
             '    <img src="/assets/giovanni-avatar-96.webp?v=0" width="48" height="48" alt="" class="artigo-autor-foto">\n'
             '    <div>\n'
@@ -210,6 +221,106 @@ def artigo_schema(texto, arquivo, post):
     return '<script type="application/ld+json">\n' + json.dumps(dados, ensure_ascii=False, indent=2) + '\n</script>'
 
 
+# ---------- Fontes e camada de movimento em todas as páginas ----------
+def garantir_recursos(texto):
+    if '/assets/tailwind.css' not in texto:
+        return texto   # páginas de redirecionamento
+    texto = re.sub(r'[ \t]*<link[^>]*href="https://fonts\.(?:googleapis|gstatic)\.com[^"]*"[^>]*>\n?', '', texto)
+    css = re.search(r'([ \t]*)<link rel="stylesheet" href="/assets/site\.css', texto)
+    if css and '/assets/fontes.css' not in texto:
+        r = css.group(1)
+        linhas = ''.join(f'{r}<link rel="preload" as="font" type="font/woff2" href="/assets/fontes/{f}?v=0" crossorigin>\n'
+                         for f in ('cormorant-garamond-latin-700-normal.woff2', 'lato-latin-400-normal.woff2'))
+        texto = texto[:css.start()] + linhas + f'{r}<link rel="stylesheet" href="/assets/fontes.css?v=0">\n' + texto[css.start():]
+    if '/assets/movimento.css' not in texto:
+        texto = re.sub(r'([ \t]*)(<link rel="stylesheet" href="/assets/tailwind\.css[^>]*>)',
+                       r'\1\2\n\1<link rel="stylesheet" href="/assets/movimento.css?v=0">', texto, count=1)
+    if '/assets/movimento.js' not in texto:
+        texto = texto.replace('</head>', '    <script src="/assets/movimento.js?v=0" defer></script>\n</head>', 1)
+    return texto
+
+
+# ---------- Sumário e artigos relacionados ----------
+def corpo_artigo(texto):
+    """Texto do artigo, da abertura de .article-content até a chamada final, sem o sumário."""
+    m = re.search(r'<div class="article-content[^>]*>(.*?)<aside class="artigo-cta"', texto, re.S)
+    return re.sub(r'<!-- sumario:inicio -->.*?<!-- sumario:fim -->', '', m.group(1), flags=re.S) if m else ''
+
+
+def texto_puro(trecho):
+    return html.unescape(re.sub(r'<(?:script|style).*?</(?:script|style)>|<!--.*?-->|<[^>]+>', ' ', trecho, flags=re.S)).split()
+
+
+def com_sumario(texto, arquivo):
+    abre = re.search(r'([ \t]*)<div class="article-content[^>]*>\n?', texto)
+    fim = texto.find('<aside class="artigo-cta"')
+    if not abre or fim < 0:
+        return texto
+    corpo, usados = texto[abre.end():fim], set(re.findall(r'\sid="([^"]+)"', texto))
+    itens = []
+
+    def marcar(m):
+        atributos, titulo = m.group(1), re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', m.group(2))).strip()
+        achado = re.search(r'\sid="([^"]+)"', atributos)
+        if achado:
+            ident = achado.group(1)
+        else:
+            base = re.sub(r'[^a-z0-9]+', '-', sem_acento(html.unescape(titulo))).strip('-') or 'secao'
+            ident, n = base, 2
+            while ident in usados:
+                ident, n = f'{base}-{n}', n + 1
+            usados.add(ident)
+            atributos += f' id="{ident}"'
+        itens.append((ident, titulo))
+        return f'<h2{atributos}>{m.group(2)}</h2>'
+
+    corpo = re.sub(r'<h2([^>]*)>(.*?)</h2>', marcar, corpo, flags=re.S)
+    if '<!-- sumario:inicio -->' not in corpo:
+        r = abre.group(1) + '    '
+        corpo = f'{r}<!-- sumario:inicio -->\n{r}<!-- sumario:fim -->\n' + corpo
+    lista = ''
+    if len(itens) > 2:
+        lista = ('<details class="sumario">\n    <summary>Neste artigo</summary>\n    <ol>\n'
+                 + '\n'.join(f'        <li><a href="#{i}">{t}</a></li>' for i, t in itens) + '\n    </ol>\n</details>')
+    return texto[:abre.end()] + substituir(corpo, 'sumario', lista, arquivo) + texto[fim:]
+
+
+VAZIAS = {'para', 'como', 'quando', 'muda', 'mudam', 'novo', 'nova', 'caso', 'quem', 'startup', 'startups', 'empresa',
+          'empresas', 'sobre', 'mais', 'analise', 'direito', 'tecnologia', '2026', '2027', 'guia', 'passo', 'virou', 'antes'}
+
+
+def palavras(post):
+    return {w for w in re.findall(r'[a-z0-9]{4,}', sem_acento(post['title'] + ' ' + post['category'])) if w not in VAZIAS}
+
+
+def relacionados(post, posts):
+    """Os 3 artigos mais próximos: palavras raras em comum no título, mesmo guia e mesmo tema; empate, o mais recente."""
+    freq = {}
+    for p in posts:
+        for w in palavras(p):
+            freq[w] = freq.get(w, 0) + 1
+    minhas = palavras(post)
+
+    def nota(p):
+        n = sum(math.log(len(posts) / freq[w]) for w in minhas & palavras(p))
+        if p.get('tema') and p.get('tema') == post.get('tema'):
+            n += 6
+        if post['link'] == p.get('guia') or p['link'] == post.get('guia') or (p.get('guia') and p.get('guia') == post.get('guia')):
+            n += 3
+        return n
+
+    outros = sorted((p for p in posts if p is not post), key=nota, reverse=True)   # posts já vem do mais recente ao mais antigo
+    return ('<section class="relacionados" aria-labelledby="leia-tambem">\n    <h2 id="leia-tambem">Leia também</h2>\n    <div>\n'
+            + '\n'.join(card(p, 'h3') for p in outros[:3]) + '\n    </div>\n</section>')
+
+
+def com_relacionados(texto, post, posts, arquivo):
+    if '<!-- relacionados:inicio -->' not in texto:
+        texto = re.sub(r'([ \t]*)(<aside class="artigo-cta".*?</aside>)',
+                       r'\1\2\n\1<!-- relacionados:inicio -->\n\1<!-- relacionados:fim -->', texto, count=1, flags=re.S)
+    return substituir(texto, 'relacionados', relacionados(post, posts), arquivo)
+
+
 # ---------- Guias: lista dos artigos ligados a cada guia ----------
 def lista_guia(guia, posts):
     """Artigos cujo campo "guia" em artigos.json aponta para este guia, do mais recente ao mais antigo."""
@@ -232,7 +343,7 @@ def main():
     alteradas = 0
     for arquivo in sorted(glob.glob('*.html')):
         texto = open(arquivo, encoding='utf-8').read()
-        novo = texto
+        novo = garantir_recursos(texto)
         if arquivo == 'blog.html':
             novo = substituir(novo, 'lista-artigos', '\n'.join(card(p, 'h2') for p in posts), arquivo)
             novo = substituir(novo, 'filtros-blog', filtros(posts), arquivo)
@@ -244,9 +355,11 @@ def main():
         if arquivo in por_arquivo:
             post = por_arquivo[arquivo]
             novo = envolver_capa(novo)
-            novo = substituir(novo, 'autor', autor_html(post), arquivo)
+            novo = substituir(novo, 'autor', autor_html(post, minutos_leitura(novo)), arquivo)
             novo = substituir(novo, 'dados-estruturados-artigo', artigo_schema(novo, arquivo, post), arquivo)
             novo = substituir(novo, 'guia-artigos', lista_guia(post, posts), arquivo)
+            novo = com_sumario(novo, arquivo)
+            novo = com_relacionados(novo, post, posts, arquivo)
         elif arquivo == 'artigo-modelo.html':
             novo = substituir(novo, 'autor', autor_html({'date': '2026-01-01'}), arquivo)
         if novo != texto:

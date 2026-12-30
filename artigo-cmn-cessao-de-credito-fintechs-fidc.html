@@ -40,11 +40,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -147,9 +148,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre cessão de crédito para FIDC e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -170,7 +172,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-26">26 de novembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-26">26 de novembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -178,11 +180,25 @@
                 <picture><source srcset="/assets/capas/artigo-cmn-cessao-de-credito-fintechs-fidc.webp?v=ff62d7356f" type="image/webp"><img src="/assets/capas/artigo-cmn-cessao-de-credito-fintechs-fidc.png?v=61e79205a8" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com o título "Vender a carteira não vai mais tirar todo o risco.", a categoria Regulação · Fintechs e crédito, a referência CMN e Banco Central · medidas de 25/11/2026 e o logo Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-cmn-e-o-banco-central-aprovaram">O que o CMN e o Banco Central aprovaram</a></li>
+                            <li><a href="#cessao-de-credito-para-fidc-o-que-muda-para-fintechs">Cessão de crédito para FIDC: o que muda para fintechs</a></li>
+                            <li><a href="#o-angulo-que-pouca-gente-viu-quem-fica-com-o-risco-retido">O ângulo que pouca gente viu: quem fica com o risco retido</a></li>
+                            <li><a href="#quem-e-afetado">Quem é afetado</a></li>
+                            <li><a href="#o-que-revisar-antes-de-julho-de-2027">O que revisar antes de julho de 2027</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Na noite de 25 de novembro de 2026, o Conselho Monetário Nacional (CMN) e o Banco Central aprovaram um pacote de regras de crédito para conter o endividamento. A manchete foi o corte do limite do cartão de quem vive no rotativo. Para quem constrói fintech de crédito, porém, a regra mais pesada está no fim da lista: a cessão de crédito para FIDCs e securitizadoras vai ter retenção de risco e prazo mínimo. O modelo "origina hoje, vende amanhã" muda.</p>
 
                     <p>As medidas valem, em regra, a partir de 1º de julho de 2027. A parte da cessão de crédito começa em 1º de novembro de 2027. Parece longe. Não é, para quem está montando a estrutura de funding da próxima rodada agora.</p>
 
-                    <h2>O que o CMN e o Banco Central aprovaram</h2>
+                    <h2 id="o-que-o-cmn-e-o-banco-central-aprovaram">O que o CMN e o Banco Central aprovaram</h2>
                     <p>Pelo que foi divulgado, o pacote tem seis frentes:</p>
                     <ul>
                         <li><strong>Cartão:</strong> o emissor deve reduzir aos poucos o limite de quem deixou de pagar o total de três ou mais faturas, em meses diferentes, nos últimos seis meses, usando o rotativo. Os critérios vão no contrato e o cliente é avisado antes. A restrição acaba com seis faturas seguidas pagas por inteiro ou com a quitação do rotativo.</li>
@@ -193,7 +209,7 @@
                         <li><strong>Gestão de risco:</strong> avaliar endividamento e capacidade de pagamento de pessoas físicas e jurídicas durante todo o ciclo do crédito. Duas consultas públicas de 90 dias foram abertas, uma delas sobre um índice padronizado de comprometimento de renda.</li>
                     </ul>
 
-                    <h2>Cessão de crédito para FIDC: o que muda para fintechs</h2>
+                    <h2 id="cessao-de-credito-para-fidc-o-que-muda-para-fintechs">Cessão de crédito para FIDC: o que muda para fintechs</h2>
                     <p>Muita fintech de crédito funciona assim: uma sociedade de crédito direto (SCD), ou um banco parceiro, origina o empréstimo e, logo em seguida, cede a carteira para um FIDC. O fundo tem cotas seniores, compradas por investidores e bancos, e cotas subordinadas, em geral da própria fintech ou do seu grupo. É o motor de crescimento de boa parte do setor.</p>
                     <p>As novas regras mexem em três pontos desse motor.</p>
                     <p><strong>1. Retenção de risco.</strong> A instituição que transfere o crédito para fora do sistema vai ter de manter parte da exposição ao risco. Os percentuais, as formas de retenção e as dispensas ainda serão definidos pelo Banco Central.</p>
@@ -201,14 +217,14 @@
                     <p><strong>3. A originadora continua respondendo ao cliente.</strong> A venda não pode reduzir os direitos do devedor. A instituição que originou o crédito segue responsável pelo atendimento e pelas informações sobre saldo, pagamentos, juros e encargos, quitação antecipada e portabilidade, mesmo depois da cessão, e precisa dar ao Banco Central dados que permitam rastrear o crédito ao longo da vida da operação, inclusive depois de vendas sucessivas.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o prazo mínimo é o ponto que mais pesa no caixa. Se a carteira precisa ficar um tempo no balanço da originadora antes de ir para o fundo, alguém tem de financiar esse intervalo. Para uma SCD, que não capta depósito do público, isso significa capital próprio ou uma linha de crédito ponte. Quanto maior o prazo, mais capital fica parado para cada real emprestado.</p>
 
-                    <h2>O ângulo que pouca gente viu: quem fica com o risco retido</h2>
+                    <h2 id="o-angulo-que-pouca-gente-viu-quem-fica-com-o-risco-retido">O ângulo que pouca gente viu: quem fica com o risco retido</h2>
                     <p>A regra fala em "instituição transferidora". Em muitos modelos de crédito embutido (o chamado embedded finance), quem transfere não é a fintech que aparece para o cliente. É o banco ou a SCD parceira, que empresta a licença. A fintech é a dona do produto, da marca e do relacionamento, mas não é a instituição.</p>
                     <p>Se a retenção recai sobre o parceiro licenciado, a pergunta prática é: ele vai aceitar ficar com esse risco de graça?</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a tendência é que o risco retido volte para a fintech por contrato, via coobrigação, garantia, conta reserva ou preço do serviço. O risco regulatório fica com a instituição; o econômico, provavelmente, com quem originou o negócio. Isso muda a conversa de <a href="/glossario#limitacao-de-responsabilidade">limitação de responsabilidade</a> nos contratos de parceria e pode mudar o valor que um investidor enxerga no negócio.</p>
                     <p>A regra sobre canais segue a mesma lógica. A contratação precisa terminar "nos canais eletrônicos da própria instituição". O texto divulgado não diz se o app de uma plataforma parceira, operando como correspondente ou por integração, conta como canal da instituição. Esse é um ponto que a regulamentação ou as perguntas e respostas do Banco Central precisam esclarecer. Até lá, jornadas de contratação que terminam dentro de um app de terceiro ou de uma conversa de WhatsApp merecem atenção.</p>
                     <p>Do lado do funding, há um efeito em cadeia. O banco que compra cota sênior de FIDC terá de olhar através do fundo, ativo por ativo. Se não conseguir, a cota é deduzida do capital regulatório, o tratamento mais caro que existe. Na prática, a fintech que não entregar dados de carteira limpos e auditáveis vai pagar mais caro para captar, ou não vai captar. A <a href="/glossario#due-diligence">due diligence</a> de carteira deixa de ser evento de rodada e vira rotina.</p>
 
-                    <h2>Quem é afetado</h2>
+                    <h2 id="quem-e-afetado">Quem é afetado</h2>
                     <ul>
                         <li>SCDs, sociedades de empréstimo entre pessoas (SEP) e bancos digitais que cedem carteira para FIDC ou securitizadora.</li>
                         <li>Plataformas de crédito embutido (SaaS, marketplaces, ERPs) que oferecem empréstimo por meio de instituição parceira.</li>
@@ -219,7 +235,7 @@
                     <p>Também não está claro, pelas notícias, como as regras alcançam instituições de pagamento que emitem cartão pós-pago. Só o texto oficial das resoluções resolve essa dúvida.</p>
                     <p class="opiniao"><strong>Na prática:</strong> a trava dos 90 dias olha a dívida "no sistema", não só na sua casa. Isso exige consultar dados de outras instituições antes de ampliar limite. Modelos de crédito automatizados vão precisar dessa variável, e a decisão automatizada continua sujeita ao pedido de revisão do art. 20 da LGPD, tema que tratei no <a href="/artigo-politica-ia">artigo sobre política de uso de IA</a>.</p>
 
-                    <h2>O que revisar antes de julho de 2027</h2>
+                    <h2 id="o-que-revisar-antes-de-julho-de-2027">O que revisar antes de julho de 2027</h2>
                     <ul class="checklist">
                         <li>Mapeie a cadeia de cessão: quem origina, quem cede, para quem e em quanto tempo. É esse fluxo que o prazo mínimo e a retenção vão atingir.</li>
                         <li>Releia o contrato com a instituição parceira: quem arca com risco retido, coobrigação e custos de informação ao Banco Central depois da cessão.</li>
@@ -229,7 +245,7 @@
                     </ul>
                     <p>Para um retrato geral dos pontos jurídicos da empresa, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a organizar o que olhar primeiro.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>Quando as novas regras de crédito do CMN e do Banco Central começam a valer?</h3>
                     <p>A maior parte vale a partir de 1º de julho de 2027. As regras sobre venda de direitos creditórios para fora do Sistema Financeiro Nacional começam em 1º de novembro de 2027.</p>
                     <h3>Minha fintech ainda vai poder ceder carteira para FIDC?</h3>
@@ -241,7 +257,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Brasil, via Money Times, <a href="https://www.moneytimes.com.br/cmn-e-bc-anunciam-novas-regras-para-conter-endividamento-das-familias-fets/" target="_blank" rel="noopener noreferrer">CMN e BC anunciam novas regras para conter endividamento das famílias</a>, 26/11/2026.</li>
                         <li>Jornal do Comércio, <a href="https://www.jornaldocomercio.com/economia/2026/11/1271816-cmn-e-bc-aprovam-novas-medidas-sobre-concessao-de-credito-e-endividamento.html" target="_blank" rel="noopener noreferrer">CMN e BC aprovam novas medidas sobre concessão de crédito e endividamento</a>, 25/11/2026.</li>
@@ -261,6 +277,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-decreto-marco-legal-games-2026" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-decreto-marco-legal-games-2026.webp?v=b229f17874" type="image/webp"><img src="/assets/capas/artigo-decreto-marco-legal-games-2026.png?v=698f6b74d8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Decreto dos Games (13.138/2026): o que muda e quem acessa o fomento</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-cerebras-vida-util-ipo" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-caso-cerebras-vida-util-ipo.webp?v=a207534283" type="image/webp"><img src="/assets/capas/artigo-caso-cerebras-vida-util-ipo.png?v=05c9c793a6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">INVESTIMENTOS · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Cerebras: a premissa contábil que virou processo no IPO</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-mutuo-conversivel" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-mutuo-conversivel.webp?v=092fbeb3fb" type="image/webp"><img src="/assets/capas/artigo-mutuo-conversivel.png?v=913bf10c67" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">INVESTIMENTOS · GUIA</p>
+                        <h3 class="artigo-card-titulo">Mútuo conversível: como funciona, cláusulas essenciais e cuidados na captação</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

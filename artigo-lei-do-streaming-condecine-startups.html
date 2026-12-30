@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a Lei do Streaming e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,17 +158,31 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-10">10 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-10">10 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-lei-do-streaming-condecine-startups.webp?v=21932e0c0b" type="image/webp"><img src="/assets/capas/artigo-lei-do-streaming-condecine-startups.png?v=1aac2f3dd6" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada: &quot;A lei do streaming não para na Netflix.&quot; Referência ao PL 2.331/2022, à Condecine e à Ancine, com o logo GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-a-lei-do-streaming-aprovada-no-senado-preve">O que a Lei do Streaming aprovada no Senado prevê</a></li>
+                            <li><a href="#quem-fica-fora-e-quem-entra">Quem fica fora e quem entra</a></li>
+                            <li><a href="#o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</a></li>
+                            <li><a href="#sancao-vetos-e-prazos-o-que-acontece-agora">Sanção, vetos e prazos: o que acontece agora</a></li>
+                            <li><a href="#o-que-revisar-na-sua-startup">O que revisar na sua startup</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 9 de dezembro de 2026, o Senado aprovou o PL 2.331/2022, a chamada Lei do Streaming. O texto cria uma Condecine específica para plataformas de vídeo, impõe cota de obras brasileiras no catálogo e exige credenciamento na Ancine. A votação foi simbólica e o projeto vai direto à sanção presidencial, sem voltar à Câmara. Ainda não é lei.</p>
 
                     <p>A cobertura falou de Netflix, YouTube e TikTok. Faz sentido: é ali que está o dinheiro. Mas quem lê o texto com olho de founder percebe outra coisa. A régua de entrada da Condecine não é o faturamento de uma big tech. É o teto do Simples Nacional, R$ 4,8 milhões por ano. Isso coloca dentro da conversa a startup de vídeo de nicho, o app de canais ao vivo, a plataforma de criadores e até o produto que tem vídeo como um módulo entre outros.</p>
 
-                    <h2>O que a Lei do Streaming aprovada no Senado prevê</h2>
+                    <h2 id="o-que-a-lei-do-streaming-aprovada-no-senado-preve">O que a Lei do Streaming aprovada no Senado prevê</h2>
                     <p>O projeto alcança plataformas que atendem usuários no Brasil, mesmo com sede no exterior, em três categorias: vídeo sob demanda (VoD), compartilhamento de vídeos e TV linear pela internet, o que inclui os canais abertos ao espectador e bancados por anúncios, conhecidos como FAST. Segundo a Agência Senado e o TELETIME, os pontos centrais são estes:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Tema</th><th>VoD e TV por aplicativo</th><th>Compartilhamento de vídeos</th></tr></thead><tbody>
                         <tr><td>Isenção</td><td>Receita até o teto do Simples (R$ 4,8 milhões)</td><td>Receita até R$ 4,8 milhões</td></tr>
@@ -178,7 +194,7 @@
                     <p>Há ainda um desconto de 50% para quem tem mais da metade do catálogo composta por obras brasileiras. O abatimento de 60% não pode financiar produções próprias (os "originals"). A cota começa em 2% um ano após a publicação da lei e sobe 1,6 ponto percentual por ano até 10%. Ficam isentas da cota as plataformas com menos de 200 mil usuários no Brasil ou de nicho temático incompatível. Abaixo de R$ 96 milhões de receita, a plataforma fica dispensada da parte de obras independentes.</p>
                     <p>Também há regra de proeminência: obras nacionais precisam aparecer na página inicial, nas buscas e nas recomendações, sem anular a personalização por algoritmo. E, segundo a Agência Senado, as empresas terão 180 dias, contados da publicação, para se credenciar na Ancine.</p>
 
-                    <h2>Quem fica fora e quem entra</h2>
+                    <h2 id="quem-fica-fora-e-quem-entra">Quem fica fora e quem entra</h2>
                     <p>Pelo resumo oficial do Senado, ficam de fora conteúdos jornalísticos, eventos esportivos ao vivo, jogos eletrônicos, conteúdos religiosos, videoaulas educacionais e vídeos amadores não remunerados. A exclusão dos games conversa com o regime próprio do setor, que tratei no artigo sobre o <a href="/artigo-decreto-marco-legal-games-2026">Decreto do Marco Legal dos Games</a>.</p>
                     <p>Do lado de dentro, além dos óbvios, estão:</p>
                     <ul>
@@ -188,7 +204,7 @@
                         <li>produtos em que o vídeo é parte do pacote, como apps de bem-estar, clubes de assinatura e comunidades pagas.</li>
                     </ul>
 
-                    <h2>O ângulo que pouca gente está olhando</h2>
+                    <h2 id="o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</h2>
                     <h3>1. A régua é a do Simples, não a das big techs</h3>
                     <p>Uma plataforma de VoD com R$ 6 milhões de receita anual já passa da isenção. Os resumos falam em alíquota progressiva, mas não dizem se ela incide sobre toda a receita ou só sobre a parte que passa de cada faixa. No primeiro caso, 1,5% de R$ 6 milhões dá R$ 90 mil por ano antes de qualquer abatimento. No segundo, a conta cai para R$ 18 mil (1,5% de R$ 1,2 milhão). Em qualquer cenário, não quebra ninguém, mas é custo novo, recorrente, sobre receita bruta e não sobre lucro. Para quem opera com margem apertada, isso entra no preço.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o ponto mais sensível não é a alíquota. É a base incluir publicidade. Um app de canais FAST ou de vídeo com anúncio paga sobre o que fatura com anúncio, mesmo que boa parte dessa receita vá embora em repasse para quem licenciou o conteúdo. Vale acompanhar como o texto final e a regulamentação tratam esses repasses.</p>
@@ -207,11 +223,11 @@
                     <h3>5. A cota é a menor das preocupações para quem está começando</h3>
                     <p>Com isenção abaixo de 200 mil usuários e dispensa da parte independente abaixo de R$ 96 milhões, a cota tende a não alcançar a maior parte das startups no curto prazo. O que alcança é a obrigação de credenciamento e a proeminência, se aplicável. Os resumos não deixam claro se quem está isento da Condecine também precisa se credenciar. Esse é um ponto a conferir no texto final.</p>
 
-                    <h2>Sanção, vetos e prazos: o que acontece agora</h2>
+                    <h2 id="sancao-vetos-e-prazos-o-que-acontece-agora">Sanção, vetos e prazos: o que acontece agora</h2>
                     <p>Pela Constituição (art. 66, § 1º), o Presidente da República tem 15 dias úteis, contados do recebimento do projeto, para sancionar ou vetar, total ou parcialmente. Se ficar em silêncio, a sanção é tácita (art. 66, § 3º). Vetos podem mudar pontos discutidos aqui, e o Congresso ainda pode derrubá-los. Segundo a Agência Senado, as regras valem a partir da publicação, e é dela que contam os 180 dias de credenciamento e o primeiro ano da cota.</p>
                     <p>Para quem cobra assinatura de pessoa física, vale lembrar que o checkout já vinha sob pressão de outras frentes, como a <a href="/artigo-lei-mt-teste-gratis-cobranca-automatica">lei de Mato Grosso sobre teste grátis e cobrança automática</a>. A Lei do Streaming soma custo tributário e obrigação regulatória a esse cenário.</p>
 
-                    <h2>O que revisar na sua startup</h2>
+                    <h2 id="o-que-revisar-na-sua-startup">O que revisar na sua startup</h2>
                     <ul class="checklist">
                         <li>Mapeie se o seu produto se encaixa em VoD, compartilhamento de vídeo ou TV por aplicativo, e se algum conteúdo cai nas exclusões (jornalismo, esporte ao vivo, games, religioso, videoaula).</li>
                         <li>Calcule a receita bruta ligada a vídeo, incluindo publicidade, e compare com o teto do Simples e a faixa de R$ 96 milhões.</li>
@@ -220,7 +236,7 @@
                         <li>Acompanhe a sanção e marque os 180 dias de credenciamento na Ancine a partir da publicação.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A Lei do Streaming já está valendo?</h3>
                     <p>Não. O Senado aprovou o PL 2.331/2022 em 9 de dezembro de 2026 e o texto foi à sanção. O Presidente tem 15 dias úteis para sancionar ou vetar. Segundo a Agência Senado, as regras valem a partir da publicação da lei.</p>
                     <h3>Minha startup fatura menos de R$ 4,8 milhões por ano. Paga Condecine?</h3>
@@ -234,7 +250,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Senado, <a href="https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao" target="_blank" rel="noopener noreferrer">Senado aprova regulação do streaming, que vai à sanção</a>, 09/12/2026.</li>
                         <li>TELETIME, <a href="https://teletime.com.br/09/12/2026/lei-do-streaming-e-aprovada-no-senado-e-vai-a-sancao/" target="_blank" rel="noopener noreferrer">Lei do Streaming é aprovada no Senado e vai à sanção</a>, 09/12/2026.</li>
@@ -254,6 +270,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-dos-postes-provedores-de-internet" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · TELECOM E INFRAESTRUTURA</p>
+                        <h3 class="artigo-card-titulo">Lei dos postes (Lei 15.570/2026): o que muda para provedores de internet e para quem compra um</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

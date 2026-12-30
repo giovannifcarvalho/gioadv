@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o caso Google Gemini e o ECA Digital e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,7 +158,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-18">18 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-18">18 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -164,11 +166,26 @@
                 <picture><source srcset="/assets/capas/artigo-caso-google-gemini-criancas-eca-digital.webp?v=a08d637804" type="image/webp"><img src="/assets/capas/artigo-caso-google-gemini-criancas-eca-digital.png?v=4489164d60" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: LGPD e IA, análise de caso. Título: A IA que não podia vir ligada. Referência: Caso Google, Lei 15.211/2025 (ECA Digital). Logo Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-aconteceu-no-caso-google-e-gemini">O que aconteceu no caso Google e Gemini?</a></li>
+                            <li><a href="#por-que-ligar-um-recurso-por-padrao-virou-problema-juridico">Por que ligar um recurso por padrão virou problema jurídico?</a></li>
+                            <li><a href="#o-que-a-lei-brasileira-diz-sobre-ia-em-produtos-usados-por-criancas">O que a lei brasileira diz sobre IA em produtos usados por crianças?</a></li>
+                            <li><a href="#quem-decide-ligar-a-ia-a-empresa-a-escola-ou-os-pais">Quem decide ligar a IA: a empresa, a escola ou os pais?</a></li>
+                            <li><a href="#por-que-o-problema-esta-no-lancamento-e-nao-na-ia">Por que o problema está no lançamento, e não na IA?</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 16 de dezembro de 2026, o Google aceitou pagar US$ 1 bilhão para encerrar uma ação da Federal Trade Commission (FTC), a agência americana de defesa do consumidor. Segundo a FTC, a empresa ligou o Gemini, seu assistente de inteligência artificial, por padrão para crianças com menos de 13 anos, sem aviso claro e sem consentimento dos pais e das escolas. A manchete é o valor. A lição para quem tem uma startup é outra: o risco jurídico não estava na IA, e sim na decisão de produto de entregar o recurso já ligado para quem já era usuário.</p>
 
                     <p>No Brasil, essa decisão tem nome na lei desde 17 de março de 2026, quando entrou em vigor o ECA Digital (Lei 15.211/2025). E ele alcança muito mais empresas do que as edtechs.</p>
 
-                    <h2>O que aconteceu no caso Google e Gemini?</h2>
+                    <h2 id="o-que-aconteceu-no-caso-google-e-gemini">O que aconteceu no caso Google e Gemini?</h2>
                     <p>Os fatos abaixo são os descritos pela FTC e pela imprensa. O Google discorda da versão da agência e fez o acordo sem admitir nem negar as acusações.</p>
                     <ul>
                         <li><strong>Abril de 2025:</strong> segundo a FTC, o Google atualizou o aviso de privacidade mostrado aos pais que criam contas infantis. A menção ao Gemini e à IA generativa só aparecia depois de um clique em "mostrar mais", e quem já tinha conta não foi avisado de que o recurso seria ativado.</li>
@@ -177,7 +194,7 @@
                     </ul>
                     <p>O acordo ainda depende de homologação judicial. Pelo texto, o Google só poderá ativar o Gemini em novas contas infantis ou escolares se pais ou administradores escolares optarem por isso antes; terá de oferecer uma busca sem os recursos de IA, sem cobrar mais por ela; e terá de apagar dados coletados de crianças pelo Gemini sem consentimento. No mesmo dia, o Google anunciou que escolas no mundo todo poderão usar a busca sem os recursos de IA.</p>
 
-                    <h2>Por que ligar um recurso por padrão virou problema jurídico?</h2>
+                    <h2 id="por-que-ligar-um-recurso-por-padrao-virou-problema-juridico">Por que ligar um recurso por padrão virou problema jurídico?</h2>
                     <p>O caso não discute se a IA é boa para crianças. Discute três escolhas de produto comuns em qualquer startup:</p>
                     <ul>
                         <li><strong>o padrão:</strong> o recurso chegou ligado, e quem não quisesse teria de agir;</li>
@@ -186,7 +203,7 @@
                     </ul>
                     <p>Num produto para adultos, nenhuma delas é ilegal em si. Num produto que crianças usam, as três viram risco, porque a lei inverte a lógica: quem quer menos proteção é que tem de escolher.</p>
 
-                    <h2>O que a lei brasileira diz sobre IA em produtos usados por crianças?</h2>
+                    <h2 id="o-que-a-lei-brasileira-diz-sobre-ia-em-produtos-usados-por-criancas">O que a lei brasileira diz sobre IA em produtos usados por crianças?</h2>
                     <p>O caso segue a lei americana. A brasileira aponta na mesma direção e, em alguns pontos, vai além.</p>
                     <ul>
                         <li><strong>Quem está coberto:</strong> o ECA Digital vale para produtos e serviços de tecnologia direcionados a crianças e adolescentes ou de "acesso provável" por eles (art. 1º). O parágrafo único considera provável o acesso quando o uso é atrativo para esse público, quando o acesso é fácil ou quando há risco relevante à privacidade, à segurança ou ao desenvolvimento deles. Não é preciso ser uma edtech.</li>
@@ -198,16 +215,16 @@
                     <p>A fiscalização do ECA Digital cabe à ANPD, designada pelo Decreto 12.622/2025. A multa pode chegar a 10% do faturamento do grupo econômico no Brasil no último exercício ou, sem esse dado, de R$ 10 a R$ 1.000 por usuário cadastrado, com teto de R$ 50 milhões por infração (art. 35, II). Suspensão e proibição de atividades dependem de decisão judicial.</p>
                     <p class="opiniao"><strong>Na prática:</strong> a pergunta certa não é "meu produto é para crianças?", e sim "crianças conseguem e querem usá-lo?". Um jogo casual ou um chatbot aberto podem estar no alcance do ECA Digital.</p>
 
-                    <h2>Quem decide ligar a IA: a empresa, a escola ou os pais?</h2>
+                    <h2 id="quem-decide-ligar-a-ia-a-empresa-a-escola-ou-os-pais">Quem decide ligar a IA: a empresa, a escola ou os pais?</h2>
                     <p>O acordo dá a resposta americana: pais, para contas familiares, e a escola, para contas escolares. No Brasil, a resposta depende do papel de cada um no tratamento de dados. Quando a startup vende para escolas, é comum que a escola seja a <a href="/glossario#controlador-e-operador">controladora</a> dos dados dos alunos e a empresa atue como operadora, tratando os dados segundo as instruções da escola. Nesse desenho, ligar um recurso novo de IA para os alunos sem combinar com a escola pode significar agir fora das instruções do controlador, e a operadora responde solidariamente pelos danos quando descumpre a lei ou essas instruções (LGPD, art. 42, § 1º, I).</p>
                     <p>O contrato com a escola costuma ser o ponto fraco: trata de preço e suporte, e raramente diz quem autoriza funcionalidades novas e quem avisa os pais.</p>
 
-                    <h2>Por que o problema está no lançamento, e não na IA?</h2>
+                    <h2 id="por-que-o-problema-esta-no-lancamento-e-nao-na-ia">Por que o problema está no lançamento, e não na IA?</h2>
                     <p class="opiniao"><strong>Minha leitura:</strong> o caso mostra que, para empresas de tecnologia, o lançamento de um recurso é um evento jurídico. A maioria das startups revisa os termos de uso uma vez e depois lança recursos toda semana sem olhar de novo. Só que o consentimento e as bases legais foram pensados para o produto que existia quando o usuário aceitou. Cada flag ligada para a base inteira é uma pequena mudança de contrato com o usuário.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o detalhe mais perigoso do caso, segundo a FTC, é que o Google tinha planejado uma versão própria para crianças, com consentimento dos pais, e abandonou o plano apesar de alertas internos. Documento interno assim pesa porque mostra que o risco era conhecido. A lição não é parar de registrar alertas, e sim criar o fluxo que obriga alguém a responder a eles antes do lançamento.</p>
                     <p>Para quem está montando regras internas, a <a href="/artigo-politica-ia">política de uso de IA</a> é um bom ponto de partida, desde que trate também da IA que a empresa oferece, e não só da que o time usa.</p>
 
-                    <h2>O que revisar na sua empresa?</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</h2>
                     <p>O que me parece prudente revisar:</p>
                     <ul class="checklist">
                         <li><strong>Teste de "acesso provável":</strong> registre por escrito se crianças e adolescentes usam ou podem usar o produto, com base em dados de uso e no público das campanhas.</li>
@@ -216,7 +233,7 @@
                         <li><strong>Contrato com escolas e parceiros B2B:</strong> deixe claro quem é controlador e quem é operador, quem autoriza funcionalidades novas e quem informa os pais.</li>
                         <li><strong>Mapa de riscos e relatório de impacto:</strong> para dados de crianças e adolescentes, mantenha o mapeamento previsto no art. 16 do ECA Digital pronto para ser entregue à ANPD. A <a href="/artigo-adequacao-lgpd">adequação à LGPD</a> feita uma vez e nunca revisada não cobre recursos lançados depois.</li>
                     </ul>
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O que o Google fez de errado, segundo a FTC?</h3>
                     <p>Segundo a FTC, o Google ativou o Gemini por padrão para crianças com menos de 13 anos sem aviso adequado e sem consentimento dos pais e das escolas, e não deu a eles como desligar o recurso na busca. O Google discorda dessa versão e fez o acordo sem admitir as acusações.</p>
                     <h3>O ECA Digital já está em vigor?</h3>
@@ -230,7 +247,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Federal Trade Commission, <a href="https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini" target="_blank" rel="noopener noreferrer">Google Gemini (FTC v. Google LLC, processo 242-3011): petição inicial e acordo</a>, 16/12/2026.</li>
                         <li>Bloomberg Línea, <a href="https://www.bloomberglinea.com.br/tech/google-pagara-us-1-bilhao-e-permitira-que-escolas-limitem-o-uso-da-ia-nas-buscas/" target="_blank" rel="noopener noreferrer">Google pagará US$ 1 bilhão e permitirá que escolas limitem o uso da IA nas buscas</a>, 16/12/2026.</li>
@@ -253,6 +270,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-venda-de-dados-startup-que-fecha" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-venda-de-dados-startup-que-fecha.webp?v=e5250f0663" type="image/webp"><img src="/assets/capas/artigo-venda-de-dados-startup-que-fecha.png?v=8a82954152" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD E IA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Startup que fecha pode vender seus dados para treinar IA? O que a LGPD permite</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-gol-vazamento-de-dados-golpe" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.webp?v=89f0ee47a9" type="image/webp"><img src="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.png?v=7f670833ad" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Gol: o vazamento de dados comuns que vira roteiro de golpe</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-rnds-dados-de-saude-healthtechs" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-rnds-dados-de-saude-healthtechs.webp?v=db9d7fa6da" type="image/webp"><img src="/assets/capas/artigo-rnds-dados-de-saude-healthtechs.png?v=15e89b1ae8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD E PROTEÇÃO DE DADOS · SAÚDE DIGITAL</p>
+                        <h3 class="artigo-card-titulo">Rede Nacional de Dados em Saúde: o que o PL aprovado na Câmara muda para healthtechs</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

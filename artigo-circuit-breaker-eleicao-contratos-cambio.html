@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -120,9 +121,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre volatilidade e contratos em moeda estrangeira e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -143,7 +145,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-10-26">26 de outubro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-10-26">26 de outubro de 2026</time> · 6 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -151,20 +153,35 @@
                 <picture><source srcset="/assets/capas/artigo-circuit-breaker-eleicao-contratos-cambio.webp?v=159c01d9ca" type="image/webp"><img src="/assets/capas/artigo-circuit-breaker-eleicao-contratos-cambio.png?v=80fc39ccc1" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em verde e dourado com o título &quot;O freio que seus contratos não têm.&quot;, sobre câmbio e contratos após o circuit breaker de 26/10/2026." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-aconteceu-em-26-de-outubro-de-2026">O que aconteceu em 26 de outubro de 2026?</a></li>
+                            <li><a href="#como-funciona-o-circuit-breaker-e-por-que-isso-importa-para-quem-nao-opera-na-bolsa">Como funciona o circuit breaker e por que isso importa para quem não opera na bolsa?</a></li>
+                            <li><a href="#quem-e-afetado-pela-alta-do-dolar">Quem é afetado pela alta do dólar?</a></li>
+                            <li><a href="#da-para-revisar-o-contrato-por-onerosidade-excessiva">Dá para revisar o contrato por onerosidade excessiva?</a></li>
+                            <li><a href="#o-que-a-eleicao-nao-muda">O que a eleição não muda?</a></li>
+                            <li><a href="#o-que-revisar-nos-contratos-agora">O que revisar nos contratos agora?</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 26 de outubro de 2026, no primeiro pregão depois do segundo turno, a B3 acionou o <strong>circuit breaker</strong> pela primeira vez desde março de 2020. Na mesma manhã, o dólar chegou a R$ 5,60. A bolsa tem um mecanismo automático para parar quando a queda passa de 10%. A maioria dos contratos de uma startup não tem nada parecido, e é aí que o assunto deixa de ser de mercado e vira jurídico.</p>
 
                     <p>Este texto não trata de quem ganhou a eleição. Trata do que um dia de volatilidade extrema revela na estrutura contratual de quem compra em moeda estrangeira e vende em reais.</p>
 
-                    <h2>O que aconteceu em 26 de outubro de 2026?</h2>
+                    <h2 id="o-que-aconteceu-em-26-de-outubro-de-2026">O que aconteceu em 26 de outubro de 2026?</h2>
                     <p>Lula foi reeleito com 51,79% dos votos válidos, contra 48,21% de Flávio Bolsonaro, com 100% das urnas totalizadas.</p>
                     <p>Na abertura de segunda-feira, a B3 acionou o circuit breaker às 9h57, ainda no leilão de abertura. Pelas regras da bolsa, a negociação para por 30 minutos quando o Ibovespa cai 10% em relação ao fechamento anterior. Se a queda chegar a 15% depois da reabertura, há uma nova parada, de uma hora.</p>
                     <p>O dólar, que tinha fechado a sexta-feira em R$ 4,9930, chegou a R$ 5,60 por volta das 9h40. Analistas atribuíram o movimento ao desmonte de posições montadas na expectativa de outro resultado nas urnas.</p>
 
-                    <h2>Como funciona o circuit breaker e por que isso importa para quem não opera na bolsa?</h2>
+                    <h2 id="como-funciona-o-circuit-breaker-e-por-que-isso-importa-para-quem-nao-opera-na-bolsa">Como funciona o circuit breaker e por que isso importa para quem não opera na bolsa?</h2>
                     <p>O circuit breaker é uma regra simples: um gatilho objetivo (10%), uma consequência conhecida (parar 30 minutos) e um prazo definido. Todos sabem dela antes da crise. Ninguém precisa negociar, no meio do pânico, se a bolsa deve ou não parar.</p>
                     <p>Um contrato bem desenhado faz o mesmo com o câmbio. Ele define antes o que acontece se o dólar passar de determinado patamar: quem absorve a variação, a partir de quando e com qual taxa de referência. Um contrato sem isso deixa a discussão para depois, quando as partes já estão em lados opostos.</p>
 
-                    <h2>Quem é afetado pela alta do dólar?</h2>
+                    <h2 id="quem-e-afetado-pela-alta-do-dolar">Quem é afetado pela alta do dólar?</h2>
                     <ul>
                         <li>Startups de SaaS que pagam cloud, APIs e licenças em dólar e cobram assinaturas em reais (vale reler as <a href="/artigo-contrato-de-saas">cláusulas essenciais de um contrato de SaaS</a>).</li>
                         <li>Empresas que importam hardware ou equipamentos.</li>
@@ -172,16 +189,16 @@
                         <li>Quem está no meio de uma rodada de investimento ou de uma venda com pagamento condicionado a metas futuras, como o <a href="/glossario#earn-out">earn-out</a>.</li>
                     </ul>
 
-                    <h2>Dá para revisar o contrato por onerosidade excessiva?</h2>
+                    <h2 id="da-para-revisar-o-contrato-por-onerosidade-excessiva">Dá para revisar o contrato por onerosidade excessiva?</h2>
                     <p>O art. 478 do Código Civil permite pedir a resolução do contrato quando a prestação de uma das partes se torna excessivamente onerosa, com extrema vantagem para a outra, em razão de acontecimentos extraordinários e imprevisíveis. O art. 479 permite à outra parte evitar a resolução oferecendo modificar as condições.</p>
                     <p>O art. 421-A, incluído pela Lei 13.874/2019, presume que contratos civis e empresariais são paritários e simétricos. Ele diz que a revisão contratual só ocorre de maneira excepcional e limitada. Ele também permite que as partes estabeleçam parâmetros objetivos para a revisão ou a resolução.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a volatilidade cambial em torno de uma eleição presidencial dificilmente passa no teste do "imprevisível". O mercado vinha precificando cenários havia meses. O ponto que quase ninguém olha é o inciso I do art. 421-A: a própria lei convida as empresas a criar seu circuit breaker contratual, com gatilhos objetivos definidos antes. Quem não fez isso tende a depender de negociação, não de direito.</p>
 
-                    <h2>O que a eleição não muda?</h2>
+                    <h2 id="o-que-a-eleicao-nao-muda">O que a eleição não muda?</h2>
                     <p>O calendário da reforma tributária está em lei complementar. Pela LC 214/2025, PIS e Cofins deixam de existir em 1º de janeiro de 2027, e a CBS passa a ser cobrada com alíquota cheia (o debate sobre a forma de cobrança está no artigo sobre o <a href="/artigo-split-payment-reforma-tributaria">split payment</a>). Mudar esse calendário exigiria nova lei complementar; o resultado da eleição, por si só, não altera prazo nenhum.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o risco de câmbio é o que aparece no noticiário. O risco de transição tributária é o que já tem data marcada. Um contrato de longo prazo assinado agora atravessa os dois.</p>
 
-                    <h2>O que revisar nos contratos agora?</h2>
+                    <h2 id="o-que-revisar-nos-contratos-agora">O que revisar nos contratos agora?</h2>
                     <ul class="checklist">
                         <li>Liste os contratos em que o custo está em moeda estrangeira e a receita em reais.</li>
                         <li>Verifique se há cláusula de reajuste, teto, banda cambial ou repasse, e qual taxa de referência ela usa (PTAX de qual data?).</li>
@@ -193,7 +210,7 @@
                     </ul>
                     <p class="opiniao"><strong>Na prática:</strong> nada disso depende do fechamento do pregão. É leitura de contrato, e dá para fazer antes da próxima fatura.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>O que é circuit breaker?</h3>
                     <p>É a interrupção automática das negociações na B3 quando o Ibovespa cai 10% em relação ao fechamento anterior. No primeiro estágio, a parada dura 30 minutos.</p>
@@ -209,7 +226,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>TRE-SP, <a href="https://www.tre-sp.jus.br/comunicacao/noticias/2026/Outubro/eleicoes-2026-lula-e-reeleito-presidente-da-republica-confira-resultado-do-2o-turno-em-sp" target="_blank" rel="noopener noreferrer">Eleições 2026: Lula é reeleito presidente da República</a>, 25/10/2026.</li>
                         <li>InfoMoney, <a href="https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26102026/" target="_blank" rel="noopener noreferrer">Ibovespa ao vivo: Ibovespa desaba após reeleição de Lula e circuit breaker</a>, 26/10/2026.</li>
@@ -231,6 +248,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-contrato-de-saas" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-contrato-de-saas.webp?v=0a3dc4eed8" type="image/webp"><img src="/assets/capas/artigo-contrato-de-saas.png?v=e546a0c711" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">CONTRATOS · GUIA</p>
+                        <h3 class="artigo-card-titulo">Contrato de SaaS: as cláusulas que não podem faltar</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-roblox-promessa-de-seguranca" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-caso-roblox-promessa-de-seguranca.webp?v=bba16b2506" type="image/webp"><img src="/assets/capas/artigo-caso-roblox-promessa-de-seguranca.png?v=8efc2d95a6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO DO CONSUMIDOR · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Roblox: a promessa de segurança que vira obrigação</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-obsolescencia-programada-direito-ao-reparo" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-obsolescencia-programada-direito-ao-reparo.webp?v=f88eddb5c9" type="image/webp"><img src="/assets/capas/artigo-obsolescencia-programada-direito-ao-reparo.png?v=f440f731de" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO DO CONSUMIDOR · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Obsolescência programada: o que o PL 805/2024 muda para quem vende hardware</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

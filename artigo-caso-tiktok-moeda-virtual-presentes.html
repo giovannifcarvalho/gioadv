@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o caso TikTok e as moedas virtuais da LIVE e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,17 +150,32 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-27">27 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-27">27 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde-escura com moldura dourada. No alto, a categoria Regulação · Análise de caso; ao centro, o título A moeda do app também tem regra.; embaixo, Caso TikTok · CDC e Lei 12.865/2013 e o monograma GC de Giovanni de Carvalho, Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-aconteceu-no-caso-tiktok-em-michigan">O que aconteceu no caso TikTok em Michigan?</a></li>
+                            <li><a href="#como-funciona-a-moeda-da-live">Como funciona a moeda da LIVE?</a></li>
+                            <li><a href="#por-que-isso-e-um-problema-juridico-e-nao-so-de-produto">Por que isso é um problema jurídico, e não só de produto?</a></li>
+                            <li><a href="#o-que-a-lei-brasileira-diz-sobre-moeda-virtual-em-app">O que a lei brasileira diz sobre moeda virtual em app?</a></li>
+                            <li><a href="#onde-esta-o-risco-que-quase-ninguem-olha">Onde está o risco que quase ninguém olha?</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 23 de dezembro de 2026, a procuradora-geral de Michigan, Dana Nessel, processou o TikTok na Justiça estadual. A cobertura falou de algoritmo viciante e segurança de crianças. Mas a ação traz um ponto que interessa a qualquer startup que vende moeda virtual dentro do app: segundo o estado, o TikTok escondeu o custo real das moedas da LIVE e a comissão que fica com a plataforma. O caso TikTok mostra que a moeda virtual não é só uma tela de compra. Ela tem regra de preço, regra de idade e, dependendo do desenho, pode chegar à regra de pagamentos.</p>
 
                     <p>Em 20 de dezembro, o blog tratou da <a href="/artigo-caso-meta-tiktok-anuncios-de-bets">ação da AGU sobre os anúncios de bets no TikTok</a>. Aqui o assunto é outro: o dinheiro que o usuário põe dentro da plataforma.</p>
 
-                    <h2>O que aconteceu no caso TikTok em Michigan?</h2>
+                    <h2 id="o-que-aconteceu-no-caso-tiktok-em-michigan">O que aconteceu no caso TikTok em Michigan?</h2>
                     <p>A sequência, pelo que foi divulgado até 26 de dezembro de 2026:</p>
                     <ul>
                         <li><strong>9 de dezembro de 2026:</strong> o estado enviou ao TikTok um aviso formal de que entraria com a ação, segundo o comunicado da procuradoria.</li>
@@ -169,16 +186,16 @@
                     </ul>
                     <p>Até 26 de dezembro, não havia resposta pública do TikTok nas reportagens consultadas. Tudo acima é a versão do estado de Michigan, sob lei americana. O que segue explica a mecânica e a lição para quem opera no Brasil, sem dizer quem tem razão.</p>
 
-                    <h2>Como funciona a moeda da LIVE?</h2>
+                    <h2 id="como-funciona-a-moeda-da-live">Como funciona a moeda da LIVE?</h2>
                     <p>O usuário compra moedas (as TikTok Coins) com dinheiro real. Com elas, envia presentes virtuais aos criadores durante as transmissões ao vivo. O criador recebe recompensas que, cumpridos os requisitos, podem ser convertidas em dinheiro. Pelas regras do próprio TikTok, só maiores de 18 anos podem usar moedas e presentes.</p>
                     <p>Repare no caminho do dinheiro. Ele entra por um usuário, passa por uma moeda que só existe dentro da plataforma e sai na conta de outro usuário. No meio, a plataforma fica com uma parte. É esse desenho que transforma uma tela de compra em três problemas jurídicos diferentes.</p>
 
-                    <h2>Por que isso é um problema jurídico, e não só de produto?</h2>
+                    <h2 id="por-que-isso-e-um-problema-juridico-e-nao-so-de-produto">Por que isso é um problema jurídico, e não só de produto?</h2>
                     <p>Primeiro, preço. Quem compra moedas sabe quanto pagou, mas raramente sabe quanto chega ao criador. Se a comissão pesa na decisão de compra, ela é informação sobre o preço.</p>
                     <p>Segundo, idade. Uma regra interna de 18 anos que não é verificada vira prova contra a empresa: mostra que ela sabia do risco e não montou o controle.</p>
                     <p>Terceiro, pagamento. Uma moeda que só compra serviços da própria empresa é, na prática, um crédito pré-pago. Uma moeda que leva valor de uma pessoa para outra, e termina em saque, começa a se parecer com um serviço de pagamento. É exatamente essa a tese de Michigan sobre a falta de registro como transmissor de dinheiro.</p>
 
-                    <h2>O que a lei brasileira diz sobre moeda virtual em app?</h2>
+                    <h2 id="o-que-a-lei-brasileira-diz-sobre-moeda-virtual-em-app">O que a lei brasileira diz sobre moeda virtual em app?</h2>
                     <ul>
                         <li><strong>Código de Defesa do Consumidor:</strong> o consumidor tem direito a informação adequada e clara sobre o preço (art. 6º, III), e a oferta precisa ter informações corretas, claras e precisas (art. 31). A publicidade é enganosa por omissão quando deixa de informar dado essencial do produto ou serviço (art. 37, § 3º). E é prática abusiva se aproveitar da fraqueza ou da ignorância do consumidor em razão da idade (art. 39, IV).</li>
                         <li><strong>ECA Digital (Lei 15.211/2025, em vigor desde 17 de março de 2026):</strong> vale para produtos direcionados a crianças e adolescentes ou de acesso provável por eles (art. 1º). A ferramenta de supervisão parental precisa permitir que os pais restrinjam compras e transações financeiras (art. 18, II). A lei define monetização incluindo doações a quem publica conteúdo (art. 2º, XI) e proíbe caixas de recompensa (loot boxes) em jogos para esse público (art. 20). A multa pode chegar a 10% do faturamento do grupo no Brasil ou, sem faturamento, a R$ 50 milhões por infração (art. 35, II).</li>
@@ -188,12 +205,12 @@
                     </ul>
                     <p>O ECA Digital já apareceu aqui no <a href="/artigo-caso-google-gemini-criancas-eca-digital">caso Google e Gemini</a>, sobre recurso de IA ligado por padrão. No caso das moedas, o ponto é outro: a compra.</p>
 
-                    <h2>Onde está o risco que quase ninguém olha?</h2>
+                    <h2 id="onde-esta-o-risco-que-quase-ninguem-olha">Onde está o risco que quase ninguém olha?</h2>
                     <p>No saque. A discussão sobre moeda virtual costuma parar na tela de compra. Mas o desenho que mais pesa é o da saída. Enquanto a moeda só compra o que a própria empresa vende, ela fica perto do crédito pré-pago e do programa de fidelidade. Quando a moeda vira presente, o presente vira recompensa e a recompensa vira dinheiro na conta de outro usuário, a plataforma passou a levar valor de uma pessoa para outra.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a exceção de propósito limitado da Resolução BCB 150 fala em instrumento aceito na rede de uma mesma empresa. Quando quem recebe o valor é o criador, e não a plataforma, essa exceção fica mais difícil de sustentar, e o argumento que sobra é o do volume. Isso não quer dizer que toda plataforma com gorjeta precise de autorização do Banco Central. Quer dizer que a pergunta deve ser feita no desenho do produto, e não depois que a operação cresceu.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a comissão é o outro ponto cego. Muitas plataformas informam a taxa ao criador, no contrato de monetização, e não a quem compra a moeda. Pelo CDC, a pergunta é se esse dado é essencial para quem paga. Num presente enviado a uma pessoa, eu tenderia a dizer que sim: o comprador quer saber quanto chega a quem ele quis apoiar.</p>
 
-                    <h2>O que revisar na sua empresa?</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</h2>
                     <p>Nada aqui é receita única. É o que me parece prudente revisar a partir do caso, se o seu app vende moeda, crédito, gorjeta ou presente virtual:</p>
                     <ul class="checklist">
                         <li><strong>Preço claro na compra:</strong> o valor em reais de cada pacote, o que a moeda compra e, se parte do valor vai para outro usuário, quanto fica com a plataforma.</li>
@@ -204,7 +221,7 @@
                     </ul>
                     <p>Para um ponto de partida, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a mapear o que já existe na sua estrutura.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>O TikTok foi condenado em Michigan?</h3>
                     <p>Não. A ação foi ajuizada em 23 de dezembro de 2026 e, até 26 de dezembro, não havia decisão nem resposta pública do TikTok nas reportagens consultadas. As acusações são do estado de Michigan e ainda serão discutidas na Justiça.</p>
@@ -220,7 +237,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Procuradoria-Geral de Michigan, <a href="https://www.michigan.gov/ag/news/press-releases/2026/12/23/ag-nessel-sues-tiktok-over-harm-to-michigan-children" target="_blank" rel="noopener noreferrer">AG Nessel Sues TikTok Over Harm to Michigan Children</a>, 23/12/2026.</li>
                         <li>CBS Detroit, <a href="https://cbsnews.com/detroit/news/michigan-ag-dana-nessel-lawsuit-tiktok/" target="_blank" rel="noopener noreferrer">Michigan AG Nessel alleges TikTok misled parents, children about app's safety in new lawsuit</a>, 23/12/2026.</li>
@@ -243,6 +260,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-dos-postes-provedores-de-internet" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · TELECOM E INFRAESTRUTURA</p>
+                        <h3 class="artigo-card-titulo">Lei dos postes (Lei 15.570/2026): o que muda para provedores de internet e para quem compra um</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-do-streaming-condecine-startups" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-do-streaming-condecine-startups.webp?v=21932e0c0b" type="image/webp"><img src="/assets/capas/artigo-lei-do-streaming-condecine-startups.png?v=1aac2f3dd6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · AUDIOVISUAL E STREAMING</p>
+                        <h3 class="artigo-card-titulo">Lei do Streaming: o que o PL aprovado no Senado muda para startups de vídeo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

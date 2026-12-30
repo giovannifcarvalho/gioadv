@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a Portaria 713 do Inmetro e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,17 +150,30 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-02">2 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-02">2 de dezembro de 2026</time> · 7 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-inmetro-portaria-713-marketplaces.webp?v=cba7e91662" type="image/webp"><img src="/assets/capas/artigo-inmetro-portaria-713-marketplaces.png?v=cf6d31f7b2" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Regulação · Comércio eletrônico, o título O anúncio agora precisa provar o selo, e a referência Portaria Inmetro 713/2026 · Lei 9.933/1999, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-a-portaria-713-do-inmetro-exige-dos-anuncios">O que a Portaria 713 do Inmetro exige dos anúncios</a></li>
+                            <li><a href="#quem-e-afetado-pela-fiscalizacao-do-inmetro-no-e-commerce">Quem é afetado pela fiscalização do Inmetro no e-commerce</a></li>
+                            <li><a href="#o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</a></li>
+                            <li><a href="#o-que-revisar-na-sua-operacao-agora">O que revisar na sua operação agora</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 1º de dezembro de 2026, o Diário Oficial da União publicou, em edição extra, a Portaria Inmetro nº 713, assinada em 17 de novembro. Ela cria o regulamento de fiscalização do Inmetro no comércio eletrônico e vale desde a publicação. Na prática, a portaria leva para o anúncio on-line as regras que o fiscal já cobrava na prateleira da loja física. E dá ao Inmetro um caminho direto até o marketplace: notificar a plataforma para tirar a oferta irregular do ar em 2 dias úteis.</p>
 
                     <p>A notícia saiu como "Inmetro aperta Amazon, Shopee e Mercado Livre". Minha leitura é outra: as grandes plataformas já têm times para isso. Quem mais sente a Portaria 713 é o marketplace de nicho, a startup de hardware que vende direto ao consumidor e quem vende por rede social ou aplicativo de mensagem.</p>
 
-                    <h2>O que a Portaria 713 do Inmetro exige dos anúncios</h2>
+                    <h2 id="o-que-a-portaria-713-do-inmetro-exige-dos-anuncios">O que a Portaria 713 do Inmetro exige dos anúncios</h2>
                     <p>O ponto de partida é simples: produto que precisa de certificação do Inmetro na loja física também precisa dela no anúncio. E o anúncio tem de mostrar isso. Segundo o resumo do ato publicado, as principais exigências são estas:</p>
                     <ul>
                         <li><strong>Imagem que comprova:</strong> as fotos precisam permitir a leitura do número de registro e dos dados técnicos do selo de conformidade e, quando for o caso, da etiqueta de eficiência energética (ENCE). A imagem precisa ser do produto vendido. Foto parcial, distorcida ou só ilustrativa não serve.</li>
@@ -169,7 +184,7 @@
                     </ul>
                     <p>As punições são as que o Inmetro já aplica com base na Lei 9.933/1999: advertência, multa, interdição, apreensão e inutilização do produto.</p>
 
-                    <h2>Quem é afetado pela fiscalização do Inmetro no e-commerce</h2>
+                    <h2 id="quem-e-afetado-pela-fiscalizacao-do-inmetro-no-e-commerce">Quem é afetado pela fiscalização do Inmetro no e-commerce</h2>
                     <p>O regulamento alcança ofertas feitas em sites, aplicativos e outros meios digitais, tanto pelo próprio vendedor quanto por intermediários. O resumo do ato cita expressamente marketplaces, redes sociais e plataformas de mensagem. Isso inclui:</p>
                     <ul>
                         <li>marketplaces, generalistas ou de nicho (eletrônicos, ferramentas, artigos infantis, moda);</li>
@@ -179,7 +194,7 @@
                     </ul>
                     <p>O que puxa a portaria é o produto, não o tamanho da empresa. Se o item está sujeito a certificação compulsória, como capacetes, eletrodomésticos e equipamentos eletrônicos, a regra vale para o anúncio.</p>
 
-                    <h2>O ângulo que pouca gente está olhando</h2>
+                    <h2 id="o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</h2>
                     <h3>1. Um "notice and takedown" com relógio, fora do Marco Civil</h3>
                     <p>Quando se fala em responsabilidade de plataforma, a conversa costuma ir para o Marco Civil da Internet (Lei 12.965/2014) e para a discussão sobre ordem judicial. A Portaria 713 segue outro caminho: o poder de fiscalização administrativa do Inmetro. Não há juiz no meio. Há uma notificação e um prazo de 2 dias úteis.</p>
                     <p>Na minuta que passou por consulta pública em fevereiro de 2026, o desenho era ainda mais claro. O vendedor responde pela conformidade do produto. A plataforma é punida por atrapalhar a fiscalização, e isso incluía não retirar o anúncio no prazo e não entregar, em 10 dias, os dados do vendedor (nome, CPF ou CNPJ, contatos, endereço e local onde guarda o estoque).</p>
@@ -203,7 +218,7 @@
                     <p>Muita marca pequena começa vendendo por perfil e mensagem, sem página de produto estruturada. A portaria cita redes sociais e plataformas de mensagem entre os meios alcançados. A mesma lógica de checkout que vimos na <a href="/artigo-lei-mt-teste-gratis-cobranca-automatica">lei de Mato Grosso sobre teste grátis</a> se repete aqui: a regra muda o produto, não só o texto jurídico.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> para quem vende produto certificado por catálogo de mensagem, o caminho mais seguro é tratar cada item do catálogo como um anúncio completo, com foto do selo e dados técnicos. Isso já era exigido em boa parte pelo Decreto 7.962/2013, que obriga o comércio eletrônico a identificar o fornecedor, com nome e CNPJ ou CPF.</p>
 
-                    <h2>O que revisar na sua operação agora</h2>
+                    <h2 id="o-que-revisar-na-sua-operacao-agora">O que revisar na sua operação agora</h2>
                     <ul class="checklist">
                         <li>Liste quais produtos do seu catálogo, ou do catálogo dos seus vendedores, exigem certificação do Inmetro.</li>
                         <li>Revise as fotos: o selo e o número de registro precisam estar legíveis, em imagem do produto real.</li>
@@ -213,7 +228,7 @@
                     </ul>
                     <p>Para ver esse ponto junto com o resto da casa, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a organizar as prioridades.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A Portaria 713 do Inmetro já está valendo?</h3>
                     <p>Sim. Ela foi publicada no Diário Oficial da União em 1º de dezembro de 2026 e entra em vigor na publicação. Segundo o resumo do ato, as plataformas têm 30 dias para adaptar seus ambientes e os vendedores, mais 30 dias para ajustar as ofertas.</p>
                     <h3>Qual é o prazo para retirar um anúncio irregular?</h3>
@@ -225,7 +240,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Atlas Público, <a href="https://atlaspublico.com.br/noticias/inmetro-define-regras-de-fiscalizacao-para-vendas-pela-106572" target="_blank" rel="noopener noreferrer">Inmetro define regras de fiscalização para vendas pela internet e prazo de 2 dias úteis para retirar ofertas</a>, 01/12/2026.</li>
                         <li>Diário Oficial da União, <a href="https://www.in.gov.br/web/dou/-/dou-pdf/2026-12-01/do1-extra_b/00004" target="_blank" rel="noopener noreferrer">Seção 1, edição extra B (Portaria Inmetro nº 713/2026)</a>, 01/12/2026.</li>
@@ -246,6 +261,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-dos-postes-provedores-de-internet" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · TELECOM E INFRAESTRUTURA</p>
+                        <h3 class="artigo-card-titulo">Lei dos postes (Lei 15.570/2026): o que muda para provedores de internet e para quem compra um</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

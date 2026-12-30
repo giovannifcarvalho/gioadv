@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o Estatuto do Aprendiz e a cota de aprendizes e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,17 +158,32 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-17">17 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-estatuto-do-aprendiz-cota-startups.webp?v=85e8a775ed" type="image/webp"><img src="/assets/capas/artigo-estatuto-do-aprendiz-cota-startups.png?v=aafa791c91" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Trabalhista · Startups e Tecnologia, título &quot;A cota de aprendiz que a startup herda.&quot; e a referência PL 6.461/2019 · Estatuto do Aprendiz, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-estatuto-do-aprendiz-aprovado-muda">O que o Estatuto do Aprendiz aprovado muda</a></li>
+                            <li><a href="#a-cota-de-aprendiz-vale-para-a-minha-startup">A cota de aprendiz vale para a minha startup?</a></li>
+                            <li><a href="#o-angulo-que-quase-ninguem-esta-olhando-a-dispensa-depende-do-cap-table">O ângulo que quase ninguém está olhando: a dispensa depende do cap table</a></li>
+                            <li><a href="#terceirizacao-trabalho-remoto-e-cumprimento-alternativo">Terceirização, trabalho remoto e cumprimento alternativo</a></li>
+                            <li><a href="#quando-o-estatuto-do-aprendiz-passa-a-valer">Quando o Estatuto do Aprendiz passa a valer</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 16 de dezembro de 2026, a Câmara dos Deputados aprovou o Estatuto do Aprendiz (PL 6.461/2019), por 243 votos a 155, e mandou o texto à sanção. O estatuto tira as regras da aprendizagem de um decreto e de artigos soltos da CLT e põe tudo numa lei só. A cota de aprendizes continua entre 5% e 15%. Mudam a base de cálculo, a multa e a saída para quem não consegue receber o aprendiz no dia a dia.</p>
 
                     <p>A maior parte dos founders acha que cota de aprendiz é assunto de varejo e de indústria. Não é. A cota vale para qualquer empresa que não seja microempresa ou empresa de pequeno porte. E, numa startup, quem decide se a empresa é ME ou EPP para esse fim nem sempre é o faturamento. Muitas vezes é o cap table.</p>
 
-                    <h2>O que o Estatuto do Aprendiz aprovado muda</h2>
+                    <h2 id="o-que-o-estatuto-do-aprendiz-aprovado-muda">O que o Estatuto do Aprendiz aprovado muda</h2>
                     <p>O texto passou pela Câmara em abril de 2026, foi alterado pelo Senado em 2 de dezembro de 2026 e voltou para a Câmara, que manteve as mudanças dos senadores contra o parecer da relatora, deputada Flávia Morais (MDB-GO). Pelo que a Agência Câmara e a imprensa descreveram, os pontos que mais pesam para uma empresa são estes:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Tema</th><th>Texto aprovado</th></tr></thead><tbody>
                         <tr><td>Cota</td><td>De 5% a 15% dos trabalhadores em funções que demandam formação profissional, como já prevê a CLT (art. 429).</td></tr>
@@ -178,29 +195,29 @@
                         <tr><td>Contrato e jornada</td><td>Até dois anos (três em casos específicos), 6 horas por dia (8 para quem concluiu a educação básica), parte teórica de pelo menos 20% da carga ou 400 horas.</td></tr>
                     </tbody></table></div>
 
-                    <h2>A cota de aprendiz vale para a minha startup?</h2>
+                    <h2 id="a-cota-de-aprendiz-vale-para-a-minha-startup">A cota de aprendiz vale para a minha startup?</h2>
                     <p>Depende de duas contas. A primeira é o porte. Hoje, o Decreto 9.579/2018 (art. 56, I) dispensa da cota as microempresas e as empresas de pequeno porte, com base no art. 51, III, da Lei Complementar 123/2006. O estatuto mantém a contratação como facultativa para elas.</p>
                     <p>A segunda é a base de cálculo. Entram só as funções que demandam formação profissional, avaliadas pela Classificação Brasileira de Ocupações (CBO). Ficam fora as funções que exigem habilitação profissional de nível técnico ou superior e os cargos de direção, gerência ou confiança (Decreto 9.579/2018, art. 52, parágrafo único). O resultado é arredondado para cima: com 21 pessoas em funções que contam, 5% dá 1,05, e a cota mínima vira 2 aprendizes.</p>
                     <p>Numa empresa de tecnologia, a discussão costuma estar no time de produto e engenharia. Desenvolvimento de software não é profissão regulamentada, e o enquadramento de cada cargo na CBO é o que define se ele entra na conta. Suporte, atendimento, vendas internas, financeiro e operações tendem a entrar.</p>
                     <p class="opiniao"><strong>Na prática:</strong> a base é de empregados. Quem presta serviço como PJ não entra. Mas, se a relação for reconhecida como emprego, a pessoa entra na base e a cota pode subir junto. É mais um custo escondido da <a href="/pj-ou-clt">contratação PJ mal feita</a>.</p>
 
-                    <h2>O ângulo que quase ninguém está olhando: a dispensa depende do cap table</h2>
+                    <h2 id="o-angulo-que-quase-ninguem-esta-olhando-a-dispensa-depende-do-cap-table">O ângulo que quase ninguém está olhando: a dispensa depende do cap table</h2>
                     <p>A dispensa da cota é um benefício do tratamento diferenciado da Lei Complementar 123/2006. E o art. 3º, § 4º, I, dessa lei diz que não pode se beneficiar desse tratamento, "para nenhum efeito legal", a pessoa jurídica de cujo capital participe outra pessoa jurídica.</p>
                     <p>Em startup, isso é comum. O fundador que entra no contrato social por meio de uma <a href="/glossario#holding">holding</a>. O fundo ou a aceleradora que recebe quotas. A empresa que vira sócia numa joint venture. Em todos esses casos, a startup pode ter faturamento de pequena empresa e, ainda assim, perder a condição de ME ou EPP para os fins da lei.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> como o próprio decreto amarra a dispensa ao art. 51, III, da LC 123, o mais prudente é tratar a startup com pessoa jurídica no capital como obrigada à cota, a menos que o texto sancionado ou o regulamento digam outra coisa. É uma discussão que o founder raramente liga à cota de aprendiz e que o fiscal do trabalho pode ligar.</p>
                     <p>O instrumento do investimento muda a resposta. Pela Lei Complementar 182/2021 (art. 5º, § 2º), quem investe por <a href="/artigo-mutuo-conversivel">mútuo conversível</a>, opção de compra ou contrato de investimento-anjo só é considerado sócio depois da conversão. Até lá, o investidor não está no capital. A rodada que entra por mútuo preserva o enquadramento; a que entra por quotas, em nome de uma pessoa jurídica, pode não preservar.</p>
 
-                    <h2>Terceirização, trabalho remoto e cumprimento alternativo</h2>
+                    <h2 id="terceirizacao-trabalho-remoto-e-cumprimento-alternativo">Terceirização, trabalho remoto e cumprimento alternativo</h2>
                     <p>Duas regras novas conversam com o jeito como empresas de tecnologia se organizam.</p>
                     <p>A primeira é a da <a href="/glossario#terceirizacao">terceirização</a>. Se a startup contrata uma software house ou uma empresa de suporte terceirizado, os empregados dela contam na base da prestadora, não na da startup. Mas o contrato pode transferir essa obrigação para a tomadora. Vale olhar o que os contratos de prestação de serviço dizem sobre isso antes de assinar ou renovar.</p>
                     <p>A segunda é o cumprimento alternativo. A empresa que comprovar que não consegue oferecer as atividades práticas, nem em parceria com outras entidades, pode pagar um valor mensal à Ceap em vez de contratar, por até 12 meses. O valor é metade da multa por aprendiz. Com a multa reduzida pelo Senado, isso dá R$ 750 por mês, segundo a Folha de Pernambuco e o Congresso em Foco.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o cumprimento alternativo não é uma escolha livre. É uma exceção que depende de prova e de termo com o Ministério do Trabalho. Uma empresa totalmente remota pode ter argumento, mas o próprio estatuto prevê aulas teóricas a distância, com equipamento fornecido pela empresa, e a centralização das atividades práticas em cidades vizinhas do mesmo estado. Quem quiser usar essa saída precisa documentar por que nenhuma dessas alternativas funciona.</p>
 
-                    <h2>Quando o Estatuto do Aprendiz passa a valer</h2>
+                    <h2 id="quando-o-estatuto-do-aprendiz-passa-a-valer">Quando o Estatuto do Aprendiz passa a valer</h2>
                     <p>O presidente tem 15 dias úteis, contados do recebimento do texto, para sancionar ou vetar, no todo ou em parte (Constituição, art. 66, § 1º). Vetos podem mudar o que está descrito aqui. Segundo o Congresso em Foco, as regras entram em vigor 120 dias após a publicação. Até lá, continuam valendo a CLT e o Decreto 9.579/2018. Parte do estatuto, como o cumprimento alternativo e os incentivos para o setor público, ainda depende de regulamento.</p>
                     <p>Para quem está perto do limite, a conta da multa ajuda a dimensionar o risco: uma empresa com 60 pessoas em funções que contam tem cota mínima de 3 aprendizes. Sem nenhum contratado por cinco meses ou mais, um único auto pode chegar a R$ 22.500 (3 × R$ 1.500 × 5).</p>
 
-                    <h2>O que revisar na sua empresa</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa</h2>
                     <ul class="checklist">
                         <li>Confira se a empresa é ME ou EPP de fato para a LC 123: faturamento dos últimos 12 meses e, principalmente, se há pessoa jurídica no capital.</li>
                         <li>Antes da próxima rodada, olhe o instrumento: entrada por quotas de uma pessoa jurídica pode tirar a dispensa; mútuo conversível, até a conversão, não.</li>
@@ -209,7 +226,7 @@
                         <li>Se a empresa já está obrigada, defina agora se vai contratar, firmar parceria com entidade formadora ou documentar a impossibilidade para o cumprimento alternativo.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O Estatuto do Aprendiz já está valendo?</h3>
                     <p>Não. O PL 6.461/2019 foi aprovado pela Câmara em 16 de dezembro de 2026 e seguiu para sanção. Segundo o Congresso em Foco, as regras valem 120 dias após a publicação da lei. Até lá, continuam a CLT e o Decreto 9.579/2018.</p>
                     <h3>Startup precisa contratar jovem aprendiz?</h3>
@@ -223,7 +240,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Câmara, <a href="https://www.camara.leg.br/noticias/1330505-camara-aprova-projeto-que-cria-o-estatuto-do-aprendiz" target="_blank" rel="noopener noreferrer">Câmara aprova projeto que cria o Estatuto do Aprendiz</a>, 16/12/2026.</li>
                         <li>Agência Câmara, <a href="https://www.camara.leg.br/noticias/1330574-estatuto-do-aprendiz-define-regras-sobre-jornada-dos-contratos-para-preservar-carater-de-aprendizagem" target="_blank" rel="noopener noreferrer">Estatuto do Aprendiz define regras sobre jornada dos contratos para preservar caráter de aprendizagem</a>, 16/12/2026.</li>
@@ -246,6 +263,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-lei-15601-contrato-de-primeiro-emprego" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-lei-15601-contrato-de-primeiro-emprego.webp?v=4e39b3f91a" type="image/webp"><img src="/assets/capas/artigo-lei-15601-contrato-de-primeiro-emprego.png?v=9a7877a19f" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Lei do Primeiro Emprego (Lei 15.601/2026): o que o novo contrato muda para quem contrata júnior</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-licenca-paternidade-10-dias-salario-paternidade" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-licenca-paternidade-10-dias-salario-paternidade.webp?v=67be58216a" type="image/webp"><img src="/assets/capas/artigo-licenca-paternidade-10-dias-salario-paternidade.png?v=9aa65c68ce" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Licença-paternidade de 10 dias em 2027: o que o Decreto 13.213 muda para a startup</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-stf-escala-5x2-regras-de-transicao" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.webp?v=82d2ffdb40" type="image/webp"><img src="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.png?v=2eaccd19ea" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Escala 5x2 no STF: as regras de transição que valem até dezembro de 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

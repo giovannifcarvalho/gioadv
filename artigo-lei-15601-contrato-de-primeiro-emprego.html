@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a Lei do Primeiro Emprego (Lei 15.601/2026) e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,7 +158,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-30">30 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-30">30 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -164,11 +166,27 @@
                 <picture><source srcset="/assets/capas/artigo-lei-15601-contrato-de-primeiro-emprego.webp?v=4e39b3f91a" type="image/webp"><img src="/assets/capas/artigo-lei-15601-contrato-de-primeiro-emprego.png?v=9a7877a19f" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Trabalhista · Startups e Tecnologia, o título O primeiro emprego que custa menos, a referência Lei 15.601/2026 · CLT, arts. 441-A a 441-M e o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-a-lei-do-primeiro-emprego-muda">O que a Lei do Primeiro Emprego muda</a></li>
+                            <li><a href="#quem-pode-usar-o-contrato-de-primeiro-emprego">Quem pode usar o contrato de primeiro emprego</a></li>
+                            <li><a href="#a-jornada-de-44-horas-que-a-constituicao-ja-nao-permite">A jornada de 44 horas que a Constituição já não permite</a></li>
+                            <li><a href="#o-ex-estagiario-entra-o-ex-aprendiz-talvez-nao">O ex-estagiário entra; o ex-aprendiz, talvez não</a></li>
+                            <li><a href="#a-conta-dos-novos-postos-e-o-limite-de-10">A conta dos novos postos e o limite de 10%</a></li>
+                            <li><a href="#o-que-ainda-depende-de-regulamentacao">O que ainda depende de regulamentação</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 29 de dezembro de 2026, o Diário Oficial da União publicou a Lei 15.601/2026, a Lei do Primeiro Emprego. Ela cria na CLT o contrato de primeiro emprego para jovens de 18 a 29 anos que nunca tiveram carteira assinada: prazo de 6 a 24 meses, FGTS de 2% a 6% em vez de 8% e contribuição patronal ao INSS de 10% em vez de 20%. Vale desde a publicação. A lei barateia a vaga júnior, mas o texto tem três armadilhas que o anúncio não mostra.</p>
 
                     <p>A lei nasceu do PL 5.228/2019. O Executivo vetou o projeto inteiro em junho de 2026; o Congresso derrubou o veto em 17 de dezembro de 2026 (VET 34/2026), e o presidente do Senado, Davi Alcolumbre, promulgou a lei em 28 de dezembro, como prevê o art. 66, § 7º, da Constituição.</p>
 
-                    <h2>O que a Lei do Primeiro Emprego muda</h2>
+                    <h2 id="o-que-a-lei-do-primeiro-emprego-muda">O que a Lei do Primeiro Emprego muda</h2>
                     <p>A lei acrescenta à CLT os arts. 441-A a 441-M e cria o art. 23-A na Lei 8.212/1991. Os pontos que pesam:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Tema</th><th>Regra</th></tr></thead><tbody>
                         <tr><td>Quem pode ser contratado</td><td>Jovem de 18 a 29 anos, sem vínculo formal de emprego anterior, que estude, tenha concluído o ensino superior ou a educação profissional, ou esteja fora da escola (art. 441-A).</td></tr>
@@ -181,31 +199,31 @@
                     </tbody></table></div>
                     <p>Na conta: um júnior com salário de R$ 4.000, numa empresa fora do Simples que não é ME nem EPP, custa por mês R$ 400 a menos de INSS patronal e R$ 80 a menos de FGTS. São R$ 480 por mês, antes de 13º e férias.</p>
 
-                    <h2>Quem pode usar o contrato de primeiro emprego</h2>
+                    <h2 id="quem-pode-usar-o-contrato-de-primeiro-emprego">Quem pode usar o contrato de primeiro emprego</h2>
                     <p>A primeira armadilha está no regime tributário. A redução do INSS exclui os optantes do Simples Nacional, e boa parte das startups no começo está no Simples. Para elas, sobra a redução do FGTS.</p>
                     <p>E aí entra a segunda: a alíquota do FGTS depende do porte, e a lei não diz qual definição de microempresa e de empresa de pequeno porte usa. A referência natural é a Lei Complementar 123/2006 (art. 3º), que olha o faturamento e também o quadro societário. Pelo art. 3º, § 4º, I, a empresa que tem outra pessoa jurídica no capital perde o tratamento de ME ou EPP "para nenhum efeito legal". É a mesma armadilha que mostrei na <a href="/artigo-estatuto-do-aprendiz-cota-startups">cota do Estatuto do Aprendiz</a>: a holding do fundador ou o fundo que entrou com quotas mudam o enquadramento.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> enquanto não houver regulamento, a startup com pessoa jurídica no capital deveria calcular o FGTS pela alíquota de 6%, a das "demais empresas". Recolher 2% e descobrir depois que a empresa não era ME gera diferença de FGTS, com encargos, para cada contrato.</p>
 
-                    <h2>A jornada de 44 horas que a Constituição já não permite</h2>
+                    <h2 id="a-jornada-de-44-horas-que-a-constituicao-ja-nao-permite">A jornada de 44 horas que a Constituição já não permite</h2>
                     <p>A terceira armadilha é a jornada. O art. 441-E fala em até 8 horas por dia e 44 por semana, com até 2 horas extras diárias. O texto foi escrito antes da EC 141/2026, que acabou com a escala 6x1. Desde 16 de dezembro de 2026, o teto constitucional é de 42 horas semanais, com dois dias de repouso, e cai para 40 horas em 16 de dezembro de 2027, como explico no <a href="/escala-5x2">guia da escala 5x2</a>.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> lei ordinária não passa por cima da Constituição. O contrato de primeiro emprego que repetir as 44 horas da lei nasce com uma cláusula que o fiscal e o juiz vão ler como inválida, e as horas acima de 42 viram extras. O modelo de contrato precisa seguir o teto da emenda, não o da lei.</p>
-                    <h2>O ex-estagiário entra; o ex-aprendiz, talvez não</h2>
+                    <h2 id="o-ex-estagiario-entra-o-ex-aprendiz-talvez-nao">O ex-estagiário entra; o ex-aprendiz, talvez não</h2>
                     <p>Em startup, o caminho comum até a primeira carteira assinada é o estágio. A Lei 11.788/2008 (art. 3º) diz que o estágio não cria vínculo de emprego. Por isso, o estagiário que a empresa quer efetivar, se tiver até 29 anos e estiver estudando ou formado, tende a se encaixar no requisito de nunca ter tido vínculo formal.</p>
                     <p>Com o aprendiz é diferente. A aprendizagem é um contrato de trabalho especial (CLT, art. 428). O § 2º do art. 441-A só tira da conta o contrato de experiência, o intermitente e o avulso.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> quem já foi aprendiz teve vínculo formal, e a leitura literal o deixa fora do contrato de primeiro emprego. Até um regulamento dizer o contrário, não é o candidato mais seguro para esse regime.</p>
                     <p>Se o jovem foi contratado fora da escola, tem 2 meses para comprovar a matrícula, sob pena de a empresa perder os benefícios (art. 441-A, § 1º). A matrícula vira documento do RH.</p>
 
-                    <h2>A conta dos novos postos e o limite de 10%</h2>
+                    <h2 id="a-conta-dos-novos-postos-e-o-limite-de-10">A conta dos novos postos e o limite de 10%</h2>
                     <p>O contrato só serve para vaga nova. A régua é a média de empregados em folha de janeiro a dezembro do ano anterior, sem contar os próprios contratos de primeiro emprego, e essa média precisa ser mantida no ano civil seguinte (art. 441-B). Para contratações em 2027, a régua é a média de 2026.</p>
                     <p>Isso afasta a troca: demitir um júnior com contrato comum para pôr outro no regime mais barato não abre vaga nova. E a startup que reduzir o time em 2027 abaixo da média de 2026 descumpre a condição. O limite também é baixo: uma empresa com 45 empregados chega a 5 contratos (10% de 45 é 4,5, e a fração de 0,5 conta como uma vaga).</p>
                     <p class="opiniao"><strong>Na prática:</strong> o novo regime pode ser uma saída para quem hoje contrata júnior como PJ porque a CLT pesa. Mas a migração não apaga o passado: se a relação anterior já tinha subordinação, o risco de reconhecimento de <a href="/glossario#vinculo-de-emprego">vínculo de emprego</a> continua, como explico no guia sobre <a href="/pj-ou-clt">PJ ou CLT</a>.</p>
 
-                    <h2>O que ainda depende de regulamentação</h2>
+                    <h2 id="o-que-ainda-depende-de-regulamentacao">O que ainda depende de regulamentação</h2>
                     <p>A lei está em vigor, mas deixa pontas soltas. O Ministério do Trabalho deve editar normas complementares (art. 441-M), e um ato do Executivo deve listar outras hipóteses de rescisão, como desempenho insuficiente e faltas aos cursos (art. 441-J). A lei não fala do RAT nem das contribuições a terceiros, que, na leitura prudente, continuam devidos.</p>
                     <p>O mais sensível é a sustentação do benefício. Nas razões do veto, o Executivo alegou inconstitucionalidade e risco ao equilíbrio financeiro e atuarial da Previdência. O Congresso discordou, mas o argumento pode ser levado ao STF.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> vale usar o contrato com a documentação em ordem (média de empregados, enquadramento de porte, matrícula, contrato com a jornada correta), porque é isso que sustenta o benefício numa fiscalização. E antes do primeiro recolhimento, confira se o eSocial e o FGTS Digital já têm a categoria e as alíquotas novas: aplicar a redução por conta própria, sem o sistema preparado, gera divergência na guia.</p>
 
-                    <h2>O que revisar na sua empresa</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa</h2>
                     <ul class="checklist">
                         <li>Calcule a média mensal de empregados em folha de janeiro a dezembro de 2026: ela define se há vaga nova e precisa ser mantida em 2027.</li>
                         <li>Confira o regime tributário (Simples ou não) e o porte pela LC 123, olhando se há pessoa jurídica no capital, antes de escolher a alíquota do FGTS.</li>
@@ -214,7 +232,7 @@
                         <li>Antes da primeira folha, valide com a contabilidade se o eSocial e o FGTS Digital já aceitam a categoria e as alíquotas reduzidas.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A Lei do Primeiro Emprego já está valendo?</h3>
                     <p>Sim. A Lei 15.601/2026 foi publicada no Diário Oficial da União em 29 de dezembro de 2026 e entrou em vigor na data da publicação. Alguns pontos ainda dependem de normas do Ministério do Trabalho.</p>
                     <h3>Empresa do Simples Nacional pode usar o contrato de primeiro emprego?</h3>
@@ -228,7 +246,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Planalto, <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15601.htm" target="_blank" rel="noopener noreferrer">Lei 15.601, de 28 de dezembro de 2026</a>, publicada no DOU de 29/12/2026.</li>
                         <li>Agência Senado, <a href="https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego" target="_blank" rel="noopener noreferrer">Promulgada lei que institui contrato de primeiro emprego</a>, 29/12/2026.</li>
@@ -247,6 +265,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-licenca-paternidade-10-dias-salario-paternidade" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-licenca-paternidade-10-dias-salario-paternidade.webp?v=67be58216a" type="image/webp"><img src="/assets/capas/artigo-licenca-paternidade-10-dias-salario-paternidade.png?v=9aa65c68ce" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Licença-paternidade de 10 dias em 2027: o que o Decreto 13.213 muda para a startup</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-estatuto-do-aprendiz-cota-startups" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-estatuto-do-aprendiz-cota-startups.webp?v=85e8a775ed" type="image/webp"><img src="/assets/capas/artigo-estatuto-do-aprendiz-cota-startups.png?v=aafa791c91" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Estatuto do Aprendiz: o que a cota de aprendizes muda para startups e empresas de tecnologia</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-stf-escala-5x2-regras-de-transicao" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.webp?v=82d2ffdb40" type="image/webp"><img src="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.png?v=2eaccd19ea" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Escala 5x2 no STF: as regras de transição que valem até dezembro de 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

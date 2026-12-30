@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a trava na compensação de créditos da EC 143/2026 e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,24 +158,38 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-14">14 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.webp?v=b754c0de3e" type="image/webp"><img src="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.png?v=edfe5319e4" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada e o título: O crédito continua seu. O caixa, nem sempre. Abaixo, a referência EC 143/2026 · art. 166, § 21, V · LC 239/2026, e o logo Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-a-ec-143-2026-diz-sobre-compensacao-de-creditos">O que a EC 143/2026 diz sobre compensação de créditos</a></li>
+                            <li><a href="#o-que-mudou-desde-25-de-novembro-de-2026">O que mudou desde 25 de novembro de 2026</a></li>
+                            <li><a href="#quem-e-afetado-pela-trava-na-compensacao">Quem é afetado pela trava na compensação</a></li>
+                            <li><a href="#o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa-antes-de-2027">O que revisar na sua empresa antes de 2027</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>A Emenda Constitucional 143/2026, promulgada em 11 de dezembro de 2026 e publicada no Diário Oficial de 13 de dezembro de 2026 (edição extra), colocou na Constituição uma trava na compensação de créditos tributários. Quando o Banco Central apurar que a dívida bruta do governo cresceu em relação ao PIB, fica vedado usar crédito de um tributo da Receita Federal para pagar contribuições como a previdenciária sobre a folha, a CSLL e a Cofins. A regra produz efeito a partir do orçamento de 2027.</p>
 
                     <p class="opiniao"><strong>Guia completo:</strong> este artigo trata de uma etapa. O quadro geral, com todas as datas e regras, está em <a href="/lucro-presumido">o guia do lucro presumido em 2027</a>, atualizado a cada mudança.</p>
 
                     <p>Em 25 de novembro de 2026, expliquei a <a href="/artigo-lc-239-lucro-presumido-2027">trava na compensação criada pela LC 239/2026</a>. Aquela era uma autorização: o Executivo poderia reduzir a compensação cruzada, por ato próprio, em ano de aperto. A EC 143 vai além. Ela escreve a proibição no texto constitucional e a liga a um gatilho que, pela leitura da imprensa, deve estar acionado já em 2027.</p>
 
-                    <h2>O que a EC 143/2026 diz sobre compensação de créditos</h2>
+                    <h2 id="o-que-a-ec-143-2026-diz-sobre-compensacao-de-creditos">O que a EC 143/2026 diz sobre compensação de créditos</h2>
                     <p>A regra está no novo § 21 do art. 166 da Constituição. Se o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB, o projeto de lei orçamentária e a lei orçamentária ficam sujeitos a seis limites. Cinco tratam de despesa pública. O inciso V trata do caixa das empresas: veda a compensação de débitos dos tributos do art. 195 da Constituição com créditos de outros tributos administrados pela Receita Federal.</p>
                     <p>O art. 195 é o artigo das contribuições sociais. Ali estão a contribuição do empregador sobre a folha, a Cofins, a CSLL e a futura CBS. Ou seja: em ano de gatilho, um saldo de IRPJ, por exemplo, deixa de servir para pagar o INSS patronal ou a CSLL.</p>
                     <p>Há uma exceção expressa, no novo § 25: a vedação não alcança créditos de PIS/Pasep e Cofins usados para pagar a CBS. Ela entrou no Senado, em 10 de dezembro de 2026, depois de pressão da Frente Parlamentar da Agropecuária, segundo o Canal Rural. O § 23 diz que tudo isso vale a partir da lei orçamentária de 2027.</p>
 
-                    <h2>O que mudou desde 25 de novembro de 2026</h2>
+                    <h2 id="o-que-mudou-desde-25-de-novembro-de-2026">O que mudou desde 25 de novembro de 2026</h2>
                     <div class="tabela-rolagem"><table><thead><tr><th>Ponto</th><th>LC 239/2026 (art. 6º-F da LC 200/2023)</th><th>EC 143/2026 (art. 166, § 21, V)</th></tr></thead><tbody>
                     <tr><td>Natureza</td><td>Autoriza o Executivo a reduzir a compensação</td><td>Veda a compensação no texto constitucional</td></tr>
                     <tr><td>Gatilho</td><td>Ano em que o governo adota as novas medidas de contenção de despesas</td><td>Crescimento da dívida bruta do governo geral em relação ao PIB, apurado pelo Banco Central</td></tr>
@@ -183,12 +199,12 @@
                     </tbody></table></div>
                     <p>Para lembrar o pano de fundo: a compensação cruzada entre contribuições previdenciárias e outros tributos federais só passou a ser possível, para quem usa o eSocial, com a Lei 13.670/2018, que incluiu o art. 26-A na Lei 11.457/2007. A EC 143 pode desfazer esse caminho justamente nos anos de aperto.</p>
 
-                    <h2>Quem é afetado pela trava na compensação</h2>
+                    <h2 id="quem-e-afetado-pela-trava-na-compensacao">Quem é afetado pela trava na compensação</h2>
                     <p>O perfil mais exposto é conhecido: a startup B2B no lucro real, ainda no prejuízo, que sofre retenções na fonte dos clientes. Ela paga pouco IRPJ, porque não tem lucro, mas acumula saldo negativo de IRPJ com as retenções. Hoje, esse saldo pode ser usado, via PER/DCOMP, para pagar o INSS patronal. É dinheiro que volta para o caixa sem pedido de restituição.</p>
                     <p>Com a trava acionada, esse saldo não paga mais a folha. Ele fica para abater o próprio IRPJ, que a empresa no prejuízo não tem, ou vira pedido de restituição, que demora. Na planilha, o crédito continua lá. No caixa, ele some por meses. Para quem conta o runway em meses, a diferença aparece.</p>
                     <p>O mesmo raciocínio vale para crédito de IRPJ reconhecido em ação judicial e para outros créditos que não sejam de contribuição.</p>
 
-                    <h2>O ângulo que pouca gente está olhando</h2>
+                    <h2 id="o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</h2>
                     <h3>1. Uma regra de orçamento que mexe no caixa de empresa</h3>
                     <p>O inciso V está numa lista de limites para a lei orçamentária. Os outros incisos falam de custeio, emendas parlamentares, fundo eleitoral e folha dos Poderes. A vedação de compensação é a única que atinge diretamente o contribuinte. O texto não diz como ela será aplicada: se de forma automática, assim que o Banco Central divulgar o dado, ou depois de ato da Receita.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a Receita deve editar ato para dizer quando o gatilho vale, para quais pedidos de compensação e se as declarações já transmitidas ficam de fora. Até lá, a regra está na Constituição, mas a data em que o PER/DCOMP será recusado ainda não está clara. Vale acompanhar as instruções normativas a partir de janeiro de 2027.</p>
@@ -200,7 +216,7 @@
                     <h3>4. A base da Cide-Digital também entrou</h3>
                     <p>A EC 143 incluiu o § 5º no art. 149, que autoriza a União a criar contribuição sobre grandes agentes econômicos de serviços digitais. É a base constitucional da <a href="/artigo-cide-digital-startups-marketplaces">Cide-Digital do PL 6.155/2026</a>. O projeto foi enviado à sanção em 11 de dezembro de 2026 e, até a publicação deste artigo, não localizei a sanção.</p>
 
-                    <h2>O que revisar na sua empresa antes de 2027</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa-antes-de-2027">O que revisar na sua empresa antes de 2027</h2>
                     <ul class="checklist">
                         <li>Liste os créditos que a empresa compensa hoje por PER/DCOMP e marque quais pagam contribuições (INSS patronal, CSLL, Cofins) com crédito de outro tributo.</li>
                         <li>Simule o caixa de 2027 com esses créditos parados ou em pedido de restituição, e veja quantos meses de runway isso consome.</li>
@@ -209,7 +225,7 @@
                         <li>Acompanhe a divulgação da dívida bruta pelo Banco Central e os atos da Receita sobre a aplicação do § 21 do art. 166.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A EC 143/2026 já está valendo?</h3>
                     <p>Sim. Ela foi promulgada em 11 de dezembro de 2026 e entrou em vigor na data da publicação, no Diário Oficial de 13 de dezembro de 2026. A trava na compensação, porém, só produz efeito a partir da lei orçamentária de 2027 e depende do gatilho da dívida bruta.</p>
                     <h3>Que compensação fica proibida?</h3>
@@ -223,7 +239,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Presidência da República, <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm" target="_blank" rel="noopener noreferrer">Emenda Constitucional nº 143, de 11 de dezembro de 2026</a> (DOU de 13/12/2026, edição extra).</li>
                         <li>Presidência da República, <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm" target="_blank" rel="noopener noreferrer">Resenha de atos normativos de dezembro de 2026</a>, consultada em 14/12/2026.</li>
@@ -242,6 +258,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-ajuste-fiscal-lucro-presumido-compensacao" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-ajuste-fiscal-lucro-presumido-compensacao.webp?v=1148b68ef7" type="image/webp"><img src="/assets/capas/artigo-ajuste-fiscal-lucro-presumido-compensacao.png?v=e7e5f1ccfc" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO E EMPRESARIAL</p>
+                        <h3 class="artigo-card-titulo">PLP 299/2026: o ajuste fiscal que encarece o lucro presumido de quem cresce</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/lucro-presumido" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/lucro-presumido.webp?v=cd83c3f1b2" type="image/webp"><img src="/assets/capas/lucro-presumido.png?v=1f04b6c386" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRIBUTÁRIO · GUIA</p>
+                        <h3 class="artigo-card-titulo">Lucro presumido em 2027: o guia da LC 239/2026 para startups e empresas de serviços</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lc-239-lucro-presumido-2027" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-lc-239-lucro-presumido-2027.webp?v=87091bc475" type="image/webp"><img src="/assets/capas/artigo-lc-239-lucro-presumido-2027.png?v=9c33e90ddf" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO E EMPRESARIAL</p>
+                        <h3 class="artigo-card-titulo">LC 239/2026: o calendário que define quanto o lucro presumido vai custar em 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

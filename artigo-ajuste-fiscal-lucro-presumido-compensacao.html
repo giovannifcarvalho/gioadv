@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o ajuste fiscal e o lucro presumido e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -149,7 +151,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-19">19 de novembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-19">19 de novembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -160,12 +162,25 @@
 
                 <!-- PASSO 5: Adicione o conteúdo do artigo -->
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-plp-299-2026-muda-no-lucro-presumido">O que o PLP 299/2026 muda no lucro presumido</a></li>
+                            <li><a href="#o-angulo-que-ninguem-comenta-o-degrau-entre-o-simples-e-o-presumido">O ângulo que ninguém comenta: o degrau entre o Simples e o presumido</a></li>
+                            <li><a href="#a-trava-na-compensacao-de-creditos-tributarios">A trava na compensação de créditos tributários</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa-antes-de-2027">O que revisar na sua empresa antes de 2027</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 18 de novembro de 2026, o Senado concluiu a votação do PLP 299/2026, o projeto de ajuste fiscal do governo, e mandou o texto para a Câmara. O debate público ficou nos números do orçamento: Lei Kandir, teto de gastos, bloqueios. Para quem toca uma empresa de tecnologia, dois pontos pesam mais. O primeiro: o acréscimo que já existe no <strong>lucro presumido</strong> para quem fatura acima de R$ 5 milhões por ano dobra, de 10% para 20%. O segundo: a Receita passa a poder limitar a compensação de créditos tributários entre tributos diferentes.</p>
                     <p class="opiniao"><strong>Guia completo:</strong> este artigo trata de uma etapa. O quadro geral, com todas as datas e regras, está em <a href="/lucro-presumido">o guia do lucro presumido em 2027</a>, atualizado a cada mudança.</p>
 
                     <p>O projeto ainda não é lei. Falta a Câmara, onde pode mudar, e depois a sanção. Mas o texto que saiu do Senado já mostra para onde a conta vai. E ela cai num ponto da vida da startup que quase ninguém está olhando: o momento em que ela sai do Simples.</p>
 
-                    <h2>O que o PLP 299/2026 muda no lucro presumido</h2>
+                    <h2 id="o-que-o-plp-299-2026-muda-no-lucro-presumido">O que o PLP 299/2026 muda no lucro presumido</h2>
                     <p>O ponto de partida é a Lei Complementar 224, publicada em 26 de dezembro de 2025. Ela criou um corte linear de 10% nos benefícios fiscais federais. Entre eles, entrou o próprio lucro presumido, tratado como uma forma de base de cálculo favorecida. Na prática, os percentuais de presunção do IRPJ e da CSLL subiram 10%, mas só sobre a parte da receita bruta anual que passa de R$ 5 milhões (a conta é feita por trimestre, com R$ 1,25 milhão por período).</p>
 
                     <p>O PLP 299/2026 dobra esse acréscimo. Segundo a nota informativa da Consultoria de Orçamento do Senado sobre o texto aprovado, a presunção passa a ser elevada em 20%, e não mais em 10%. A própria nota dá o exemplo: uma presunção de 8% vai a 9,6% sobre a receita que excede o limite (hoje, 8,8%).</p>
@@ -178,7 +193,7 @@
 
                     <p>Quanto ao prazo, o texto aprovado no Senado prevê que o aumento valha a partir do primeiro dia do quarto mês depois da publicação para CSLL, PIS, Cofins e IPI, e a partir de 1º de janeiro de 2027 para o IRPJ. Para o IRPJ, isso pressupõe que a lei seja publicada ainda em 2026, por causa da regra constitucional da anterioridade.</p>
 
-                    <h2>O ângulo que ninguém comenta: o degrau entre o Simples e o presumido</h2>
+                    <h2 id="o-angulo-que-ninguem-comenta-o-degrau-entre-o-simples-e-o-presumido">O ângulo que ninguém comenta: o degrau entre o Simples e o presumido</h2>
                     <p>O Simples Nacional continua fora do corte, como já estava na LC 224. O limite do Simples é de R$ 4,8 milhões de receita por ano. O acréscimo do presumido começa em R$ 5 milhões. Ou seja: a startup que cresce bem sai do Simples, vai para o lucro presumido (o caminho mais comum) e, pouco depois, entra justamente na faixa que o ajuste encarece.</p>
 
                     <p>O lucro presumido sempre foi o "regime de passagem" de empresa de serviços com margem alta. Ele é simples de operar e, quando a margem real é maior que a presunção, costuma sair mais barato que o lucro real. Cada ponto a mais na presunção encurta essa vantagem.</p>
@@ -189,7 +204,7 @@
 
                     <p>Outro ponto: o projeto muda a referência do corte. Em vez da lista de benefícios de 2026, passa a valer o demonstrativo de benefícios "do respectivo exercício". Na prática, incentivos criados ou incluídos nesse demonstrativo no futuro também podem nascer com o desconto de 20%. Quem monta tese de negócio em cima de incentivo fiscal, como a <a href="/glossario#lei-do-bem">Lei do Bem</a>, precisa acompanhar como cada benefício será classificado. Ficam fora do corte, entre outros, o Simples, a desoneração da folha (CPRB) e os benefícios de política industrial para tecnologia da informação, comunicação e semicondutores.</p>
 
-                    <h2>A trava na compensação de créditos tributários</h2>
+                    <h2 id="a-trava-na-compensacao-de-creditos-tributarios">A trava na compensação de créditos tributários</h2>
                     <p>O segundo ponto é menos visível e pode doer mais no caixa. O projeto inclui na lei do arcabouço fiscal (LC 200/2023) um artigo que autoriza o Executivo a limitar a compensação cruzada: usar um crédito de um tributo administrado pela Receita para pagar outro tributo também administrado por ela (Lei 9.430/1996, art. 74).</p>
 
                     <p>A trava não é automática. Pelo texto, ela só pode ser usada em anos em que o governo adotar o novo mecanismo de contingenciamento do orçamento, até um teto ligado ao valor desse bloqueio. Os percentuais serão fixados por ato do Executivo, que pode diferenciá-los pelo valor ou pelo tipo de crédito. O crédito não some: a compensação é que fica limitada no período. A oposição tentou derrubar o dispositivo, sem sucesso. Entrou uma emenda da senadora Tereza Cristina para proteger créditos de PIS e Cofins na transição para a CBS, mas os relatos sobre o alcance exato dessa proteção divergem. Vale esperar o texto final.</p>
@@ -200,7 +215,7 @@
 
                     <p>A conta do ajuste também conversa com o que já mostrei no artigo sobre <a href="/artigo-teto-mei-orcamento-lrf">o novo teto do MEI e a LRF</a>: o espaço fiscal está apertado, e o governo está buscando receita em benefícios e no ritmo das compensações.</p>
 
-                    <h2>O que revisar na sua empresa antes de 2027</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa-antes-de-2027">O que revisar na sua empresa antes de 2027</h2>
                     <ul class="checklist">
                         <li>Projete a receita de 2027. Se ela passar de R$ 5 milhões, refaça a conta do lucro presumido com presunção de 38,4% (serviços) sobre o excedente.</li>
                         <li>Compare presumido e real com a margem real da empresa, já considerando a CBS a partir de 2027. Faça isso antes do primeiro pagamento de janeiro, que trava a escolha do ano.</li>
@@ -209,7 +224,7 @@
                         <li>Acompanhe a votação na Câmara: percentual, vigência e a regra da compensação ainda podem mudar.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O PLP 299/2026 já está valendo?</h3>
                     <p>Não. O Senado concluiu a votação em 18 de novembro de 2026 e enviou o texto à Câmara dos Deputados. Ele ainda pode mudar e depende de sanção. Hoje vale a LC 224/2025, com acréscimo de 10% na presunção.</p>
                     <h3>Minha empresa está no Simples. Ela é afetada?</h3>
@@ -221,7 +236,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Senado Federal, Consultoria de Orçamentos (Conorf), <a href="https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf" target="_blank" rel="noopener noreferrer">Nota informativa: texto-base do PLP nº 299/2026 aprovado pelo Plenário do Senado</a>, 13/11/2026.</li>
                         <li>InfoMoney, <a href="https://www.infomoney.com.br/politica/senado-rejeita-destaques-e-avanca-com-pacote-fiscal-proposto-pelo-governo-lula/" target="_blank" rel="noopener noreferrer">Senado rejeita destaques e pacote fiscal proposto pelo governo Lula segue para Câmara</a>, 18/11/2026.</li>
@@ -247,6 +262,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-lc-239-lucro-presumido-2027" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-lc-239-lucro-presumido-2027.webp?v=87091bc475" type="image/webp"><img src="/assets/capas/artigo-lc-239-lucro-presumido-2027.png?v=9c33e90ddf" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO E EMPRESARIAL</p>
+                        <h3 class="artigo-card-titulo">LC 239/2026: o calendário que define quanto o lucro presumido vai custar em 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ec-143-compensacao-de-creditos-tributarios" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.webp?v=b754c0de3e" type="image/webp"><img src="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.png?v=edfe5319e4" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO · AJUSTE FISCAL</p>
+                        <h3 class="artigo-card-titulo">EC 143/2026: a trava na compensação de créditos e o que muda nos incentivos fiscais</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/lucro-presumido" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/lucro-presumido.webp?v=cd83c3f1b2" type="image/webp"><img src="/assets/capas/lucro-presumido.png?v=1f04b6c386" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRIBUTÁRIO · GUIA</p>
+                        <h3 class="artigo-card-titulo">Lucro presumido em 2027: o guia da LC 239/2026 para startups e empresas de serviços</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

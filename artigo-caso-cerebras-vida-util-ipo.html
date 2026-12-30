@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o caso Cerebras e a vida útil dos chips no IPO e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,7 +150,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-28">28 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-28">28 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -156,11 +158,25 @@
                 <picture><source srcset="/assets/capas/artigo-caso-cerebras-vida-util-ipo.webp?v=a207534283" type="image/webp"><img src="/assets/capas/artigo-caso-cerebras-vida-util-ipo.png?v=05c9c793a6" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada e o título &quot;A premissa que virou processo.&quot;, categoria Investimentos · Análise de caso, referência Caso Cerebras · Lei 6.404/1976 e o logo de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-aconteceu-no-caso-cerebras">O que aconteceu no caso Cerebras?</a></li>
+                            <li><a href="#por-que-uma-estimativa-de-vida-util-vira-processo">Por que uma estimativa de vida útil vira processo?</a></li>
+                            <li><a href="#o-que-a-lei-brasileira-diz-sobre-essa-estimativa">O que a lei brasileira diz sobre essa estimativa?</a></li>
+                            <li><a href="#qual-e-o-ponto-que-quase-ninguem-esta-olhando">Qual é o ponto que quase ninguém está olhando?</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 22 de dezembro de 2026, um investidor entrou com uma ação coletiva contra a Cerebras, fabricante americana de chips para inteligência artificial, na Justiça Federal da Califórnia. A acusação central não é de receita inventada nem de desvio de dinheiro. É sobre uma estimativa contábil: por quantos anos os chips da empresa duram. O caso Cerebras mostra que a premissa escondida na nota explicativa pode pesar mais, numa captação, do que o número de receita que vai para o slide.</p>
 
                     <p>O blog já tratou de como um <a href="/artigo-caso-openai-anthropic-aviso-de-risco-ia">aviso de risco publicado pela própria empresa pode virar prova contra ela</a>. Aqui o documento é outro: o prospecto do IPO, e a conta que estava por trás da margem.</p>
 
-                    <h2>O que aconteceu no caso Cerebras?</h2>
+                    <h2 id="o-que-aconteceu-no-caso-cerebras">O que aconteceu no caso Cerebras?</h2>
                     <p>Os fatos, em ordem:</p>
                     <ul>
                         <li><strong>11 de maio de 2026:</strong> a Cerebras protocola na SEC, o regulador do mercado de capitais americano, a segunda emenda ao documento de registro da oferta (Form S-1/A). Nela, os equipamentos de data center e de computação são depreciados em linha reta de 3 a 5 anos, com a ressalva de que essas estimativas são reavaliadas periodicamente.</li>
@@ -171,12 +187,12 @@
                     </ul>
                     <p>Segundo a ação, as versões anteriores do documento de registro, até dezembro de 2025, estimavam vida útil de 1,5 a 3 anos para os equipamentos, e a versão registrada passou a 3 a 5 anos. O autor alega que o desgaste real dos chips não sustentava o novo prazo e que a margem bruta divulgada dependia dele. Também alega que a empresa exagerou a originalidade de uma peça do processador. São alegações de uma das partes. Nenhuma classe foi certificada, e o prazo para os investidores pedirem a liderança do processo vai até 22 de fevereiro de 2027.</p>
 
-                    <h2>Por que uma estimativa de vida útil vira processo?</h2>
+                    <h2 id="por-que-uma-estimativa-de-vida-util-vira-processo">Por que uma estimativa de vida útil vira processo?</h2>
                     <p>Porque ela mexe direto no resultado. Um equipamento de US$ 1 milhão depreciado em 2 anos custa US$ 500 mil por ano na conta. Em 4 anos, custa US$ 250 mil. Mesmo caixa, mesma receita, e a despesa cai pela metade, o que melhora o lucro (e a margem bruta, quando a depreciação entra no custo do serviço). Para uma empresa de infraestrutura de IA, que compra hardware caro e cobra pelo uso, essa linha decide se o negócio parece rentável.</p>
                     <p>Nos Estados Unidos, a ação se apoia nas Seções 11, 12(a)(2) e 15 do Securities Act de 1933. Pela Seção 11, a companhia que fez a oferta responde por informação relevante falsa ou omitida no documento de registro mesmo sem intenção de enganar; executivos, conselheiros e bancos podem se defender provando que agiram com diligência. É por isso que a discussão gira em torno de documentos, e não de intenções: o que a empresa sabia, quando soube e o que escreveu.</p>
                     <p>Esse é o regime americano. Para uma startup brasileira, a lição vem da lei daqui.</p>
 
-                    <h2>O que a lei brasileira diz sobre essa estimativa?</h2>
+                    <h2 id="o-que-a-lei-brasileira-diz-sobre-essa-estimativa">O que a lei brasileira diz sobre essa estimativa?</h2>
                     <ul>
                         <li><strong>Sociedade anônima:</strong> a Lei 6.404/1976 manda registrar a perda de valor do imobilizado por depreciação (art. 183, § 2º) e obriga a companhia a fazer, periodicamente, uma análise para revisar e ajustar os critérios de vida útil econômica estimada e de depreciação (art. 183, § 3º, II). As notas explicativas precisam mostrar as práticas contábeis aplicadas (art. 176, § 5º).</li>
                         <li><strong>Norma contábil:</strong> o Pronunciamento Técnico CPC 27, que trata do ativo imobilizado, exige revisar a vida útil pelo menos ao final de cada exercício (item 51) e lista, entre os fatores para estimá-la, o desgaste físico esperado, que depende de fatores operacionais como o número de turnos de uso (item 56).</li>
@@ -185,13 +201,13 @@
                         <li><strong>Rodada privada:</strong> a maioria das startups nunca vai fazer IPO, mas faz rodada. Ali, o Código Civil trata como omissão dolosa o silêncio intencional sobre fato que a outra parte ignorava, quando sem ele o negócio não teria sido feito (art. 147), e exige boa-fé na negociação e na execução do contrato (art. 422). Na prática, o que mais pesa são as declarações e garantias do contrato de investimento sobre as demonstrações financeiras, com a indenização que vem junto.</li>
                     </ul>
 
-                    <h2>Qual é o ponto que quase ninguém está olhando?</h2>
+                    <h2 id="qual-e-o-ponto-que-quase-ninguem-esta-olhando">Qual é o ponto que quase ninguém está olhando?</h2>
                     <p>A trilha de versões. O argumento mais forte do autor, até onde mostram os comunicados da ação, não é uma frase do prospecto. É a comparação entre o rascunho e a versão final: a estimativa dobrou de um documento para o outro. Mudar uma estimativa é permitido e, pela norma contábil, até obrigatório quando a realidade muda. O problema aparece quando a mudança não tem uma justificativa registrada, com dado de campo, laudo ou decisão documentada.</p>
                     <p>Na startup, esse rascunho existe em muitos lugares: a planilha do modelo financeiro, a versão antiga do <i>pitch deck</i>, o <a href="/glossario#data-room">data room</a> da rodada anterior, o e-mail com o contador. Numa <a href="/glossario#due-diligence">due diligence</a> ou num litígio com investidor, esse histórico aparece.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o founder costuma tratar a premissa contábil como assunto do contador e a métrica do slide como assunto de marketing. As duas são decisões da administração. Quando a margem que vende a rodada depende de uma estimativa, quem assina a rodada precisa saber de onde ela veio e conseguir mostrar isso por escrito.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o caso não é só de hardware. No SaaS, a mesma lógica vale para o prazo de amortização do software desenvolvido internamente, para a vida média do cliente que alimenta o LTV e para o churn usado no modelo. Toda premissa que, alterada, muda a margem merece o mesmo tratamento.</p>
 
-                    <h2>O que revisar na sua empresa?</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</h2>
                     <p>Nada aqui é exigência legal geral para todas as startups. É o que me parece prudente revisar a partir do caso:</p>
                     <ul class="checklist">
                         <li>Liste as três ou quatro estimativas que mais mexem na sua margem (vida útil de equipamento, amortização de software, vida média do cliente, provisões) e quem as aprova.</li>
@@ -202,7 +218,7 @@
                     </ul>
                     <p>Se quiser um ponto de partida, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a mapear o que já existe na sua estrutura. Para quem capta com instrumento conversível, o guia do <a href="/artigo-mutuo-conversivel">mútuo conversível</a> mostra onde essas cláusulas entram.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A Cerebras foi condenada?</h3>
                     <p>Não. A ação coletiva foi ajuizada em 22 de dezembro de 2026 e nenhuma classe foi certificada. As acusações são do investidor autor e ainda serão discutidas na Justiça americana. Até 24 de dezembro, as fontes consultadas não registravam manifestação pública da empresa sobre a ação; em novembro, o CEO havia contestado o relatório que deu origem à discussão.</p>
                     <h3>Mudar a estimativa de vida útil de um equipamento é irregular?</h3>
@@ -214,7 +230,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Business Wire (Law Offices of Frank R. Cruz), <a href="https://www.businesswire.com/news/home/20261223073061/en/Securities-Fraud-Lawsuit-Filed-Against-Cerebras-Systems-Inc.-The-Law-Offices-of-Frank-R.-Cruz-Outlines-Lead-Plaintiff-Deadline" target="_blank" rel="noopener noreferrer">Securities Fraud Lawsuit Filed Against Cerebras Systems Inc.</a>, 23/12/2026.</li>
                         <li>GlobeNewswire (Gainey McKenna &amp; Egleston), <a href="https://www.globenewswire.com/news-release/2026/12/24/3427185/10782/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-cerebras-systems-inc-cbrs.html" target="_blank" rel="noopener noreferrer">Class Action Lawsuit Has Been Filed Against Cerebras Systems Inc. (CBRS)</a>, 23/12/2026.</li>
@@ -239,6 +255,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-mutuo-conversivel" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-mutuo-conversivel.webp?v=092fbeb3fb" type="image/webp"><img src="/assets/capas/artigo-mutuo-conversivel.png?v=913bf10c67" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">INVESTIMENTOS · GUIA</p>
+                        <h3 class="artigo-card-titulo">Mútuo conversível: como funciona, cláusulas essenciais e cuidados na captação</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-cmn-cessao-de-credito-fintechs-fidc" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-cmn-cessao-de-credito-fintechs-fidc.webp?v=ff62d7356f" type="image/webp"><img src="/assets/capas/artigo-cmn-cessao-de-credito-fintechs-fidc.png?v=61e79205a8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · FINTECHS E CRÉDITO</p>
+                        <h3 class="artigo-card-titulo">Cessão de crédito para FIDC: o que as novas regras do CMN e do Banco Central mudam para fintechs</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-decreto-marco-legal-games-2026" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-decreto-marco-legal-games-2026.webp?v=b229f17874" type="image/webp"><img src="/assets/capas/artigo-decreto-marco-legal-games-2026.png?v=698f6b74d8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Decreto dos Games (13.138/2026): o que muda e quem acessa o fomento</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

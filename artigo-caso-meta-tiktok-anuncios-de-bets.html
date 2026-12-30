@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o caso Meta e TikTok e os anúncios de bets e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,17 +150,31 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-20">20 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-20">20 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Regulação · Análise de caso, o título “Quando a receita de anúncio vira passivo.” e a referência Caso Meta e TikTok · Lei 12.965/2014, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-aconteceu-no-caso-meta-e-tiktok">O que aconteceu no caso Meta e TikTok?</a></li>
+                            <li><a href="#por-que-vender-anuncio-virou-um-risco-juridico">Por que vender anúncio virou um risco jurídico?</a></li>
+                            <li><a href="#o-que-a-lei-brasileira-diz-sobre-isso">O que a lei brasileira diz sobre isso?</a></li>
+                            <li><a href="#onde-esta-o-risco-que-quase-ninguem-olha">Onde está o risco que quase ninguém olha?</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 18 de dezembro de 2026, a Advocacia-Geral da União (AGU) entrou na Justiça Federal do Distrito Federal com uma ação civil pública contra a Meta e o TikTok. O pedido principal chama atenção pelo formato: a AGU quer que as duas empresas devolvam pelo menos R$ 3,14 milhões, valor que associa ao que elas teriam ganhado com anúncios de apostas veiculados depois da proibição das bets no Brasil. O caso Meta e TikTok ensina uma coisa a qualquer startup que vende espaço de anúncio: a receita de um anúncio proibido pode deixar de ser faturamento e virar passivo.</p>
 
                     <p>Isso não é assunto só de big tech. Marketplace com produto patrocinado, app com rede de anúncios, plataforma que liga marcas a criadores, comunidade que vende destaque: todos estão do mesmo lado do balcão que a Meta e o TikTok neste processo. Em junho de 2026, o blog tratou do outro lado, o de quem publica, em <a href="/artigo-publicidade-nativa-mercados-regulados">publicidade nativa em mercados regulados</a>. Aqui o foco é quem vende o anúncio.</p>
 
-                    <h2>O que aconteceu no caso Meta e TikTok?</h2>
+                    <h2 id="o-que-aconteceu-no-caso-meta-e-tiktok">O que aconteceu no caso Meta e TikTok?</h2>
                     <p>A sequência, pelo que foi divulgado até 20 de dezembro de 2026:</p>
                     <ul>
                         <li><strong>25 de setembro de 2026:</strong> a Medida Provisória 1.394/2026 proibiu a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa no território nacional.</li>
@@ -168,12 +184,12 @@
                     </ul>
                     <p>Até 20 de dezembro, não havia notícia de decisão judicial nem de manifestação das empresas. Tudo o que está acima é a versão da AGU. O que segue explica a mecânica jurídica, e não diz quem tem razão.</p>
 
-                    <h2>Por que vender anúncio virou um risco jurídico?</h2>
+                    <h2 id="por-que-vender-anuncio-virou-um-risco-juridico">Por que vender anúncio virou um risco jurídico?</h2>
                     <p>Durante anos, a regra prática no Brasil foi a do art. 19 do Marco Civil da Internet (Lei 12.965/2014): a plataforma só respondia pelo conteúdo de terceiros se descumprisse uma ordem judicial de remoção. Isso mudou com o julgamento dos Temas 533 e 987 pelo STF, em 2025, que teve os embargos de declaração concluídos em 17 de junho de 2026.</p>
                     <p>O ponto que interessa a quem vende anúncio é o item 4 da tese. Há <strong>presunção relativa de culpa</strong> do provedor quando o conteúdo ilícito chega por <strong>anúncios e impulsionamentos pagos</strong>. Nesses casos, a responsabilização pode acontecer <strong>independentemente de notificação</strong>. O provedor só se livra se provar que agiu com diligência e em tempo razoável para tornar o conteúdo indisponível.</p>
                     <p>Faz sentido: no anúncio pago, a plataforma não é uma estrada neutra por onde o conteúdo passa. Ela vende o espaço, recebe pelo alcance e, muitas vezes, escolhe a quem mostrar.</p>
 
-                    <h2>O que a lei brasileira diz sobre isso?</h2>
+                    <h2 id="o-que-a-lei-brasileira-diz-sobre-isso">O que a lei brasileira diz sobre isso?</h2>
                     <ul>
                         <li><strong>MP 1.394/2026:</strong> veda a publicidade de apostas (art. 16), trata a infração como publicidade abusiva nos termos do Código de Defesa do Consumidor (art. 18) e dá aos provedores de aplicações o dever de cuidado de prevenir e impedir a circulação desse conteúdo (art. 19), além de remover o que for notificado (art. 20). As sanções administrativas, aplicadas pelo Ministério da Justiça, chegam a multa de até 10% do faturamento do grupo no país, limitada a R$ 50 milhões por infração (art. 22).</li>
                         <li><strong>Código de Defesa do Consumidor:</strong> a publicidade abusiva é proibida (art. 37, § 2º) e sujeita às sanções do art. 56.</li>
@@ -182,13 +198,13 @@
                     </ul>
                     <p>Um cuidado: a MP ainda precisa ser votada pelo Congresso. Segundo a página da matéria, o prazo de deliberação vai até 4 de março de 2027. Se ela não for convertida em lei, perde a eficácia. A tese do STF, por outro lado, já transitou em julgado e não depende da MP. O raciocínio da presunção de culpa vale para qualquer anúncio ilícito, e não só para bets. Para outro exemplo de dever de plataforma fora do Marco Civil, veja o caso da <a href="/artigo-inmetro-portaria-713-marketplaces">Portaria 713 do Inmetro e os marketplaces</a>.</p>
 
-                    <h2>Onde está o risco que quase ninguém olha?</h2>
+                    <h2 id="onde-esta-o-risco-que-quase-ninguem-olha">Onde está o risco que quase ninguém olha?</h2>
                     <p>No pedido de restituição. A discussão habitual sobre plataformas gira em torno de remover conteúdo e pagar indenização a quem sofreu dano. Aqui a AGU mede o pedido pelo que a plataforma teria ganhado com o anúncio. É uma conta diferente: ela não depende de provar quem foi prejudicado e cresce junto com a venda.</p>
                     <p>O pedido subsidiário reforça isso: que as empresas informem o faturamento de cada campanha irregular. Para uma startup, a pergunta prática é simples. Se alguém pedir hoje quanto você faturou com anúncios de uma categoria proibida, e o que fez para barrá-los, você consegue responder?</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a lista de categorias proibidas costuma morar nos <a href="/glossario#termos-de-uso">termos de uso</a> e na política de anúncios, e parar por aí. Com a presunção de culpa nos anúncios pagos, isso não basta. A defesa possível é provar diligência, e diligência se prova com sistema: revisão antes de o anúncio entrar no ar, identificação de quem anuncia, bloqueio de reincidentes e registro de tudo isso. A política escrita sem execução tende a virar prova contra a empresa, porque mostra que ela sabia do risco.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o dado mais incômodo do caso, segundo a AGU, é a reincidência: 669 anúncios novos depois da notificação e da retirada. Remover o que foi apontado resolve o anúncio, não o anunciante. Para quem tem inventário próprio, a pergunta de governança é se o produto aprende com a notificação ou só apaga o que foi pedido.</p>
 
-                    <h2>O que revisar na sua empresa?</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</h2>
                     <p>Nada aqui é receita única. É o que me parece prudente revisar a partir do caso, se a sua empresa vende anúncio, destaque ou impulsionamento:</p>
                     <ul class="checklist">
                         <li><strong>Lista de categorias proibidas atualizada:</strong> apostas desde setembro de 2026, além das categorias com regra própria (medicamentos, bebidas, produtos financeiros, produtos que exigem certificação).</li>
@@ -199,7 +215,7 @@
                     </ul>
                     <p>Para um ponto de partida, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a mapear o que já existe na sua estrutura.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>A Meta e o TikTok já foram condenados a devolver o dinheiro dos anúncios?</h3>
                     <p>Não. A ação civil pública foi ajuizada pela AGU em 18 de dezembro de 2026 e, até 20 de dezembro, não havia notícia de decisão nem de manifestação das empresas. O valor de R$ 3,14 milhões é o que a AGU pede, e não uma condenação.</p>
@@ -215,7 +231,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Gov, <a href="https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets" target="_blank" rel="noopener noreferrer">AGU processa Meta e TikTok por lucrarem com anúncios de bets</a>, 18/12/2026.</li>
                         <li>SBT News, <a href="https://sbtnews.sbt.com.br/noticia/politica/agu-cobra-r-3-14-milhoes-de-meta-e-tik-tok-por-anuncios-de-bets" target="_blank" rel="noopener noreferrer">AGU cobra R$ 3,14 milhões de Meta e TikTok por anúncios de bets</a>, 18/12/2026.</li>
@@ -239,6 +255,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-dos-postes-provedores-de-internet" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · TELECOM E INFRAESTRUTURA</p>
+                        <h3 class="artigo-card-titulo">Lei dos postes (Lei 15.570/2026): o que muda para provedores de internet e para quem compra um</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-do-streaming-condecine-startups" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-do-streaming-condecine-startups.webp?v=21932e0c0b" type="image/webp"><img src="/assets/capas/artigo-lei-do-streaming-condecine-startups.png?v=1aac2f3dd6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · AUDIOVISUAL E STREAMING</p>
+                        <h3 class="artigo-card-titulo">Lei do Streaming: o que o PL aprovado no Senado muda para startups de vídeo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

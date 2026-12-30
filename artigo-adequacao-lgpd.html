@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <!-- dados-estruturados-artigo:inicio -->
     <script type="application/ld+json">
     {
@@ -85,9 +86,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre adequação à LGPD e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -108,7 +110,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2025-11-10">10 de novembro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2025-11-10">10 de novembro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time> · 7 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -116,24 +118,40 @@
                 <picture><source srcset="/assets/capas/artigo-adequacao-lgpd.webp?v=abb3ada44a" type="image/webp"><img src="/assets/capas/artigo-adequacao-lgpd.png?v=689f35c663" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do guia: Adequação à LGPD: guia prático em 5 passos para empresas" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#a-quem-a-lgpd-se-aplica">A quem a LGPD se aplica</a></li>
+                            <li><a href="#passo-1-mapear-os-dados">Passo 1 — Mapear os dados</a></li>
+                            <li><a href="#passo-2-definir-as-bases-legais-e-avaliar-os-riscos">Passo 2 — Definir as bases legais e avaliar os riscos</a></li>
+                            <li><a href="#passo-3-ajustar-documentos-e-contratos">Passo 3 — Ajustar documentos e contratos</a></li>
+                            <li><a href="#passo-4-seguranca-e-resposta-a-incidentes">Passo 4 — Segurança e resposta a incidentes</a></li>
+                            <li><a href="#passo-5-governanca-continua">Passo 5 — Governança contínua</a></li>
+                            <li><a href="#quais-sao-as-sancoes">Quais são as sanções</a></li>
+                            <li><a href="#checklist-rapido">Checklist rápido</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>A LGPD vale para praticamente toda empresa: basta tratar dados de clientes, colaboradores, fornecedores ou visitantes do site. Adequação, porém, não é baixar um modelo de política de privacidade. É conseguir demonstrar que a empresa sabe quais dados trata, por que trata, com quem compartilha e o que faz quando algo dá errado.</p>
                     <p>Neste guia, organizo esse trabalho em cinco passos, com as regras da lei e das resoluções da Autoridade Nacional de Proteção de Dados (ANPD) que mais pesam no dia a dia de pequenas e médias empresas e startups.</p>
 
-                    <h2>A quem a LGPD se aplica</h2>
+                    <h2 id="a-quem-a-lgpd-se-aplica">A quem a LGPD se aplica</h2>
                     <p>A Lei 13.709/2018 se aplica a qualquer operação de tratamento de <a href="/glossario#dado-pessoal">dados pessoais</a> feita por pessoa física ou jurídica, de direito público ou privado, com algumas exceções, como o uso para fins exclusivamente particulares e não econômicos ou para fins jornalísticos (arts. 3º e 4º). E "tratamento" é praticamente qualquer coisa: coletar, armazenar, consultar, compartilhar, apagar.</p>
                     <p>Pequenas empresas e startups não estão dispensadas, mas contam com regras simplificadas. A ANPD criou um regime próprio para os agentes de tratamento de pequeno porte (Resolução CD/ANPD nº 2/2022), que inclui microempresas, empresas de pequeno porte e startups, com obrigações mais leves e prazos em dobro em algumas situações. Atenção: esse regime não vale para quem realiza tratamento de alto risco, como o feito em larga escala ou com dados sensíveis em determinadas condições.</p>
 
-                    <h2>Passo 1 — Mapear os dados</h2>
+                    <h2 id="passo-1-mapear-os-dados">Passo 1 — Mapear os dados</h2>
                     <p>Tudo começa por um inventário: quais dados a empresa coleta, de quem, por qual canal, para quê, onde ficam armazenados, quem tem acesso, com quem são compartilhados e por quanto tempo são guardados. A LGPD exige que controlador e operador mantenham registro das operações de tratamento (art. 37), e o mapeamento é a base desse registro.</p>
                     <p>Em uma startup de software, o mapa costuma revelar mais do que se imagina: dados de clientes na plataforma, leads no CRM, currículos no e-mail, planilhas compartilhadas, ferramentas de marketing, integrações e, cada vez mais, dados inseridos em ferramentas de inteligência artificial.</p>
                     <p class="opiniao"><strong>Na prática:</strong> o mapeamento não precisa ser um projeto de meses. Uma planilha bem feita, organizada por área da empresa, já resolve boa parte do trabalho.</p>
 
-                    <h2>Passo 2 — Definir as bases legais e avaliar os riscos</h2>
+                    <h2 id="passo-2-definir-as-bases-legais-e-avaliar-os-riscos">Passo 2 — Definir as bases legais e avaliar os riscos</h2>
                     <p>Cada tratamento precisa de uma <a href="/glossario#base-legal">base legal</a>. O art. 7º lista dez hipóteses para dados pessoais, entre elas o consentimento, o cumprimento de obrigação legal, a execução de contrato, o exercício regular de direitos, a proteção do crédito e o legítimo interesse. Para <a href="/glossario#dado-pessoal-sensivel">dados sensíveis</a>, as hipóteses são mais restritas (art. 11).</p>
                     <p>Um erro comum é tratar o consentimento como regra. Ele é apenas uma das bases — e muitas vezes não é a mais adequada, porque pode ser revogado a qualquer momento. Os dados necessários para prestar o serviço contratado, por exemplo, normalmente se apoiam na execução do contrato.</p>
                     <p>Para tratamentos de maior risco, vale elaborar o relatório de impacto à proteção de dados pessoais (RIPD), documento que descreve os processos que podem gerar riscos aos titulares e as medidas para reduzi-los (arts. 5º, XVII, e 38).</p>
 
-                    <h2>Passo 3 — Ajustar documentos e contratos</h2>
+                    <h2 id="passo-3-ajustar-documentos-e-contratos">Passo 3 — Ajustar documentos e contratos</h2>
                     <ul>
                         <li><strong>Política de privacidade</strong> que descreva o que a empresa realmente faz. Uma política genérica, copiada de outra empresa, cria um problema em vez de resolver.</li>
                         <li><strong>Aviso e gestão de cookies</strong> no site e no produto.</li>
@@ -144,12 +162,12 @@
                         <li><strong>Regras para uso de inteligência artificial</strong>, definindo quais ferramentas podem ser usadas e com quais dados. É o tema do artigo sobre <a href="/artigo-politica-ia">política de uso de IA</a>.</li>
                     </ul>
 
-                    <h2>Passo 4 — Segurança e resposta a incidentes</h2>
+                    <h2 id="passo-4-seguranca-e-resposta-a-incidentes">Passo 4 — Segurança e resposta a incidentes</h2>
                     <p>A LGPD exige medidas de segurança técnicas e administrativas capazes de proteger os dados contra acessos não autorizados e situações acidentais ou ilícitas (art. 46). Na prática: controle de acesso, autenticação em dois fatores, backups, registro de acessos, política de senhas e cuidado com o desligamento de colaboradores.</p>
                     <p>Como nenhum sistema é infalível, a empresa também precisa de um plano de resposta. Quando um <a href="/glossario#incidente-de-seguranca">incidente de segurança</a> puder acarretar risco ou dano relevante aos titulares, o controlador deve comunicá-lo à ANPD e aos titulares (art. 48). O prazo é de <strong>três dias úteis</strong>, contados do conhecimento de que o incidente afetou dados pessoais, conforme o Regulamento de Comunicação de Incidente de Segurança (Resolução CD/ANPD nº 15/2024). Agentes de pequeno porte têm prazo em dobro, salvo exceções.</p>
                     <p>O plano deve dizer quem decide, como o incidente é avaliado, quem faz a comunicação e como tudo é documentado — inclusive os incidentes que não precisarem ser comunicados, que também devem ficar registrados.</p>
 
-                    <h2>Passo 5 — Governança contínua</h2>
+                    <h2 id="passo-5-governanca-continua">Passo 5 — Governança contínua</h2>
                     <ul>
                         <li><strong><a href="/glossario#encarregado">Encarregado</a>:</strong> a empresa deve indicar um encarregado, que funciona como canal de comunicação com os titulares e com a ANPD (art. 41). Agentes de pequeno porte podem ser dispensados dessa indicação, mas precisam manter um canal para atender os titulares.</li>
                         <li><strong>Atendimento aos titulares:</strong> o titular pode pedir confirmação, acesso, correção, eliminação e outros direitos (art. 18). A declaração completa sobre os dados tratados deve ser fornecida em até 15 dias do pedido (art. 19, II).</li>
@@ -157,11 +175,11 @@
                         <li><strong>Revisão periódica:</strong> cada produto, ferramenta ou fornecedor novo muda o mapa de dados. A adequação precisa acompanhar.</li>
                     </ul>
 
-                    <h2>Quais são as sanções</h2>
+                    <h2 id="quais-sao-as-sancoes">Quais são as sanções</h2>
                     <p>A <a href="/glossario#anpd">ANPD</a> pode aplicar advertência; multa simples de até 2% do faturamento da empresa no Brasil no último exercício, limitada a R$ 50 milhões por infração; multa diária; publicização da infração; bloqueio ou eliminação dos dados; e, nos casos mais graves, suspensão ou proibição da atividade de tratamento (art. 52). O cálculo das multas segue regulamento próprio de dosimetria (Resolução CD/ANPD nº 4/2023).</p>
                     <p>Além da ANPD, a empresa responde a ações de titulares, Procons e Ministério Público. E, no mercado B2B, a falta de adequação costuma aparecer antes disso: clientes maiores e investidores perguntam sobre LGPD na contratação e na due diligence.</p>
 
-                    <h2>Checklist rápido</h2>
+                    <h2 id="checklist-rapido">Checklist rápido</h2>
                     <ul class="checklist">
                         <li>Existe um mapa dos dados tratados, por área?</li>
                         <li>Cada tratamento tem base legal definida?</li>
@@ -174,7 +192,7 @@
                     </ul>
                     <p>Para ter uma visão rápida de como a sua empresa está, faça o <a href="/raio-x">Raio-X Jurídico da Startup</a>: em 3 minutos, ele aponta os riscos em seis áreas, inclusive dados pessoais.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>Pequena empresa precisa se adequar à LGPD?</h3>
                     <p>Sim. Microempresas, empresas de pequeno porte e startups contam com um regime simplificado (Resolução CD/ANPD nº 2/2022), desde que não realizem tratamento de alto risco, mas não estão dispensadas da lei.</p>
@@ -206,6 +224,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-gol-vazamento-de-dados-golpe" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.webp?v=89f0ee47a9" type="image/webp"><img src="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.png?v=7f670833ad" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Gol: o vazamento de dados comuns que vira roteiro de golpe</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-google-gemini-criancas-eca-digital" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-google-gemini-criancas-eca-digital.webp?v=a08d637804" type="image/webp"><img src="/assets/capas/artigo-caso-google-gemini-criancas-eca-digital.png?v=4489164d60" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD E IA · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Google e Gemini: o recurso de IA que não pode vir ligado para crianças</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-rnds-dados-de-saude-healthtechs" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-rnds-dados-de-saude-healthtechs.webp?v=db9d7fa6da" type="image/webp"><img src="/assets/capas/artigo-rnds-dados-de-saude-healthtechs.png?v=15e89b1ae8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD E PROTEÇÃO DE DADOS · SAÚDE DIGITAL</p>
+                        <h3 class="artigo-card-titulo">Rede Nacional de Dados em Saúde: o que o PL aprovado na Câmara muda para healthtechs</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

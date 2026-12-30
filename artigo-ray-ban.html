@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <style>
         .article-content h2 {
             font-size: 1.875rem;
@@ -98,9 +99,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre acordo de sócios e sucessão e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -121,7 +123,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-08-06">6 de agosto de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-08-06">6 de agosto de 2026</time> · 2 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -129,18 +131,28 @@
                 <picture><source srcset="/assets/capas/artigo-ray-ban.webp?v=dcfc32f669" type="image/webp"><img src="/assets/capas/artigo-ray-ban.png?v=f646868299" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do artigo: Uma cláusula de votação mal desenhada pode custar € 10 bilhões: o &quot;Succession&quot; real da família dona da Ray-Ban" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#a-anatomia-de-um-conflito-societario">A anatomia de um conflito societário</a></li>
+                            <li><a href="#o-perigo-das-clausulas-omissas">O perigo das cláusulas omissas</a></li>
+                            <li><a href="#a-licao-pratica-para-holdings-familiares">A lição prática para Holdings Familiares</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>A realidade corporativa frequentemente supera a ficção. Enquanto o público acompanhava fascinado as intrigas de poder na série <em>Succession</em>, uma disputa bilionária real e silenciosa ganhava corpo nos bastidores de um dos maiores impérios do varejo global: a EssilorLuxottica, proprietária de marcas icônicas como Ray-Ban e Oakley.</p>
                     
                     <p>O palco do litígio não é o mercado consumidor, mas os tribunais de Luxemburgo. Rocco Basilico, um dos herdeiros do fundador Leonardo Del Vecchio, contestou judicialmente o acordo que reorganizava o controle da Delfin, a holding familiar avaliada em cerca de € 10 bilhões (aproximadamente R$ 60 bilhões) .</p>
 
                     <p>O centro da alegação repousa sobre supostas irregularidades na votação que aprovou uma drástica transferência de participação entre os herdeiros. Este movimento societário alçaria um dos irmãos, Leonardo Maria, à posição de maior acionista individual, detendo 37,5% da holding .</p>
                     
-                    <h2>A anatomia de um conflito societário</h2>
+                    <h2 id="a-anatomia-de-um-conflito-societario">A anatomia de um conflito societário</h2>
                     <p>Para o empresário e para o operador do direito, o ponto crítico dessa disputa vai muito além do astronômico valor da herança: o verdadeiro problema é a <strong>governança da holding</strong> .</p>
                     
                     <p>Muitas empresas familiares cometem o erro estratégico de constituir uma holding patrimonial enxergando-a apenas como um "cofre" com benefícios tributários. Ignoram, no entanto, que a holding é uma estrutura de poder e decisão . Quando um Acordo de Acionistas (ou Sócios) é negligenciado ou redigido de forma genérica, abre-se um flanco perigoso para litígios .</p>
                     
-                    <h2>O perigo das cláusulas omissas</h2>
+                    <h2 id="o-perigo-das-clausulas-omissas">O perigo das cláusulas omissas</h2>
                     <p>Reorganizações societárias relevantes frequentemente viram terreno fértil para contestações judiciais — mesmo anos após sua aprovação — quando o acordo fundador falha em definir com clareza três pilares essenciais :</p>
                     
                     <ul>
@@ -149,7 +161,7 @@
                         <li><strong>Mecanismos de Saída e Impasse:</strong> Cláusulas resolutivas como <em>Tag-along</em> (direito de venda conjunta), <em>Drag-along</em> (obrigação de venda conjunta) ou a incisiva <em>Shotgun Clause</em> (regra de compra e venda forçada para resolver <em>deadlocks</em> societários) .</li>
                     </ul>
 
-                    <h2>A lição prática para Holdings Familiares</h2>
+                    <h2 id="a-licao-pratica-para-holdings-familiares">A lição prática para Holdings Familiares</h2>
                     <p>O "efeito Ray-Ban" serve de alerta imediato para o mercado brasileiro. A estruturação de uma holding familiar não se encerra na distribuição de cotas entre herdeiros. O sucesso transgeracional do negócio depende da blindagem jurídica de suas deliberações .</p>
 
                     <p><strong>A lição é clara:</strong> o Acordo de Sócios precisa prever, desde o dia zero, regras de decisão robustas, desenhadas para resistir a disputas entre herdeiros com interesses divergentes . Prevenir o conflito através de cláusulas cirúrgicas não é apenas uma questão de técnica jurídica, mas a principal estratégia de preservação do patrimônio e continuidade do negócio .</p>
@@ -167,6 +179,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-acordo-de-socios" class="artigo-card" data-tema="Societário e governança">
+                    <picture><source srcset="/assets/capas/artigo-acordo-de-socios.webp?v=71d1eb430a" type="image/webp"><img src="/assets/capas/artigo-acordo-de-socios.png?v=909cc6aaef" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">SOCIETÁRIO · GUIA</p>
+                        <h3 class="artigo-card-titulo">Acordo de sócios: o que é, cláusulas essenciais e quando fazer</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-compliance-do-fundador-caso-nvidia" class="artigo-card" data-tema="Societário e governança">
+                    <picture><source srcset="/assets/capas/artigo-compliance-do-fundador-caso-nvidia.webp?v=d5499516da" type="image/webp"><img src="/assets/capas/artigo-compliance-do-fundador-caso-nvidia.png?v=c9228ffd5b" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">COMPLIANCE · GOVERNANÇA CORPORATIVA</p>
+                        <h3 class="artigo-card-titulo">Caso Nvidia e Jensen Huang: o compliance que não alcança o fundador</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-brb-transparencia-governanca" class="artigo-card" data-tema="Societário e governança">
+                    <picture><source srcset="/assets/capas/artigo-brb-transparencia-governanca.webp?v=9139e9681f" type="image/webp"><img src="/assets/capas/artigo-brb-transparencia-governanca.png?v=25ca2ba0f1" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">Governança Corporativa &amp; Direito Bancário</p>
+                        <h3 class="artigo-card-titulo">O Custo Oculto do Silêncio: Transparência Como Pilar de Governança</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

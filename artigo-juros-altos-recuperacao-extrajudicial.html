@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <style>
         .article-content h3 {
             font-size: 1.5rem;
@@ -94,9 +95,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre recuperação extrajudicial e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -117,7 +119,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-09-10">10 de setembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-09-10">10 de setembro de 2026</time> · 4 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -125,11 +127,22 @@
                 <picture><source srcset="/assets/capas/artigo-juros-altos-recuperacao-extrajudicial.webp?v=c8cc96f2fd" type="image/webp"><img src="/assets/capas/artigo-juros-altos-recuperacao-extrajudicial.png?v=3a2c5bf25e" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do artigo: A Pressão dos Juros Altos e o Recurso à Recuperação Extrajudicial: Os Casos Casas Bahia, Chilli Beans e Habib’s" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-impacto-macroeconomico-no-varejo-e-na-cadeia-de-suprimentos">O Impacto Macroeconômico no Varejo e na Cadeia de Suprimentos</a></li>
+                            <li><a href="#recuperacao-extrajudicial-x-recuperacao-judicial-aspectos-estrategicos">Recuperação Extrajudicial x Recuperação Judicial: Aspectos Estratégicos</a></li>
+                            <li><a href="#o-exemplo-pratico-casas-bahia-chilli-beans-e-habib-s">O Exemplo Prático: Casas Bahia, Chilli Beans e Habib’s</a></li>
+                            <li><a href="#recomendacoes-e-visao-de-negocios-para-tomadores-de-decisao">Recomendações e Visão de Negócios para Tomadores de Decisão</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>A manutenção da taxa Selic em patamares elevados ao longo dos últimos anos remodelou a gestão financeira do varejo brasileiro. Estruturas de capital ancoradas em endividamento a taxas flutuantes viram suas despesas financeiras escalarem rapidamente, consumindo margens operacionais e sufocando o caixa de grandes redes. Como consequência, empresas tradicionais como Casas Bahia, Chilli Beans e Habib’s recorreram à reestruturação de dívidas, utilizando o instituto da recuperação extrajudicial.</p>
                     
                     <p>A escolha por essa via preventiva sinaliza uma mudança de postura do mercado frente à crise: em vez de aguardar o colapso do caixa para ingressar com uma recuperação judicial completa, os devedores buscam negociações diretas com credores financeiros para reprogramar passivos e preservar as operações.</p>
                     
-                    <h2>O Impacto Macroeconômico no Varejo e na Cadeia de Suprimentos</h2>
+                    <h2 id="o-impacto-macroeconomico-no-varejo-e-na-cadeia-de-suprimentos">O Impacto Macroeconômico no Varejo e na Cadeia de Suprimentos</h2>
                     <p>O ambiente de juros altos atua de forma ambígua e severa sobre o setor varejista:</p>
                     
                     <ul>
@@ -140,7 +153,7 @@
 
                     <p>Nesse cenário, companhias com alto endividamento bancário ou que dependem de capital de giro intensivo tornam-se vulneráveis, tornando a renegociação de prazos e taxas um passo imperativo para a continuidade das atividades.</p>
 
-                    <h2>Recuperação Extrajudicial x Recuperação Judicial: Aspectos Estratégicos</h2>
+                    <h2 id="recuperacao-extrajudicial-x-recuperacao-judicial-aspectos-estrategicos">Recuperação Extrajudicial x Recuperação Judicial: Aspectos Estratégicos</h2>
                     <p>Prevista nos artigos 161 a 167 da Lei nº 11.101/2005, a recuperação extrajudicial destaca-se como instrumento célere e flexível para reestruturação societária e passiva. Diferente do processo judicial ordinário, a via extrajudicial baseia-se em um plano previamente negociado pelo devedor com parcela relevante de seus credores.</p>
 
                     <p>A ferramenta apresenta vantagens decisivas para empresas com crise focada em credores financeiros:</p>
@@ -151,7 +164,7 @@
                         <li><strong>Eficiência e custos reduzidos:</strong> O custo com honorários e despesas processuais é significativamente inferior em comparação com uma recuperação judicial completa.</li>
                     </ul>
 
-                    <h2>O Exemplo Prático: Casas Bahia, Chilli Beans e Habib’s</h2>
+                    <h2 id="o-exemplo-pratico-casas-bahia-chilli-beans-e-habib-s">O Exemplo Prático: Casas Bahia, Chilli Beans e Habib’s</h2>
                     <p>Analisando a movimentação de mercado dessas três gigantes do varejo e alimentício, observam-se padrões claros de engenharia financeira preventiva:</p>
 
                     <h3>Casas Bahia (Grupo Casas Bahia S.A.)</h3>
@@ -163,7 +176,7 @@
                     <h3>Habib’s</h3>
                     <p>Operando no segmento de <em>food service</em>, onde os custos operacionais com insumos e mão de obra subiram expressivamente, a dívida bancária tornou-se insustentável no ritmo original de amortização. O arranjo extrajudicial viabilizou prazos adicionais e carência para repactuação das parcelas, preservando o fluxo de caixa para a manutenção das lojas e investimentos operacionais essenciais.</p>
 
-                    <h2>Recomendações e Visão de Negócios para Tomadores de Decisão</h2>
+                    <h2 id="recomendacoes-e-visao-de-negocios-para-tomadores-de-decisao">Recomendações e Visão de Negócios para Tomadores de Decisão</h2>
                     <p>A reestruturação de dívidas não deve ser vista como a última medida antes da falência, mas sim como um instrumento preventivo de proteção de valor e continuidade da empresa. A análise dos casos recentes traz lições valiosas para gestores e assessores jurídicos:</p>
 
                     <ul>
@@ -188,6 +201,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-evtl-viabilidade-tecnica-e-legal" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-evtl-viabilidade-tecnica-e-legal.webp?v=2972df9836" type="image/webp"><img src="/assets/capas/artigo-evtl-viabilidade-tecnica-e-legal.png?v=ff7643b42a" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">IMOBILIÁRIO EMPRESARIAL</p>
+                        <h3 class="artigo-card-titulo">O que é o EVTL, o estudo de viabilidade técnica e legal</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

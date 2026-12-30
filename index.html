@@ -18,12 +18,13 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
     <link rel="preload" as="image" href="/assets/giovanni-retrato.webp?v=f9c5f3165e" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <!-- dados-estruturados-escritorio -->
     <script type="application/ld+json">
 {
@@ -123,9 +124,10 @@
   ]
 }
     </script>
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="home">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <!-- ===== Topo (hero shot): texto à esquerda; retrato encostado na base e na borda direita.
@@ -201,6 +203,14 @@
                         <p class="text-xs md:text-sm text-brand-gold font-bold tracking-widest uppercase mb-3">Raio-X Jurídico da Startup · 3 minutos</p>
                         <h2 class="text-3xl md:text-4xl font-bold text-brand-green leading-tight mb-3">Não sabe quais dessas situações se aplicam a você?</h2>
                         <p class="text-lg text-gray-600 leading-relaxed">Responda 14 perguntas rápidas e veja, na hora, onde estão os riscos da sua empresa em seis áreas. Sem cadastro, com PDF para baixar.</p>
+                    </div>
+                    <!-- amostra do resultado (ilustrativa) -->
+                    <div class="amostra" role="img" aria-label="Exemplo ilustrativo de resultado do raio-x por área">
+                        <div>Sociedade<i style="--n:33%;--c:#b4432f"></i></div>
+                        <div>Contratos<i style="--n:66%;--c:#d09a35"></i></div>
+                        <div>Marca<i style="--n:100%;--c:#2f7a4b"></i></div>
+                        <div>Dados<i style="--n:66%;--c:#d09a35"></i></div>
+                        <small>Exemplo de resultado</small>
                     </div>
                     <a href="/raio-x" class="shrink-0 inline-flex items-center justify-center gap-2 bg-brand-green text-white px-7 py-3.5 rounded-md text-lg font-semibold hover:opacity-90 transition duration-300">Fazer o raio-x <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
                 </div>

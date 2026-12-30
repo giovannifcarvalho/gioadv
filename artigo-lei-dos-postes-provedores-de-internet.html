@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a lei dos postes (Lei 15.570/2026) e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,18 +150,31 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-14">14 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Regulação · Telecom e infraestrutura, o título O poste entrou na due diligence., e a referência Lei 15.570/2026 · Lei 9.472/1997, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-a-lei-15-570-2026-muda-no-compartilhamento-de-postes">O que a Lei 15.570/2026 muda no compartilhamento de postes</a></li>
+                            <li><a href="#quem-e-afetado-pela-nova-lei-dos-postes">Quem é afetado pela nova lei dos postes</a></li>
+                            <li><a href="#o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</a></li>
+                            <li><a href="#o-que-revisar-na-pratica">O que revisar na prática</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 7 de dezembro de 2026, o Diário Oficial da União publicou a Lei 15.570, a nova lei dos postes. Ela foi assinada em 4 de dezembro pelo vice-presidente no exercício da Presidência, veio do PL 3.220/2019 e não teve vetos. O texto define como as distribuidoras de energia dividem os postes com as empresas de telecomunicações: teto de preço, prazo para regularizar a rede e punição para quem ocupa sem contrato. Ela entra em vigor 180 dias depois da publicação, o que dá 5 de junho de 2027 pela contagem da Lei Complementar 95/1998.</p>
 
                     <p>A cobertura destacou o preço máximo do aluguel do poste. É a parte boa para os provedores de internet. A outra parte quase não apareceu: ocupar poste sem contrato passa a ser infração grave, que pode levar à perda da outorga. Para um provedor regional, o poste é a rede. E a rede é o que o comprador paga quando adquire um provedor.</p>
 
-                    <h2>O que a Lei 15.570/2026 muda no compartilhamento de postes</h2>
+                    <h2 id="o-que-a-lei-15-570-2026-muda-no-compartilhamento-de-postes">O que a Lei 15.570/2026 muda no compartilhamento de postes</h2>
                     <p>O desenho da lei dos postes cabe em seis pontos:</p>
                     <ul>
                         <li><strong>Teto provisório de preço:</strong> enquanto não houver metodologia definitiva, contratos assinados, prorrogados ou renovados depois da vigência não podem passar do "valor máximo conjuntural". Ele é o preço de referência da regulação atual por ponto de fixação, corrigido pelo IPCA até 31 de dezembro de 2025 (art. 10, § 5º). Na área rural, o teto é metade do urbano (art. 10, § 6º).</li>
@@ -171,7 +186,7 @@
                     </ul>
                     <p>Para ter uma ordem de grandeza: o preço de referência em vigor é de R$ 3,19 por ponto de fixação, fixado pela Resolução Conjunta Aneel/Anatel 4/2014. A imprensa especializada estimou o teto corrigido em cerca de R$ 5,84. O valor oficial ainda depende da conta dos reguladores.</p>
 
-                    <h2>Quem é afetado pela nova lei dos postes</h2>
+                    <h2 id="quem-e-afetado-pela-nova-lei-dos-postes">Quem é afetado pela nova lei dos postes</h2>
                     <ul>
                         <li><strong>Provedores regionais de internet:</strong> são os principais interessados. Ganham teto de preço e uma janela para regularizar a rede sem multa.</li>
                         <li><strong>Quem compra ou investe em provedor:</strong> fundos, consolidadores e operadoras que crescem por aquisição.</li>
@@ -180,7 +195,7 @@
                     </ul>
                     <p class="opiniao"><strong>Minha leitura:</strong> a lei define o "interessado no compartilhamento" como prestadora de serviço de telecomunicações de interesse coletivo (art. 2º, V). Uma startup de sensores que não tem esse enquadramento não é, ela mesma, a parte que a lei protege. Na prática, ela tende a depender de um provedor parceiro, e o contrato com esse parceiro passa a carregar o risco do poste.</p>
 
-                    <h2>O ângulo que pouca gente está olhando</h2>
+                    <h2 id="o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</h2>
                     <h3>1. O protocolo vale mais que o mapa da rede</h3>
                     <p>O art. 180-A tem duas travas importantes. A caducidade só pode ser aplicada se o provedor não tiver feito nenhuma tentativa formal de regularizar, e precisa ser proporcional à extensão e à gravidade da ocupação (§ 1º). E não há caducidade enquanto estiver em andamento a contratação ou renovação com a distribuidora, ou uma mediação na Anatel ou na Aneel, dentro dos prazos da regulamentação (§ 2º).</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> isso transforma o pedido de regularização em escudo. A pergunta deixa de ser "a rede está toda regular?" e passa a ser "existe prova de que a empresa tentou regularizar, no prazo?". O documento mais importante de um provedor em 2027 pode ser o protocolo do pedido do art. 13.</p>
@@ -202,7 +217,7 @@
                     <p>O último artigo de mérito altera uma lei que nada tem a ver com postes: a Lei 14.947/2024, que criou o Fundo de Investimento em Infraestrutura Social (FIIS). O fundo é coordenado por comitê da Casa Civil e tem o BNDES como agente financeiro. A Lei 15.570 inclui entre as áreas que o FIIS pode financiar as redes compartilhadas para serviços essenciais: energia, telecomunicações, iluminação pública, videomonitoramento urbano, sensores e sistemas integrados de segurança e mobilidade.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> é uma porta aberta para projetos de cidade inteligente. Mas a Lei 14.947/2024 não diz se empresa privada pode tomar recurso do fundo. Isso depende de regulamento. Por ora, é sinal de direção, não linha de crédito.</p>
 
-                    <h2>O que revisar na prática</h2>
+                    <h2 id="o-que-revisar-na-pratica">O que revisar na prática</h2>
                     <ul class="checklist">
                         <li>Inventarie a rede por distribuidora: pontos com contrato, pontos sem contrato (ocupação clandestina) e pontos fora do que o contrato prevê (ocupação à revelia).</li>
                         <li>Monte o calendário: vigência em 5 de junho de 2027, 180 dias a partir dela para pedir a regularização sem multa e 18 meses para readequar contratos acima do teto.</li>
@@ -212,7 +227,7 @@
                     </ul>
                     <p>Para um autodiagnóstico mais amplo das pendências jurídicas da empresa, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a organizar a lista.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>Quando a Lei 15.570/2026 entra em vigor?</h3>
                     <p>A lei foi publicada em 7 de dezembro de 2026 e entra em vigor 180 dias depois. Pela regra de contagem da Lei Complementar 95/1998, isso dá 5 de junho de 2027.</p>
                     <h3>Qual é o preço máximo do aluguel de poste pela nova lei?</h3>
@@ -224,7 +239,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Planalto, <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm" target="_blank" rel="noopener noreferrer">Lei nº 15.570, de 4 de dezembro de 2026</a>, publicada no DOU de 07/12/2026.</li>
                         <li>TELETIME, <a href="https://teletime.com.br/07/12/2026/governo-postes-sancao/" target="_blank" rel="noopener noreferrer">Governo sanciona nova lei do compartilhamento de postes</a>, 07/12/2026.</li>
@@ -244,6 +259,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-do-streaming-condecine-startups" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-do-streaming-condecine-startups.webp?v=21932e0c0b" type="image/webp"><img src="/assets/capas/artigo-lei-do-streaming-condecine-startups.png?v=1aac2f3dd6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · AUDIOVISUAL E STREAMING</p>
+                        <h3 class="artigo-card-titulo">Lei do Streaming: o que o PL aprovado no Senado muda para startups de vídeo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

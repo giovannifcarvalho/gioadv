@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a Rede Nacional de Dados em Saúde e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,7 +150,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-09">9 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -156,11 +158,24 @@
                 <picture><source srcset="/assets/capas/artigo-rnds-dados-de-saude-healthtechs.webp?v=db9d7fa6da" type="image/webp"><img src="/assets/capas/artigo-rnds-dados-de-saude-healthtechs.png?v=15e89b1ae8" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada: categoria LGPD e saúde digital, título &quot;O prontuário que muda de app.&quot; e referência ao PL 5.875/2013 e à LGPD, com o logo Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-pl-da-rede-nacional-de-dados-em-saude-aprovado-na-camara-preve">O que o PL da Rede Nacional de Dados em Saúde aprovado na Câmara prevê</a></li>
+                            <li><a href="#quem-e-afetado">Quem é afetado</a></li>
+                            <li><a href="#o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</a></li>
+                            <li><a href="#o-que-revisar-na-pratica">O que revisar na prática</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 8 de dezembro de 2026, a Câmara dos Deputados aprovou o projeto que coloca em lei a Rede Nacional de Dados em Saúde (RNDS). O número é antigo, PL 5.875/2013, mas o texto é novo: um substitutivo da relatora Adriana Ventura (Novo-SP) que trata de interoperabilidade entre sistemas públicos e privados, proíbe a venda de dados pessoais compartilhados na rede e dá ao paciente o direito de levar o próprio histórico para outro serviço ou aplicativo. O projeto volta ao Senado. Ainda não é lei.</p>
 
                     <p>A cobertura tratou o assunto como pauta do SUS. Minha leitura é outra: para healthtechs, o projeto mexe em três coisas que estão no centro do modelo de negócio. Quanto custa para o cliente trocar de fornecedor. O que pode ser cobrado quando o produto usa dado de saúde. E onde esse dado pode ficar guardado.</p>
 
-                    <h2>O que o PL da Rede Nacional de Dados em Saúde aprovado na Câmara prevê</h2>
+                    <h2 id="o-que-o-pl-da-rede-nacional-de-dados-em-saude-aprovado-na-camara-preve">O que o PL da Rede Nacional de Dados em Saúde aprovado na Câmara prevê</h2>
                     <p>O projeto nasceu no Senado, em 2013, para criar o cartão de identificação do usuário do SUS. Na Câmara, virou outra coisa. Pelo resumo da Agência Câmara e do Atlas Público sobre o substitutivo da Comissão de Saúde, que foi o texto aprovado em plenário, os pontos centrais são:</p>
                     <ul>
                         <li><strong>Interoperabilidade em lei:</strong> os sistemas de informação usados por entidades públicas e privadas na prestação de serviços de saúde, ou na gestão e regulação do setor, devem conversar entre si. A adoção é progressiva.</li>
@@ -173,7 +188,7 @@
                     </ul>
                     <p>Parte disso já existe em decreto. O Decreto 12.560/2025 regulamentou a RNDS e prevê o envio de dados por estabelecimentos públicos e privados, conforme modelos padronizados (art. 4º). A diferença é o degrau: o que hoje está em decreto passaria a estar em lei, com direitos do titular e vedações que um decreto não poderia criar.</p>
 
-                    <h2>Quem é afetado</h2>
+                    <h2 id="quem-e-afetado">Quem é afetado</h2>
                     <p>O alcance não para no hospital. Estão no raio do projeto:</p>
                     <ul>
                         <li>SaaS de prontuário eletrônico e de gestão de clínicas e consultórios;</li>
@@ -183,7 +198,7 @@
                         <li>empresas de dados e analytics que trabalham com informação clínica.</li>
                     </ul>
 
-                    <h2>O ângulo que pouca gente está olhando</h2>
+                    <h2 id="o-angulo-que-pouca-gente-esta-olhando">O ângulo que pouca gente está olhando</h2>
                     <h3>1. Portabilidade para "aplicativo" muda o custo de troca</h3>
                     <p>Hoje, uma das defesas mais fortes de um software de prontuário é o trabalho que dá sair dele. O histórico do paciente fica preso num formato que só aquele sistema lê bem. O projeto ataca isso por dois lados: exige interoperabilidade e dá ao paciente o direito de pedir a transmissão dos dados para outro prestador ou aplicativo, sem custo e em formato interoperável.</p>
                     <p>A LGPD já prevê a portabilidade como <a href="/glossario#direitos-do-titular">direito do titular</a> (art. 18, V), e o art. 11, § 4º, já a excepciona da proibição de compartilhar dados sensíveis de saúde para obter vantagem econômica. O que o projeto acrescenta é o formato interoperável e um ambiente de rede pronto para fazer a transmissão acontecer.</p>
@@ -201,7 +216,7 @@
                     <p>Como o projeto começou no Senado e foi alterado na Câmara, ele volta à Casa de origem (Constituição, art. 65, parágrafo único). Nessa volta, o Senado decide entre o texto que aprovou em 2013 e as mudanças da Câmara, sem incluir conteúdo novo: o Regimento Interno do Senado não admite subemenda a emenda da Câmara (art. 285).</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> isso torna o texto da Câmara um bom retrato do teto do que pode virar lei. O Senado pode cortar partes, mas dificilmente vai inventar regra nova. Para quem planeja produto, é um texto que já vale ler com atenção.</p>
 
-                    <h2>O que revisar na prática</h2>
+                    <h2 id="o-que-revisar-na-pratica">O que revisar na prática</h2>
                     <ul class="checklist">
                         <li>Verifique se o seu sistema consegue exportar o histórico do paciente em formato padronizado e em quanto tempo.</li>
                         <li>Revise a tabela de preços e os contratos: a cobrança está ligada a serviço prestado ou ao volume de dados acessados?</li>
@@ -210,7 +225,7 @@
                         <li>Se o produto depende de receber dados de outros sistemas, desenhe desde já o fluxo de autorização e revogação pelo paciente.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O PL da Rede Nacional de Dados em Saúde já é lei?</h3>
                     <p>Não. A Câmara aprovou o substitutivo ao PL 5.875/2013 em 8 de dezembro de 2026. Como o projeto começou no Senado, ele volta para lá, que decide sobre as mudanças. Depois ainda depende de sanção presidencial.</p>
                     <h3>Healthtech vai ser obrigada a integrar seu sistema à RNDS?</h3>
@@ -222,7 +237,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Câmara de Notícias, <a href="https://www.camara.leg.br/noticias/1327450-camara-aprova-projeto-que-regulamenta-em-lei-a-rede-nacional-de-dados-em-saude" target="_blank" rel="noopener noreferrer">Câmara aprova projeto que regulamenta em lei a Rede Nacional de Dados em Saúde</a>, 08/12/2026.</li>
                         <li>Câmara dos Deputados, <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582806" target="_blank" rel="noopener noreferrer">Ficha de tramitação do PL 5.875/2013</a>, 08/12/2026.</li>
@@ -243,6 +258,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-gol-vazamento-de-dados-golpe" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.webp?v=89f0ee47a9" type="image/webp"><img src="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.png?v=7f670833ad" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Gol: o vazamento de dados comuns que vira roteiro de golpe</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-venda-de-dados-startup-que-fecha" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-venda-de-dados-startup-que-fecha.webp?v=e5250f0663" type="image/webp"><img src="/assets/capas/artigo-venda-de-dados-startup-que-fecha.png?v=8a82954152" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD E IA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Startup que fecha pode vender seus dados para treinar IA? O que a LGPD permite</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-eca-digital-retirada-de-conteudo-sem-ordem-judicial" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-eca-digital-retirada-de-conteudo-sem-ordem-judicial.webp?v=f22f2b146e" type="image/webp"><img src="/assets/capas/artigo-eca-digital-retirada-de-conteudo-sem-ordem-judicial.png?v=b880903006" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">ECA DIGITAL · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">ECA Digital: a retirada de conteúdo sem ordem judicial que a Resolução 302 do Conanda reforça</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

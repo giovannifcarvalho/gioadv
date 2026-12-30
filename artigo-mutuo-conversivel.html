@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <!-- dados-estruturados-artigo:inicio -->
     <script type="application/ld+json">
     {
@@ -85,9 +86,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre mútuo conversível e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -108,7 +110,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2025-10-27">27 de outubro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2025-10-27">27 de outubro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time> · 7 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -116,10 +118,25 @@
                 <picture><source srcset="/assets/capas/artigo-mutuo-conversivel.webp?v=092fbeb3fb" type="image/webp"><img src="/assets/capas/artigo-mutuo-conversivel.png?v=913bf10c67" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do guia: Mútuo conversível: como funciona, cláusulas essenciais e cuidados na captação" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-e-o-mutuo-conversivel">O que é o mútuo conversível</a></li>
+                            <li><a href="#como-funciona-na-pratica">Como funciona na prática</a></li>
+                            <li><a href="#as-clausulas-que-definem-quanto-o-investidor-vai-ter">As cláusulas que definem quanto o investidor vai ter</a></li>
+                            <li><a href="#cuidados-especificos-na-sociedade-limitada">Cuidados específicos na sociedade limitada</a></li>
+                            <li><a href="#mutuo-conversivel-investimento-anjo-ou-entrada-direta">Mútuo conversível, investimento-anjo ou entrada direta</a></li>
+                            <li><a href="#erros-mais-comuns">Erros mais comuns</a></li>
+                            <li><a href="#checklist-antes-de-assinar">Checklist antes de assinar</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>O mútuo conversível é uma das formas mais usadas para captar o primeiro investimento de uma startup no Brasil. Ele é rápido, evita discutir o valor da empresa cedo demais e mantém o investidor fora do quadro societário até a conversão. Mas a simplicidade engana: as cláusulas de conversão definem quanto da empresa o investidor terá no futuro, e um detalhe mal escrito pode custar caro na próxima rodada.</p>
                     <p>Neste guia, explico como o mútuo conversível funciona, o que diz o Marco Legal das Startups, quais cláusulas definem a conversão e os cuidados que evitam surpresas para fundadores e investidores.</p>
 
-                    <h2>O que é o mútuo conversível</h2>
+                    <h2 id="o-que-e-o-mutuo-conversivel">O que é o mútuo conversível</h2>
                     <p>Juridicamente, é um empréstimo — o contrato de mútuo dos arts. 586 e seguintes do Código Civil — feito pelo investidor à empresa, com uma particularidade: em vez de receber o dinheiro de volta, o investidor pode, nas situações previstas no contrato, converter o valor emprestado em participação societária.</p>
                     <p>O <a href="/glossario#marco-legal-das-startups">Marco Legal das Startups</a> (Lei Complementar 182/2021) reconhece expressamente o "contrato de mútuo conversível em participação societária" como instrumento de investimento (art. 5º, § 1º, IV). E traz duas proteções importantes para o investidor:</p>
                     <ul>
@@ -128,7 +145,7 @@
                     </ul>
                     <p>Essa proteção é parte do motivo pelo qual muitos investidores-anjo preferem o mútuo a entrar diretamente como sócios.</p>
 
-                    <h2>Como funciona na prática</h2>
+                    <h2 id="como-funciona-na-pratica">Como funciona na prática</h2>
                     <ol>
                         <li><strong>Aporte:</strong> o investidor transfere o valor para a empresa.</li>
                         <li><strong>Prazo:</strong> o contrato tem um vencimento, comumente entre 18 e 36 meses.</li>
@@ -136,7 +153,7 @@
                         <li><strong>Fórmula de conversão:</strong> as regras que definem por qual preço o valor será convertido.</li>
                     </ol>
 
-                    <h2>As cláusulas que definem quanto o investidor vai ter</h2>
+                    <h2 id="as-clausulas-que-definem-quanto-o-investidor-vai-ter">As cláusulas que definem quanto o investidor vai ter</h2>
 
                     <h3>Valuation cap</h3>
                     <p>O <a href="/glossario#valuation-cap">valuation cap</a> é um teto de avaliação da empresa para fins de conversão. Ele protege quem investiu cedo: se a próxima rodada avaliar a empresa muito acima do esperado, o investidor converte pelo valor do teto.</p>
@@ -163,7 +180,7 @@
                         <li><strong>Vencimento sem rodada:</strong> se o investidor pode escolher entre converter, normalmente pelo teto, ou exigir o pagamento. É o ponto de maior risco para a startup: um vencimento sem caixa pode virar uma dívida impossível de pagar.</li>
                     </ul>
 
-                    <h2>Cuidados específicos na sociedade limitada</h2>
+                    <h2 id="cuidados-especificos-na-sociedade-limitada">Cuidados específicos na sociedade limitada</h2>
                     <p>A conversão exige um aumento de capital e a entrada do investidor no contrato social. Dois pontos precisam estar resolvidos desde a assinatura:</p>
                     <ul>
                         <li><strong>Compromisso dos sócios:</strong> os sócios atuais devem se comprometer a aprovar a alteração do contrato social quando a conversão acontecer.</li>
@@ -171,7 +188,7 @@
                     </ul>
                     <p>Também é recomendável que o mútuo converse com o <a href="/artigo-acordo-de-socios">acordo de sócios</a>: o investidor vai querer saber quais regras de saída, tag along e drag along valerão depois da conversão.</p>
 
-                    <h2>Mútuo conversível, investimento-anjo ou entrada direta</h2>
+                    <h2 id="mutuo-conversivel-investimento-anjo-ou-entrada-direta">Mútuo conversível, investimento-anjo ou entrada direta</h2>
                     <div class="tabela-rolagem">
                         <table>
                             <thead><tr><th scope="col"></th><th scope="col">Mútuo conversível</th><th scope="col">Contrato de investimento-anjo</th><th scope="col">Entrada direta como sócio</th></tr></thead>
@@ -184,7 +201,7 @@
                         </table>
                     </div>
 
-                    <h2>Erros mais comuns</h2>
+                    <h2 id="erros-mais-comuns">Erros mais comuns</h2>
                     <ul>
                         <li><strong>Teto baixo demais para "fechar logo".</strong> Parece inofensivo hoje e vira diluição pesada amanhã.</li>
                         <li><strong>Vários mútuos com regras diferentes.</strong> Sem um modelo único, cada investidor converte de um jeito e o <a href="/glossario#cap-table">cap table</a> vira um quebra-cabeça na due diligence.</li>
@@ -193,7 +210,7 @@
                         <li><strong>Esquecer a contabilidade.</strong> O mútuo aparece como dívida até a conversão, e isso pesa no balanço e na análise de crédito da empresa.</li>
                     </ul>
 
-                    <h2>Checklist antes de assinar</h2>
+                    <h2 id="checklist-antes-de-assinar">Checklist antes de assinar</h2>
                     <ul class="checklist">
                         <li>Valor, prazo e forma do aporte estão definidos?</li>
                         <li>Há teto, desconto ou ambos, e está claro qual prevalece?</li>
@@ -205,7 +222,7 @@
                         <li>Os direitos do investidor antes da conversão, como acesso a informações, estão definidos?</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>O investidor do mútuo vira sócio na hora?</h3>
                     <p>Não. Pelo Marco Legal das Startups, ele só passa a ser sócio depois da conversão do instrumento em participação societária efetiva e formal (LC 182/2021, art. 5º, § 2º).</p>
@@ -237,6 +254,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-cerebras-vida-util-ipo" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-caso-cerebras-vida-util-ipo.webp?v=a207534283" type="image/webp"><img src="/assets/capas/artigo-caso-cerebras-vida-util-ipo.png?v=05c9c793a6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">INVESTIMENTOS · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Cerebras: a premissa contábil que virou processo no IPO</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-acordo-de-socios" class="artigo-card" data-tema="Societário e governança">
+                    <picture><source srcset="/assets/capas/artigo-acordo-de-socios.webp?v=71d1eb430a" type="image/webp"><img src="/assets/capas/artigo-acordo-de-socios.png?v=909cc6aaef" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">SOCIETÁRIO · GUIA</p>
+                        <h3 class="artigo-card-titulo">Acordo de sócios: o que é, cláusulas essenciais e quando fazer</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-cmn-cessao-de-credito-fintechs-fidc" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-cmn-cessao-de-credito-fintechs-fidc.webp?v=ff62d7356f" type="image/webp"><img src="/assets/capas/artigo-cmn-cessao-de-credito-fintechs-fidc.png?v=61e79205a8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · FINTECHS E CRÉDITO</p>
+                        <h3 class="artigo-card-titulo">Cessão de crédito para FIDC: o que as novas regras do CMN e do Banco Central mudam para fintechs</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

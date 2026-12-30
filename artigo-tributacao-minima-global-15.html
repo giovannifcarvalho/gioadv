@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <style>
         .article-content h2 {
             font-size: 1.875rem;
@@ -164,9 +165,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a tributação mínima global e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -188,7 +190,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-04-17">17 de abril de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-04-17">17 de abril de 2026</time> · 5 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -196,10 +198,23 @@
                 <picture><source srcset="/assets/capas/artigo-tributacao-minima-global-15.webp?v=d34dd7aac5" type="image/webp"><img src="/assets/capas/artigo-tributacao-minima-global-15.png?v=cf6a910d68" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do artigo: Tributação Mínima Global de 15%: O que Muda para a sua Empresa" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-contexto-de-onde-vem-esta-obrigacao">O Contexto: De Onde Vem esta Obrigação?</a></li>
+                            <li><a href="#o-mecanismo-escolhido-pelo-brasil-adicional-da-csll">O Mecanismo Escolhido pelo Brasil: Adicional da CSLL</a></li>
+                            <li><a href="#o-que-muda-na-pratica-prazos-e-obrigacoes-acessorias">O que Muda na Prática: Prazos e Obrigações Acessórias</a></li>
+                            <li><a href="#os-riscos-que-precisam-estar-no-seu-radar">Os Riscos que Precisam Estar no seu Radar</a></li>
+                            <li><a href="#o-que-sua-empresa-deve-fazer-agora">O que Sua Empresa Deve Fazer Agora</a></li>
+                            <li><a href="#consideracoes-finais">Considerações Finais</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
 
                     <p>A Receita Federal do Brasil acaba de dar um passo decisivo na implementação do imposto mínimo global: a publicação da <strong>Instrução Normativa nº 2.319/2026</strong>, que regulamenta os procedimentos de declaração e pagamento do adicional da CSLL para grupos multinacionais. Se a sua empresa integra um grupo com receita anual superior a € 750 milhões, este artigo é leitura obrigatória.</p>
 
-                    <h2>O Contexto: De Onde Vem esta Obrigação?</h2>
+                    <h2 id="o-contexto-de-onde-vem-esta-obrigacao">O Contexto: De Onde Vem esta Obrigação?</h2>
 
                     <p>Não se trata de uma iniciativa isolada do fisco brasileiro. A tributação mínima global de 15% é fruto de um amplo acordo internacional, reunindo mais de 140 países sob a coordenação da OCDE e do G20, estruturado no chamado <strong>Pilar 2 (Pillar Two)</strong> — ou, tecnicamente, Global Anti-Base Erosion Model Rules (GloBE).</p>
 
@@ -207,7 +222,7 @@
 
                     <p>O Brasil participou ativamente deste movimento durante sua presidência do G20 e consolidou a base legal em dezembro de 2025, quando o Congresso Nacional aprovou a legislação que institui a tributação mínima sobre lucros de multinacionais. A IN 2.319/2026 é, portanto, o instrumento regulatório que operacionaliza essa determinação legal.</p>
 
-                    <h2>O Mecanismo Escolhido pelo Brasil: Adicional da CSLL</h2>
+                    <h2 id="o-mecanismo-escolhido-pelo-brasil-adicional-da-csll">O Mecanismo Escolhido pelo Brasil: Adicional da CSLL</h2>
 
                     <p>Para cumprir o Pilar 2, cada país pode adotar o mecanismo que melhor se adequa ao seu sistema tributário doméstico. O Brasil optou por cobrar um <strong>adicional da Contribuição Social sobre o Lucro Líquido (CSLL)</strong>, implementando o que a OCDE denomina de <em>Qualified Domestic Minimum Top-up Tax</em> (QDMTT).</p>
 
@@ -218,7 +233,7 @@
                         <p>Isso significa que o <strong>compliance tributário</strong> nesta matéria vai muito além do simples pagamento de tributo adicional — envolve um processo robusto de coleta, validação e reporte de informações de todas as entidades do grupo.</p>
                     </div>
 
-                    <h2>O que Muda na Prática: Prazos e Obrigações Acessórias</h2>
+                    <h2 id="o-que-muda-na-pratica-prazos-e-obrigacoes-acessorias">O que Muda na Prática: Prazos e Obrigações Acessórias</h2>
 
                     <p>A IN 2.319/2026 preenche uma lacuna operacional relevante ao definir como as empresas devem reportar o novo tributo, integrando o adicional da CSLL ao fluxo regular de apuração e declaração de tributos federais. Os valores apurados deverão ser informados por meio da <strong>DCTFWeb</strong>.</p>
 
@@ -241,7 +256,7 @@
                         </div>
                     </div>
 
-                    <h2>Os Riscos que Precisam Estar no seu Radar</h2>
+                    <h2 id="os-riscos-que-precisam-estar-no-seu-radar">Os Riscos que Precisam Estar no seu Radar</h2>
 
                     <p>Embora a regulamentação traga maior clareza sobre prazos e forma de declaração, seria equivocado interpretar a publicação da IN como o encerramento das incertezas. Na realidade, alguns pontos de atenção merecem monitoramento constante.</p>
 
@@ -258,7 +273,7 @@
                         <p><strong>Ponto de atenção adicional:</strong> para grupos com operações em países europeus — que já adotaram o Pilar 2 desde 2024 —, as regras já estão em vigor no exterior, gerando obrigações que podem impactar a holding brasileira. A visão integrada das obrigações em múltiplas jurisdições é indispensável.</p>
                     </div>
 
-                    <h2>O que Sua Empresa Deve Fazer Agora</h2>
+                    <h2 id="o-que-sua-empresa-deve-fazer-agora">O que Sua Empresa Deve Fazer Agora</h2>
 
                     <p>Diante deste cenário, a atuação preventiva é a única postura razoável. A implementação da tributação mínima global representa uma mudança estrutural na forma como grupos multinacionais gerenciam suas obrigações tributárias — e não um ajuste pontual. Recomendamos que as empresas afetadas tomem, com urgência, as seguintes iniciativas:</p>
 
@@ -269,7 +284,7 @@
                         <li><strong>Estruturação do compliance tributário internacional:</strong> implementar um processo formal de reporte e cumprimento das obrigações GloBE, com envolvimento das equipes fiscais de todas as jurisdições relevantes.</li>
                     </ul>
 
-                    <h2>Considerações Finais</h2>
+                    <h2 id="consideracoes-finais">Considerações Finais</h2>
 
                     <p>A IN 2.319/2026 marca a consolidação formal do Brasil no movimento global de tributação mínima. Para as empresas afetadas, o cenário exige maturidade tributária, processos bem estruturados e assessoria jurídica especializada — capaz de navegar tanto pelo ordenamento doméstico quanto pelas complexidades do Pilar 2 da OCDE.</p>
 
@@ -291,6 +306,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-cbs-ibs-adiadas-para-marco" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-cbs-ibs-adiadas-para-marco.webp?v=a7f7f5f3b0" type="image/webp"><img src="/assets/capas/artigo-cbs-ibs-adiadas-para-marco.png?v=767a61cf08" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO · REFORMA TRIBUTÁRIA</p>
+                        <h3 class="artigo-card-titulo">Adiamento da CBS para 1º de março de 2027: os dois meses que a startup precisa planejar</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ato-conjunto-12-nota-fiscal-cbs-ibs" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-ato-conjunto-12-nota-fiscal-cbs-ibs.webp?v=52553deb8e" type="image/webp"><img src="/assets/capas/artigo-ato-conjunto-12-nota-fiscal-cbs-ibs.png?v=7793265e08" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO · REFORMA TRIBUTÁRIA</p>
+                        <h3 class="artigo-card-titulo">Ato Conjunto RFB/CGIBS 12/2026: a nota fiscal da CBS que o cliente pode recusar</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ec-143-compensacao-de-creditos-tributarios" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.webp?v=b754c0de3e" type="image/webp"><img src="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.png?v=edfe5319e4" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO · AJUSTE FISCAL</p>
+                        <h3 class="artigo-card-titulo">EC 143/2026: a trava na compensação de créditos e o que muda nos incentivos fiscais</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a nova licença-paternidade de 10 dias e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,7 +158,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-24">24 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-24">24 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -164,11 +166,27 @@
                 <picture><source srcset="/assets/capas/artigo-licenca-paternidade-10-dias-salario-paternidade.webp?v=67be58216a" type="image/webp"><img src="/assets/capas/artigo-licenca-paternidade-10-dias-salario-paternidade.png?v=9aa65c68ce" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada: &quot;A licença do pai e quem paga a conta.&quot; Referência: Decreto 13.213/2026 e Lei 15.371/2026, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-muda-na-licenca-paternidade-em-2027">O que muda na licença-paternidade em 2027</a></li>
+                            <li><a href="#quem-paga-o-salario-paternidade">Quem paga o salário-paternidade?</a></li>
+                            <li><a href="#a-conta-que-continua-com-a-empresa-o-programa-empresa-cidada">A conta que continua com a empresa: o Programa Empresa Cidadã</a></li>
+                            <li><a href="#o-angulo-que-quase-ninguem-esta-olhando-a-estabilidade-do-pai">O ângulo que quase ninguém está olhando: a estabilidade do pai</a></li>
+                            <li><a href="#founder-com-pro-labore-tambem-tem-direito">Founder com pró-labore também tem direito?</a></li>
+                            <li><a href="#ferias-folgas-e-escala-depois-da-licenca">Férias, folgas e escala depois da licença</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>A licença-paternidade passa de 5 para 10 dias em 1º de janeiro de 2027. O Decreto 13.213, publicado em edição extra do Diário Oficial em 23 de dezembro de 2026, regulamentou a Lei 15.371/2026 e fechou as regras que faltavam: quem paga, quem é reembolsado, quanto tempo dura e o que acontece com o emprego de quem sai de licença. Para a startup, a mudança não está só no calendário do RH. Está no caixa, no plano de desligamentos e até no pró-labore dos fundadores.</p>
 
                     <p>O ponto central é este: os dias obrigatórios deixam de ser um custo da empresa e viram um benefício da Previdência, o salário-paternidade. Mas o que a empresa dá além do mínimo continua saindo do bolso dela. E a lei trouxe uma estabilidade que pouca gente está colocando na conta.</p>
 
-                    <h2>O que muda na licença-paternidade em 2027</h2>
+                    <h2 id="o-que-muda-na-licenca-paternidade-em-2027">O que muda na licença-paternidade em 2027</h2>
                     <p>Até 31 de dezembro de 2026, vale a regra provisória da Constituição: 5 dias (ADCT, art. 10, § 1º), pagos pela empresa. A partir de 2027, a Lei 15.371/2026 (art. 11) cria uma escada:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>A partir de</th><th>Licença e salário-paternidade</th><th>Com o Programa Empresa Cidadã</th></tr></thead><tbody>
                         <tr><td>1º de janeiro de 2027</td><td>10 dias</td><td>25 dias</td></tr>
@@ -177,31 +195,31 @@
                     </tbody></table></div>
                     <p>O degrau de 20 dias é condicional. Se a meta de resultado fiscal do segundo ano não for cumprida, ele só entra no segundo exercício depois de a meta ser atingida (art. 11, §§ 1º e 2º). A licença cresce em um terço quando o filho tem deficiência (art. 12) e se prolonga enquanto a mãe ou o recém-nascido estiverem internados por complicação do parto.</p>
 
-                    <h2>Quem paga o salário-paternidade?</h2>
+                    <h2 id="quem-paga-o-salario-paternidade">Quem paga o salário-paternidade?</h2>
                     <p>Para o empregado CLT, a empresa paga a remuneração integral dos dias de licença e depois é reembolsada (Lei 8.213/1991, art. 73-D, § 1º, incluído pela Lei 15.371). A lei garante o reembolso, "em prazo razoável", também às microempresas e às empresas de pequeno porte (art. 73-D, § 2º). O decreto repete a regra no Regulamento da Previdência e manda o INSS pagar direto em vários casos: empregado de MEI, intermitente, doméstico, avulso, quem ganha menos que o salário mínimo em tempo parcial, contribuinte individual e facultativo.</p>
                     <p>Na prática, os 5 dias que a empresa bancava viram 10 dias que a Previdência banca. O efeito no caixa depende de quanto tempo o reembolso leva para voltar.</p>
                     <p class="opiniao"><strong>Na prática:</strong> o mecanismo operacional do reembolso, no eSocial e na DCTFWeb, ainda depende de orientação do INSS e da Receita. Para empresas do Simples Nacional, cuja contribuição patronal costuma estar dentro do DAS, essa operação merece atenção do contador logo nas primeiras licenças de 2027.</p>
 
-                    <h2>A conta que continua com a empresa: o Programa Empresa Cidadã</h2>
+                    <h2 id="a-conta-que-continua-com-a-empresa-o-programa-empresa-cidada">A conta que continua com a empresa: o Programa Empresa Cidadã</h2>
                     <p>Muita startup aderiu ao Programa Empresa Cidadã como política de pessoas, para oferecer 20 dias de licença ao pai. A Lei 15.371 manteve os 15 dias extras (Lei 11.770/2008, art. 1º, II). Com o novo mínimo, a licença do programa vai a 25 dias em 2027.</p>
                     <p>Só que esses 15 dias não são salário-paternidade. Quem paga é a empresa, sem reembolso. E a dedução do valor no imposto de renda vale só para a pessoa jurídica tributada pelo lucro real (Lei 11.770/2008, art. 5º). A startup no Simples Nacional ou no lucro presumido paga a prorrogação inteira sem nenhuma compensação.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> isso não é motivo para sair do programa. É motivo para tratar a adesão como decisão de custo e de cultura, não como benefício neutro. O empregado também tem uma tarefa: pedir a prorrogação em até 2 dias úteis após o parto e comprovar a participação em programa ou atividade de orientação sobre paternidade responsável (Lei 11.770/2008, art. 1º, § 1º, II). Se a política interna não explica isso, o benefício se perde por formalidade.</p>
 
-                    <h2>O ângulo que quase ninguém está olhando: a estabilidade do pai</h2>
+                    <h2 id="o-angulo-que-quase-ninguem-esta-olhando-a-estabilidade-do-pai">O ângulo que quase ninguém está olhando: a estabilidade do pai</h2>
                     <p>A Lei 15.371 (art. 4º) proíbe a dispensa arbitrária ou sem justa causa do empregado desde o início da licença até um mês depois do fim. E há uma regra mais dura: se a empresa demitir depois de o empregado avisar da licença e antes de ela começar, frustrando o afastamento, paga em dobro a indenização do período protegido (art. 4º, parágrafo único).</p>
                     <p>O aviso, por sua vez, é obrigatório. O empregado deve comunicar a empresa com pelo menos 30 dias de antecedência, com atestado médico da data provável do parto ou certidão da Vara da Infância e da Juventude, em caso de adoção (art. 3º). Nascimento antes da hora não tira o direito: a comunicação vem assim que possível.</p>
                     <p>Em startup, isso conversa com um evento comum: a rodada de cortes. Uma lista de desligamentos montada por planilha de custo, sem cruzar com os avisos de licença recebidos pelo RH, pode incluir justamente quem está protegido. A estabilidade não depende de a empresa "saber" informalmente. Depende do aviso formal e do período.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o risco maior não é a licença de 10 dias. É o mês seguinte. Desligamento por desempenho continua sendo dispensa sem justa causa. Se o empregado está no período protegido, a decisão precisa esperar ou ter fundamento de justa causa real, documentado.</p>
 
-                    <h2>Founder com pró-labore também tem direito?</h2>
+                    <h2 id="founder-com-pro-labore-tambem-tem-direito">Founder com pró-labore também tem direito?</h2>
                     <p>Pode ter. O sócio que recebe remuneração pelo trabalho na empresa é segurado obrigatório como contribuinte individual (Lei 8.212/1991, art. 12, V, "f"). Pelo decreto, o contribuinte individual recebe o salário-paternidade direto do INSS, calculado sobre os últimos salários de contribuição.</p>
                     <p>Dois cuidados. Primeiro, o fundador que vive só de distribuição de lucros, sem <a href="/glossario#pro-labore">pró-labore</a> e sem contribuição, não tem base para o benefício. Segundo, o salário-paternidade exige afastamento real: a lei veda trabalho remunerado durante a licença e condiciona o pagamento ao afastamento (Lei 8.213/1991, art. 73-C). O founder que recebe o benefício e passa os 10 dias aprovando proposta e conduzindo reunião com investidor cria um problema que não existia.</p>
                     <p>O mesmo vale, com sinal trocado, para quem trabalha como PJ. Profissional contratado por empresa própria não recebe licença da contratante; se for MEI ou contribuinte individual, recebe do INSS. Estender a ele a política de licença do time CLT, com remuneração e regras iguais, pode reforçar a tese de <a href="/glossario#vinculo-de-emprego">vínculo de emprego</a>. O guia <a href="/pj-ou-clt">PJ ou CLT</a> explica onde está essa linha.</p>
 
-                    <h2>Férias, folgas e escala depois da licença</h2>
+                    <h2 id="ferias-folgas-e-escala-depois-da-licenca">Férias, folgas e escala depois da licença</h2>
                     <p>A lei permite que o empregado emende as férias logo depois da licença, avisando com 30 dias de antecedência (CLT, art. 134, §§ 4º e 5º, incluídos pela Lei 15.371). O decreto vai além e autoriza a antecipação de férias por causa do nascimento ou da adoção, mesmo sem o período aquisitivo completo, com no mínimo 5 dias corridos. Para quem já está redesenhando escalas por causa da <a href="/artigo-stf-escala-5x2-regras-de-transicao">transição da escala 5x2</a>, vale planejar a cobertura das ausências de 2027 com as duas regras juntas.</p>
 
-                    <h2>O que revisar na sua empresa</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa</h2>
                     <ul class="checklist">
                         <li>Atualize a política de licenças e o manual do RH: 10 dias a partir de 1º de janeiro de 2027, aviso de 30 dias e documentos exigidos.</li>
                         <li>Peça ao contador o fluxo de pagamento e de reembolso do salário-paternidade na folha, no eSocial e, se for o caso, no Simples Nacional.</li>
@@ -210,7 +228,7 @@
                         <li>Revise o pró-labore e a contribuição dos sócios: quem quer contar com o benefício precisa estar contribuindo e se afastar de fato.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>Quantos dias de licença-paternidade valem em 2027?</h3>
                     <p>10 dias a partir de 1º de janeiro de 2027, 15 dias a partir de 1º de janeiro de 2028 e 20 dias a partir de 1º de janeiro de 2029, este último condicionado ao cumprimento da meta fiscal (Lei 15.371/2026, art. 11). Até 31 de dezembro de 2026, vale a licença de 5 dias.</p>
                     <h3>A empresa paga a licença-paternidade de 10 dias?</h3>
@@ -224,7 +242,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Presidência da República, <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm" target="_blank" rel="noopener noreferrer">Decreto nº 13.213, de 23 de dezembro de 2026</a>, 23/12/2026.</li>
                         <li>Presidência da República, <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm" target="_blank" rel="noopener noreferrer">Lei nº 15.371, de 31 de março de 2026</a>, 31/03/2026.</li>
@@ -245,6 +263,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-decreto-escala-5x2-divisor-hora-extra" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-decreto-escala-5x2-divisor-hora-extra.webp?v=141c4323dd" type="image/webp"><img src="/assets/capas/artigo-decreto-escala-5x2-divisor-hora-extra.png?v=913903e6fd" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Decreto da escala 5x2: o divisor que encarece a hora extra e o que ficou em aberto</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-15601-contrato-de-primeiro-emprego" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-lei-15601-contrato-de-primeiro-emprego.webp?v=4e39b3f91a" type="image/webp"><img src="/assets/capas/artigo-lei-15601-contrato-de-primeiro-emprego.png?v=9a7877a19f" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Lei do Primeiro Emprego (Lei 15.601/2026): o que o novo contrato muda para quem contrata júnior</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-estatuto-do-aprendiz-cota-startups" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-estatuto-do-aprendiz-cota-startups.webp?v=85e8a775ed" type="image/webp"><img src="/assets/capas/artigo-estatuto-do-aprendiz-cota-startups.png?v=aafa791c91" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Estatuto do Aprendiz: o que a cota de aprendizes muda para startups e empresas de tecnologia</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

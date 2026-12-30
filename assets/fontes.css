@@ -1,0 +1,5 @@
+/* Fontes hospedadas no próprio site (o visitante não se conecta ao Google Fonts). Licenças em assets/fontes/. */
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url('/assets/fontes/cormorant-garamond-latin-600-normal.woff2?v=ae062b6d5a') format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 700; font-display: swap; src: url('/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c') format('woff2'); }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2') format('woff2'); }
+@font-face { font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: swap; src: url('/assets/fontes/lato-latin-700-normal.woff2?v=c447dd7677') format('woff2'); }

@@ -36,8 +36,11 @@
 
     var NAV = [
         { label: 'Serviços', href: '/servicos', active: page === 'servicos' },
-        { label: 'Raio-X', href: '/raio-x', active: false },
-        { label: 'Glossário', href: '/glossario', active: page === 'glossario' },
+        { label: 'Ferramentas', active: page === 'glossario', itens: [
+            { label: 'Raio-X Jurídico da Startup', nota: '14 perguntas, 3 minutos', href: '/raio-x' },
+            { label: 'Preciso de uma offshore?', nota: 'Teste com 6 perguntas', href: '/preciso-de-offshore' },
+            { label: 'Glossário jurídico', nota: 'Termos explicados para startups', href: '/glossario' }
+        ] },
         { label: 'Sobre', href: '/sobre', active: page === 'sobre' },
         { label: 'Blog', href: '/blog', active: page === 'blog' || page === 'article' }
     ];
@@ -47,9 +50,21 @@
     // ---------- Cabeçalho (inserido na hora, antes do conteúdo, sem "piscar") ----------
     var desktopLinks = NAV.map(function (item) {
         var cls = item.active ? 'text-brand-gold font-bold' : 'text-gray-600 hover:text-brand-gold';
+        if (item.itens) {
+            return '<div class="submenu"><button type="button" class="submenu-botao ' + cls + '" aria-expanded="false" aria-controls="submenu-ferramentas">' + item.label +
+                '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 7.5l5 5 5-5"/></svg></button>' +
+                '<div id="submenu-ferramentas" class="submenu-lista" hidden>' + item.itens.map(function (i) {
+                    return '<a href="' + i.href + '"><strong>' + i.label + '</strong><span>' + i.nota + '</span></a>';
+                }).join('') + '</div></div>';
+        }
         return '<a href="' + item.href + '" class="' + cls + ' transition duration-300"' + (item.active ? ' aria-current="page"' : '') + '>' + item.label + '</a>';
     }).join('');
     var mobileLinks = NAV.concat([{ label: 'Contato', href: CONTATO }]).map(function (item) {
+        if (item.itens) {
+            return '<div class="menu-grupo"><p>' + item.label + '</p>' + item.itens.map(function (i) {
+                return '<a href="' + i.href + '" class="block text-center text-gray-700 px-4">' + i.label + '</a>';
+            }).join('') + '</div>';
+        }
         return '<a href="' + item.href + '" class="block text-center text-gray-700 py-3 px-4 hover:bg-gray-50">' + item.label + '</a>';
     }).join('');
 
@@ -86,6 +101,7 @@
         var setMenu = function (open) {
             menu.classList.toggle('hidden', !open);
             menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+            menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
         };
         menuButton.addEventListener('click', function () { setMenu(menu.classList.contains('hidden')); });
         menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
@@ -94,6 +110,16 @@
             if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !menuButton.contains(e.target)) setMenu(false);
         });
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+        // Submenu "Ferramentas" (computador): abre por clique ou teclado; fecha com Esc, clique fora ou ao sair com Tab
+        var submenu = document.querySelector('.submenu');
+        var subBotao = submenu.querySelector('button');
+        var subLista = submenu.querySelector('.submenu-lista');
+        var setSub = function (open) { subLista.hidden = !open; subBotao.setAttribute('aria-expanded', open ? 'true' : 'false'); };
+        subBotao.addEventListener('click', function () { setSub(subLista.hidden); });
+        document.addEventListener('click', function (e) { if (!submenu.contains(e.target)) setSub(false); });
+        submenu.addEventListener('focusout', function (e) { if (e.relatedTarget && !submenu.contains(e.relatedTarget)) setSub(false); });
+        submenu.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !subLista.hidden) { setSub(false); subBotao.focus(); } });
     }
 
     // ---------- Botão flutuante do WhatsApp (canto inferior direito, fixo ao rolar) ----------
@@ -139,6 +165,7 @@
                     '<ul class="space-y-1.5">' +
                         '<li><a href="/servicos" class="rodape-link">Áreas de atuação</a></li>' +
                         '<li><a href="/raio-x" class="rodape-link">Raio-X Jurídico da Startup</a></li>' +
+                        '<li><a href="/preciso-de-offshore" class="rodape-link">Preciso de uma offshore?</a></li>' +
                         '<li><a href="/glossario" class="rodape-link">Glossário jurídico</a></li>' +
                         '<li><a href="/sobre" class="rodape-link">Sobre</a></li>' +
                         '<li><a href="/blog" class="rodape-link">Blog</a></li>' +
