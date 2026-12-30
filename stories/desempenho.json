@@ -53,5 +53,60 @@
     },
     "manual": {},
     "observacoes": ""
+  },
+  {
+    "data": "2026-12-29",
+    "artigo": "/artigo-cbs-ibs-adiadas-para-marco",
+    "tema": "Tributário",
+    "formato": "C1 · Enquete rápida",
+    "grupo": "CONVERSA",
+    "teste": "Texto do 1º quadro com até 100 caracteres",
+    "coletado_em": "2026-12-30T05:52-03:00",
+    "seguidores": 349,
+    "quadros_esperados": 2,
+    "mapeamento": "exato",
+    "quadros": [
+      {
+        "quadro": 1,
+        "story_id": "17897843562653234",
+        "publicado_em": "2026-12-29T09:04-03:00",
+        "horas_no_ar": 20.8,
+        "alcance": 25,
+        "visualizacoes": 33,
+        "saidas": 4,
+        "deslizes_avancar": 6,
+        "toques_avancar": 13,
+        "toques_voltar": 1,
+        "respostas": 0,
+        "compartilhamentos": 0,
+        "interacoes": 1,
+        "permalink": "https://www.instagram.com/stories/giovannidecarvalho.adv/4062819584947400173"
+      },
+      {
+        "quadro": 2,
+        "story_id": "18170090527542370",
+        "publicado_em": "2026-12-29T09:04-03:00",
+        "horas_no_ar": 20.8,
+        "alcance": 21,
+        "visualizacoes": 27,
+        "saidas": 2,
+        "deslizes_avancar": 4,
+        "toques_avancar": 15,
+        "toques_voltar": 2,
+        "respostas": 0,
+        "compartilhamentos": 0,
+        "interacoes": 0,
+        "permalink": "https://www.instagram.com/stories/giovannidecarvalho.adv/4062819584049757954"
+      }
+    ],
+    "outros_stories": [],
+    "link": {
+      "toques_no_link_app": null,
+      "sessoes_ga4": null,
+      "sessoes_engajadas_ga4": null,
+      "segundos_engajamento_ga4": null
+    },
+    "manual": {},
+    "observacoes": ""
   }
 ]
