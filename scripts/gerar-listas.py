@@ -41,6 +41,8 @@ NOMES = {
     'servicos-lgpd-e-protecao-de-dados.html': 'LGPD e proteção de dados',
     'servicos-investimentos-e-ma.html': 'Investimentos e M&A',
     'servicos-consultoria-empresarial.html': 'Consultoria empresarial',
+    'servicos-offshore-e-llc.html': 'LLC e offshore',
+    'preciso-de-offshore.html': 'Preciso de uma offshore?',
     'advocacia-empresarial-bh.html': 'Advocacia empresarial em BH',
 }
 
