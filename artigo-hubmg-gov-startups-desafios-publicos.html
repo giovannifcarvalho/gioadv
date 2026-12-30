@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o HubMG Gov e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,7 +158,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-14">14 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -164,9 +166,23 @@
                 <picture><source srcset="/assets/capas/artigo-hubmg-gov-startups-desafios-publicos.webp?v=2d66f889f9" type="image/webp"><img src="/assets/capas/artigo-hubmg-gov-startups-desafios-publicos.png?v=fced62d783" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Propriedade intelectual · Inovação aberta, o título O código continua seu. O uso fica com o Estado., e a referência Chamada Fapemig/Sede 018/2026 · LC 182/2021, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-e-o-hubmg-gov-e-quais-sao-os-prazos">O que é o HubMG Gov e quais são os prazos</a></li>
+                            <li><a href="#quem-pode-participar-a-startup-precisa-ser-startup-no-papel">Quem pode participar: a startup precisa ser "startup" no papel</a></li>
+                            <li><a href="#contrapartida-de-10-dinheiro-nao-horas">Contrapartida de 10%: dinheiro, não horas</a></li>
+                            <li><a href="#o-angulo-que-quase-ninguem-olha-o-estado-nao-fica-dono-mas-fica-com-o-codigo">O ângulo que quase ninguém olha: o Estado não fica dono, mas fica com o código</a></li>
+                            <li><a href="#o-que-revisar-antes-de-21-de-dezembro-de-2026">O que revisar antes de 21 de dezembro de 2026</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>O <strong>HubMG Gov</strong> (Chamada Fapemig/Sede 018/2026) põe até R$ 20 milhões em recursos não reembolsáveis para empresas, startups, cooperativas e instituições de pesquisa que resolvam 22 desafios apresentados por órgãos do Governo de Minas. O primeiro prazo está perto: a proposta prévia vai por e-mail até 21 de dezembro de 2026. Antes de mandar o e-mail, vale olhar três pontos que o edital trata como detalhe e que, para uma startup, são decisões jurídicas: onde a empresa está registrada, de onde sai o dinheiro da contrapartida e quem pode usar o código no fim.</p>
 
-                    <h2>O que é o HubMG Gov e quais são os prazos</h2>
+                    <h2 id="o-que-e-o-hubmg-gov-e-quais-sao-os-prazos">O que é o HubMG Gov e quais são os prazos</h2>
                     <p>A chamada é coordenada pela Secretaria de Desenvolvimento Econômico (Sede-MG) com a Fapemig. Cada órgão estadual apresenta um desafio, e a proponente oferece uma solução. São duas categorias: até R$ 1 milhão para pesquisa científica ou desenvolvimento de metodologias (Categoria A) e até R$ 2 milhões para desenvolvimento tecnológico (Categoria B). O projeto dura de 18 a 30 meses e termina com uma operação assistida de, no mínimo, seis meses.</p>
                     <p>O cronograma mudou duas vezes. Depois do Ato de Retificação n. 2, publicado pela Fapemig em 11 de dezembro de 2026, ficou assim:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Etapa</th><th>Prazo</th></tr></thead><tbody>
@@ -178,7 +194,7 @@
                     </tbody></table></div>
                     <p>A ordem importa. Sem a manifestação de interesse do órgão, a proposta não segue. E a proposta prévia já pede a identificação da proponente, o desafio escolhido, a solução preliminar, a prova de conceito, prazo, valor e equipe, além do nome completo e do CPF do coordenador (item 4.3, na redação da 2ª retificação).</p>
 
-                    <h2>Quem pode participar: a startup precisa ser "startup" no papel</h2>
+                    <h2 id="quem-pode-participar-a-startup-precisa-ser-startup-no-papel">Quem pode participar: a startup precisa ser "startup" no papel</h2>
                     <p>O edital adota a definição de startup do <a href="/glossario#marco-legal-das-startups">Marco Legal das Startups</a> (item 2.2, que remete ao art. 4º da Lei Complementar 182/2021). Pela lei, para ter o tratamento de startup, a empresa precisa ter receita bruta de até R$ 16 milhões no ano anterior, até dez anos de CNPJ e cumprir pelo menos uma de duas condições: declarar no ato constitutivo ou alterador que usa modelo de negócio inovador, nos termos da Lei de Inovação, ou estar no regime Inova Simples.</p>
                     <p>Esse detalhe pega muita gente. Boa parte dos contratos sociais de startups foi feita a partir de modelos genéricos e não tem essa declaração.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o edital abre a chamada para "empresas" em geral, então a falta da declaração não deve, sozinha, tirar alguém do jogo. Mas se a proposta se apresenta como startup, faz sentido que o papel diga o mesmo. Uma alteração contratual simples resolve, e ela leva tempo na Junta Comercial. É melhor fazer agora do que descobrir a lacuna na fase de documentos.</p>
@@ -188,12 +204,12 @@
                     <li><strong>A empresa pode ser de outro estado na inscrição, mas precisa de matriz ou filial em Minas para contratar</strong> (item 3.1.1, b). A prova é o registro na Junta Comercial, no Registro Civil de Pessoas Jurídicas ou a inscrição no Inova Simples, com atividade compatível com o projeto (item 3.1.3). Ou seja: o objeto social e a atividade registrada da filial precisam conversar com o que o projeto entrega.</li>
                     </ul>
 
-                    <h2>Contrapartida de 10%: dinheiro, não horas</h2>
+                    <h2 id="contrapartida-de-10-dinheiro-nao-horas">Contrapartida de 10%: dinheiro, não horas</h2>
                     <p>Para empresas, startups e cooperativas, a contrapartida é financeira: no mínimo 10% do valor pedido à Fapemig, depositados na conta específica da parceria (item 5.4.1). A contrapartida econômica, em horas, equipamentos ou estrutura, aparece no edital só para as instituições de pesquisa de Minas (item 5.4.2). Num projeto de R$ 2 milhões, são R$ 200 mil em caixa.</p>
                     <p>Há ainda um ponto que costuma surpreender: o custo de homem-hora não é item financiável (item 10.1, i). O dinheiro do edital paga bolsas, equipamentos, software e serviços, nas regras do item 9.1. A folha da equipe fixa continua com a empresa.</p>
                     <p class="opiniao"><strong>Na prática:</strong> se a contrapartida vai sair de aporte de sócio ou de um investidor, isso precisa estar resolvido antes da submissão, e não na hora de depositar. Aporte de sócio mexe no capital social ou vira mútuo, e cada caminho tem um efeito diferente no cap table.</p>
 
-                    <h2>O ângulo que quase ninguém olha: o Estado não fica dono, mas fica com o código</h2>
+                    <h2 id="o-angulo-que-quase-ninguem-olha-o-estado-nao-fica-dono-mas-fica-com-o-codigo">O ângulo que quase ninguém olha: o Estado não fica dono, mas fica com o código</h2>
                     <p>O item 2.21 da chamada é o mais importante para quem vende software. O órgão demandante recebe uma autorização de uso <strong>não exclusiva, sem remuneração e irrevogável</strong> para usar, instalar, operar, copiar para segurança e adaptar a solução. Essa autorização pode ser compartilhada com outros órgãos estaduais. Não há transferência de titularidade, e o Estado não pode explorar a solução comercialmente.</p>
                     <p>O item 2.23 completa: ao fim da operação assistida, a proponente entrega código-fonte, documentação técnica e artefatos de instalação, formalizados por termo de aceite. Bibliotecas de terceiros e softwares licenciados ficam sob suas próprias licenças.</p>
                     <p>Na linguagem de contratos de tecnologia, isso é uma <a href="/glossario#licenca-e-cessao">licença, não uma cessão</a>. A propriedade continua com a startup. Mas a licença é ampla: sem remuneração, sem prazo de fim e com direito de adaptar, com o código na mão do licenciado. Na prática, o Estado de Minas vira um usuário permanente da solução, sem pagar mensalidade.</p>
@@ -201,7 +217,7 @@
                     <p>Esse ponto também conversa com o <a href="/artigo-contrato-de-saas">contrato de SaaS</a> da empresa: se o mesmo módulo for vendido depois a prefeituras ou a clientes privados, os termos precisam ser coerentes com o que já foi licenciado ao Estado. A licença ao Estado não é exclusiva, então nada impede vender a mesma solução a outros clientes. O cuidado é não prometer exclusividade a ninguém depois.</p>
                     <p>O edital ainda prevê sigilo durante toda a vigência dos instrumentos e até a proteção dos direitos envolvidos (item 18.12). E deixa claro que o apoio é fomento, não compra de bens ou serviços pelo Poder Público (item 18.19). Quem espera que o projeto vire automaticamente um contrato de fornecimento com o Estado deve ler esse item com atenção.</p>
 
-                    <h2>O que revisar antes de 21 de dezembro de 2026</h2>
+                    <h2 id="o-que-revisar-antes-de-21-de-dezembro-de-2026">O que revisar antes de 21 de dezembro de 2026</h2>
                     <ul class="checklist">
                     <li>Confirmar a forma jurídica: MEI não entra, e a migração para sociedade leva tempo na Junta Comercial.</li>
                     <li>Conferir se o contrato social tem a declaração de modelo de negócio inovador do art. 4º da LC 182/2021 e se o objeto social cobre a atividade do projeto.</li>
@@ -211,7 +227,7 @@
                     </ul>
                     <p>Se quiser medir a própria casa antes do edital, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a ver quais documentos societários e de propriedade intelectual já estão em ordem.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>Qual é o prazo da proposta prévia do HubMG Gov?</h3>
                     <p>Pela 2ª retificação da Chamada Fapemig/Sede 018/2026, publicada em 11 de dezembro de 2026, a proposta prévia vai por e-mail ao endereço diae@desenvolvimento.mg.gov.br até 21 de dezembro de 2026. A submissão no Everest precisa ser iniciada até as 17h de 18 de janeiro de 2027 e enviada até as 23h59 do mesmo dia.</p>
                     <h3>Startup de fora de Minas Gerais pode participar do HubMG Gov?</h3>
@@ -225,7 +241,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                     <li>Fapemig, <a href="https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta" target="_blank" rel="noopener noreferrer">Chamada Fapemig/Sede 018/2026 – HubMG Gov: Resolução de Desafios Públicos por Meio de Inovação Aberta</a>, 09/10/2026.</li>
                     <li>Fapemig, <a href="https://api.site.fapemig.br/wp-content/uploads/2a-Retificacao-da-chamada-HUBMG-GOV-Resolucao-de-Desafios-Publicos-por-meio-de-Inovacao-Aberta-2.pdf" target="_blank" rel="noopener noreferrer">Ato de Retificação n. 2 da Chamada HubMG Gov</a>, 11/12/2026.</li>
@@ -245,6 +261,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-registro-de-marca" class="artigo-card" data-tema="Propriedade intelectual">
+                    <picture><source srcset="/assets/capas/artigo-registro-de-marca.webp?v=0cacfb25ac" type="image/webp"><img src="/assets/capas/artigo-registro-de-marca.png?v=800d1696ae" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">PROPRIEDADE INTELECTUAL · GUIA</p>
+                        <h3 class="artigo-card-titulo">Registro de marca no INPI: passo a passo, prazos e erros comuns</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ozivy-ozempic-inpi" class="artigo-card" data-tema="Propriedade intelectual">
+                    <picture><source srcset="/assets/capas/artigo-ozivy-ozempic-inpi.webp?v=beee1257af" type="image/webp"><img src="/assets/capas/artigo-ozivy-ozempic-inpi.png?v=4e348ba273" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">CONCORRÊNCIA E PROPRIEDADE INDUSTRIAL</p>
+                        <h3 class="artigo-card-titulo">A caneta brasileira que venceu a dona do Ozempic duas vezes na mesma semana</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-cbs-ibs-adiadas-para-marco" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-cbs-ibs-adiadas-para-marco.webp?v=a7f7f5f3b0" type="image/webp"><img src="/assets/capas/artigo-cbs-ibs-adiadas-para-marco.png?v=767a61cf08" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO · REFORMA TRIBUTÁRIA</p>
+                        <h3 class="artigo-card-titulo">Adiamento da CBS para 1º de março de 2027: os dois meses que a startup precisa planejar</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

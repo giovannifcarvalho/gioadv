@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o caso Roblox e as promessas de segurança para crianças em produtos digitais e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,7 +150,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-29">29 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-29">29 de dezembro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -156,9 +158,23 @@
                 <picture><source srcset="/assets/capas/artigo-caso-roblox-promessa-de-seguranca.webp?v=bba16b2506" type="image/webp"><img src="/assets/capas/artigo-caso-roblox-promessa-de-seguranca.png?v=8efc2d95a6" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada e o título &quot;A promessa que vira obrigação.&quot;, categoria Direito do Consumidor · Análise de caso, e a referência Caso Roblox · CDC, art. 14 · Lei 15.211/2025" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-aconteceu-no-caso-roblox">O que aconteceu no caso Roblox?</a></li>
+                            <li><a href="#por-que-uma-promessa-de-seguranca-vira-problema-juridico">Por que uma promessa de segurança vira problema jurídico?</a></li>
+                            <li><a href="#o-que-a-lei-brasileira-diz-sobre-isso">O que a lei brasileira diz sobre isso?</a></li>
+                            <li><a href="#qual-e-o-ponto-que-quase-ninguem-esta-olhando">Qual é o ponto que quase ninguém está olhando?</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 22 de dezembro de 2026, a Federal Trade Commission (FTC), agência americana de defesa do consumidor, anunciou uma ação contra a Roblox e contra o seu cofundador e CEO, David Baszucki. Ao lado da FTC estão os estados da Pensilvânia e de Utah. A acusação central não é de falta de ferramentas de segurança. É a distância entre o que a empresa prometia aos pais e o que o produto fazia por padrão. O caso Roblox mostra que, em produto usado por crianças, a promessa de segurança deixa de ser frase de marketing e passa a ser o padrão pelo qual a empresa é julgada.</p>
                     <p>O blog já tratou do <a href="/artigo-caso-google-gemini-criancas-eca-digital">recurso de IA ligado por padrão para crianças no caso Google e Gemini</a>. Aqui o ponto é outro: o que a empresa e o seu CEO dizem em público sobre segurança, e o que isso cria de obrigação.</p>
-                    <h2>O que aconteceu no caso Roblox?</h2>
+                    <h2 id="o-que-aconteceu-no-caso-roblox">O que aconteceu no caso Roblox?</h2>
                     <p>Os fatos, em ordem, segundo a FTC e a imprensa:</p>
                     <ul>
                         <li><strong>Até novembro de 2024:</strong> segundo a ação, usuários de qualquer idade podiam conversar com qualquer outro usuário, inclusive adultos, na configuração padrão da plataforma.</li>
@@ -167,10 +183,10 @@
                         <li><strong>22 de dezembro de 2026:</strong> a FTC anuncia o processo. A Roblox responde que discorda das "alegações falhas".</li>
                     </ul>
                     <p>As alegações, todas da FTC e dos estados: a Roblox dizia filtrar todo o chat de texto, mas, segundo a ação, há muitos espaços sem filtro; o chat de voz não é filtrado, e os pais não são avisados nem consultados antes de adolescentes mais novos usarem; os controles parentais exigem vários passos e não alcançam todos os recursos de conversa; e, para crianças com menos de 13 anos, a empresa coleta data de nascimento, nome de usuário e senha sem obter o consentimento verificável dos pais que a lei americana de privacidade infantil (COPPA) exige. O CEO foi incluído, segundo a FTC, porque promovia a plataforma como lugar seguro para crianças enquanto ele e a empresa sabiam, havia anos, dos riscos das escolhas de design.</p>
-                    <h2>Por que uma promessa de segurança vira problema jurídico?</h2>
+                    <h2 id="por-que-uma-promessa-de-seguranca-vira-problema-juridico">Por que uma promessa de segurança vira problema jurídico?</h2>
                     <p>Porque ela define a régua. A FTC não acusa a Roblox de não ter filtro, nem de não ter controle parental. Acusa de dizer que o filtro cobria tudo e que os controles davam aos pais o domínio da conversa, quando, segundo a ação, não era assim. É o enquadramento clássico de prática enganosa da lei da FTC: a empresa é cobrada pelo que afirmou, e não só pelo que deixou de fazer.</p>
                     <p>Nos Estados Unidos, o caso corre pela lei da FTC (FTC Act), pela regra da COPPA e pelas leis de consumo da Pensilvânia e de Utah. É o regime americano. Para quem tem um produto digital no Brasil, a lição vem da lei daqui.</p>
-                    <h2>O que a lei brasileira diz sobre isso?</h2>
+                    <h2 id="o-que-a-lei-brasileira-diz-sobre-isso">O que a lei brasileira diz sobre isso?</h2>
                     <ul>
                         <li><strong>A promessa obriga:</strong> pelo Código de Defesa do Consumidor, a informação ou publicidade suficientemente precisa obriga o fornecedor e integra o contrato (art. 30). É enganosa a publicidade capaz de induzir o consumidor em erro, inclusive por omissão de dado essencial (art. 37, §§ 1º e 3º).</li>
                         <li><strong>A promessa mede o defeito:</strong> o serviço é defeituoso quando não fornece a segurança que o consumidor pode esperar, considerado, entre outros pontos, o modo do seu fornecimento (CDC, art. 14, § 1º). O fornecedor responde independentemente de culpa (art. 14, caput).</li>
@@ -179,12 +195,12 @@
                         <li><strong>Sanções:</strong> o ECA Digital prevê advertência, multa de até 10% do faturamento do grupo no Brasil (ou de R$ 10 a R$ 1.000 por usuário cadastrado), limitada a R$ 50 milhões por infração, suspensão temporária e proibição das atividades (art. 35).</li>
                         <li><strong>O administrador:</strong> a empresa é quem responde perante o consumidor. O administrador responde quando age com culpa ou dolo ou viola a lei ou o estatuto (Lei 6.404/1976, art. 158); na limitada, responde solidariamente perante a sociedade e terceiros por culpa no desempenho das funções (Código Civil, art. 1.016). O CDC ainda permite desconsiderar a personalidade jurídica em casos como abuso de direito ou infração da lei (art. 28).</li>
                     </ul>
-                    <h2>Qual é o ponto que quase ninguém está olhando?</h2>
+                    <h2 id="qual-e-o-ponto-que-quase-ninguem-esta-olhando">Qual é o ponto que quase ninguém está olhando?</h2>
                     <p>A frase de segurança não costuma passar pelo jurídico. Ela nasce no marketing, na página de pais, na resposta do suporte, na entrevista do founder, no material para escolas. E, pelo art. 14 do CDC, é ela que ajuda a definir a segurança que o consumidor pode esperar. Uma promessa ampla ("todo o chat é filtrado", "seu filho só fala com amigos") sobe a régua para um nível que o produto talvez não alcance. Uma promessa precisa ("o chat de texto público passa por filtro; o chat de voz não; veja como desligar") pode ser menos bonita, mas é verificável.</p>
                     <p>O segundo ponto é a defasagem. Produto muda toda semana; a página de segurança, uma vez por ano. Um recurso novo (voz, chat privado, grupos) entra no ar e o texto público continua descrevendo a versão anterior. No caso Roblox, a ação aponta justamente recursos de conversa que ficavam fora dos controles e do filtro descritos.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> em produto com acesso provável de crianças, toda frase pública sobre segurança deveria ter um dono técnico, alguém que confirma que ela é verdadeira para todos os recursos, inclusive os que forem lançados depois. Promessa sem dono vira passivo sem dono, e quem acaba respondendo é a empresa.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a inclusão do CEO como réu é uma escolha do regulador americano, não uma regra brasileira. Mas o recado de governança vale aqui: quando o founder fala de segurança em entrevista ou em evento, ele não está fazendo só comunicação. Está fazendo uma afirmação sobre o produto, que pode ser comparada com o que o produto faz.</p>
-                    <h2>O que revisar na sua empresa?</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa?</h2>
                     <p>Nada aqui é exigência legal geral para todas as empresas. É o que me parece prudente revisar a partir do caso, se o seu produto tem acesso provável de crianças ou adolescentes:</p>
                     <ul class="checklist">
                         <li>Liste todas as frases públicas sobre segurança e proteção (site, loja de aplicativos, <a href="/glossario#termos-de-uso">termos de uso</a>, página para pais, material comercial, roteiros do suporte) e confira cada uma com o time técnico.</li>
@@ -194,7 +210,7 @@
                         <li>Oriente founders e porta-vozes: o que se diz em entrevista sobre segurança precisa bater com a documentação do produto.</li>
                     </ul>
                     <p>Para mapear o que já existe na sua estrutura, o <a href="/raio-x">Raio-X Jurídico da Startup</a> é um ponto de partida.</p>
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A Roblox foi condenada?</h3>
                     <p>Não. A FTC e os dois estados ajuizaram a ação em 21 de dezembro de 2026 e a anunciaram em 22 de dezembro. Uma ação da FTC parte do entendimento do órgão de que há motivo para acreditar que houve violação; quem decide é a Justiça Federal de Utah. A Roblox diz discordar das acusações e afirma ter certificação de um programa de privacidade infantil aprovado pela própria FTC.</p>
                     <h3>O ECA Digital vale para uma startup brasileira pequena?</h3>
@@ -204,7 +220,7 @@
                     <h3>O CEO pode responder pessoalmente no Brasil?</h3>
                     <p>A regra é que a empresa responde perante o consumidor. O administrador responde quando age com culpa ou dolo, viola a lei ou o contrato social (Lei 6.404/1976, art. 158; Código Civil, art. 1.016), e o juiz pode desconsiderar a personalidade jurídica nas hipóteses do art. 28 do CDC. Nos Estados Unidos, a FTC incluiu o CEO da Roblox como réu; esse é o regime de lá.</p>
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>FTC, <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety" target="_blank" rel="noopener noreferrer">FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children's Privacy</a>, 22/12/2026.</li>
                         <li>TechCrunch, <a href="https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/" target="_blank" rel="noopener noreferrer">FTC sues Roblox for allegedly deceiving parents about child safety</a>, 22/12/2026.</li>
@@ -227,6 +243,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-obsolescencia-programada-direito-ao-reparo" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-obsolescencia-programada-direito-ao-reparo.webp?v=f88eddb5c9" type="image/webp"><img src="/assets/capas/artigo-obsolescencia-programada-direito-ao-reparo.png?v=f440f731de" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO DO CONSUMIDOR · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Obsolescência programada: o que o PL 805/2024 muda para quem vende hardware</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-mt-teste-gratis-cobranca-automatica" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-lei-mt-teste-gratis-cobranca-automatica.webp?v=10bd635857" type="image/webp"><img src="/assets/capas/artigo-lei-mt-teste-gratis-cobranca-automatica.png?v=b361ae556d" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO DO CONSUMIDOR · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Teste grátis e cobrança automática: a lei de Mato Grosso que pode mudar o checkout do seu SaaS</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-circuit-breaker-eleicao-contratos-cambio" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-circuit-breaker-eleicao-contratos-cambio.webp?v=159c01d9ca" type="image/webp"><img src="/assets/capas/artigo-circuit-breaker-eleicao-contratos-cambio.png?v=80fc39ccc1" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">CONTRATOS · ANÁLISE</p>
+                        <h3 class="artigo-card-titulo">Circuit breaker na B3: o que a volatilidade pós-eleição muda nos seus contratos</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

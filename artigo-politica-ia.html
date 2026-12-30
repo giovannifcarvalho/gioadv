@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <style>
         /* Hero decorativo */
         .article-hero {
@@ -193,9 +194,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre política de uso de inteligência artificial e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <!-- ===== Hero do Artigo ===== -->
@@ -220,7 +222,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-05-14">14 de maio de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-05-14">14 de maio de 2026</time> · 7 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -236,6 +238,18 @@
         <article class="py-16">
             <div class="container mx-auto px-6 max-w-4xl">
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#onde-mora-o-risco-juridico">Onde Mora o Risco Jurídico</a></li>
+                            <li><a href="#o-que-uma-politica-de-uso-de-ia-precisa-conter">O Que uma Política de Uso de IA Precisa Conter</a></li>
+                            <li><a href="#treinamento-e-cultura-interna">Treinamento e Cultura Interna</a></li>
+                            <li><a href="#o-cenario-regulatorio-que-esta-por-vir">O Cenário Regulatório que Está por Vir</a></li>
+                            <li><a href="#por-onde-comecar">Por Onde Começar</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
 
                     <p>A inteligência artificial entrou nas empresas brasileiras pela porta dos fundos. Primeiro foi o ChatGPT sendo usado por colaboradores para redigir e-mails. Depois, ferramentas de geração de imagem para peças de marketing. Depois, automações de atendimento ao cliente. Em algum momento, a liderança percebeu que a empresa já era usuária de IA em escala — sem que ninguém tivesse decidido isso conscientemente.</p>
 
@@ -245,7 +259,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>Onde Mora o Risco Jurídico</h2>
+                    <h2 id="onde-mora-o-risco-juridico">Onde Mora o Risco Jurídico</h2>
 
                     <p>Antes de criar qualquer política, é necessário entender em que situações o uso de IA gera exposição legal para a empresa. Há três vetores principais.</p>
 
@@ -261,7 +275,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>O Que uma Política de Uso de IA Precisa Conter</h2>
+                    <h2 id="o-que-uma-politica-de-uso-de-ia-precisa-conter">O Que uma Política de Uso de IA Precisa Conter</h2>
 
                     <p>Uma política eficaz não é um documento genérico que proíbe "usos inadequados" sem defini-los. Ela precisa ser operacional: identificar os riscos da empresa específica, atribuir responsabilidades concretas e estabelecer procedimentos que os colaboradores consigam seguir na prática.</p>
 
@@ -275,7 +289,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>Treinamento e Cultura Interna</h2>
+                    <h2 id="treinamento-e-cultura-interna">Treinamento e Cultura Interna</h2>
 
                     <p>Uma política que existe apenas no papel não produz efeito jurídico relevante em termos de defesa da empresa — e não produz efeito prático nenhum. O erro mais comum das empresas que criam políticas de IA é tratá-las como documentos de compliance para constar, não como instrumentos de gestão real.</p>
 
@@ -289,7 +303,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>O Cenário Regulatório que Está por Vir</h2>
+                    <h2 id="o-cenario-regulatorio-que-esta-por-vir">O Cenário Regulatório que Está por Vir</h2>
 
                     <p>O Brasil está prestes a ter legislação específica sobre inteligência artificial. O PL 2.338/2023, de autoria do Senador Rodrigo Pacheco, foi aprovado pelo Senado Federal em dezembro de 2024 e aguarda votação na Câmara dos Deputados. O texto segue, em linhas gerais, a abordagem de risco adotada pelo AI Act europeu: sistemas de IA são classificados conforme o potencial de dano que representam, e os requisitos de conformidade aumentam proporcionalmente ao risco.</p>
 
@@ -299,7 +313,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>Por Onde Começar</h2>
+                    <h2 id="por-onde-comecar">Por Onde Começar</h2>
 
                     <p>Para a maioria das empresas de médio porte, o caminho prático envolve quatro etapas sequenciais.</p>
 
@@ -337,6 +351,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-openai-anthropic-aviso-de-risco-ia" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-openai-anthropic-aviso-de-risco-ia.webp?v=e403c38011" type="image/webp"><img src="/assets/capas/artigo-caso-openai-anthropic-aviso-de-risco-ia.png?v=c448ef91ed" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">INTELIGÊNCIA ARTIFICIAL · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso OpenAI e Anthropic: quando o aviso de risco da IA vira prova contra a empresa</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-eca-digital-retirada-de-conteudo-sem-ordem-judicial" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-eca-digital-retirada-de-conteudo-sem-ordem-judicial.webp?v=f22f2b146e" type="image/webp"><img src="/assets/capas/artigo-eca-digital-retirada-de-conteudo-sem-ordem-judicial.png?v=b880903006" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">ECA DIGITAL · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">ECA Digital: a retirada de conteúdo sem ordem judicial que a Resolução 302 do Conanda reforça</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-gol-vazamento-de-dados-golpe" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.webp?v=89f0ee47a9" type="image/webp"><img src="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.png?v=7f670833ad" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Gol: o vazamento de dados comuns que vira roteiro de golpe</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline text-sm">&larr; Voltar para todos os artigos</a>
                 </div>

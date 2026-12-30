@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <!-- dados-estruturados-artigo:inicio -->
     <script type="application/ld+json">
     {
@@ -85,9 +86,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre acordo de sócios e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -108,7 +110,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2025-10-20">20 de outubro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2025-10-20">20 de outubro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time> · 9 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -116,14 +118,29 @@
                 <picture><source srcset="/assets/capas/artigo-acordo-de-socios.webp?v=71d1eb430a" type="image/webp"><img src="/assets/capas/artigo-acordo-de-socios.png?v=909cc6aaef" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do guia: Acordo de sócios: o que é, cláusulas essenciais e quando fazer" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-e-o-acordo-de-socios">O que é o acordo de sócios</a></li>
+                            <li><a href="#acordo-de-socios-x-contrato-social">Acordo de sócios x contrato social</a></li>
+                            <li><a href="#quando-fazer-o-acordo-de-socios">Quando fazer o acordo de sócios</a></li>
+                            <li><a href="#as-clausulas-que-nao-podem-faltar">As cláusulas que não podem faltar</a></li>
+                            <li><a href="#o-que-acontece-se-a-empresa-nao-tiver-acordo-de-socios">O que acontece se a empresa não tiver acordo de sócios</a></li>
+                            <li><a href="#erros-mais-comuns">Erros mais comuns</a></li>
+                            <li><a href="#checklist-para-conferir-o-seu-acordo-de-socios">Checklist para conferir o seu acordo de sócios</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Toda sociedade começa com um acordo, mesmo que ninguém o tenha escrito. Os sócios combinam quem faz o quê, como o dinheiro entra e o que acontece se alguém quiser sair. Enquanto todos concordam, esse combinado funciona. O problema aparece quando alguém muda de ideia — e, nesse momento, o que não estiver escrito será decidido pelas regras gerais do Código Civil, que raramente refletem o que os sócios teriam combinado.</p>
                     <p>O acordo de sócios existe para evitar isso. Neste guia, explico o que ele é, em que se diferencia do contrato social, quais cláusulas não podem faltar e o que acontece quando ele não existe.</p>
 
-                    <h2>O que é o acordo de sócios</h2>
+                    <h2 id="o-que-e-o-acordo-de-socios">O que é o acordo de sócios</h2>
                     <p>O acordo de sócios é um contrato firmado entre os sócios — e, muitas vezes, também pela própria empresa — para regular a relação entre eles: como as decisões são tomadas, como as participações podem ser vendidas, o que acontece na saída de um sócio e como os conflitos serão resolvidos.</p>
                     <p>Nas sociedades anônimas, ele tem previsão expressa no art. 118 da Lei das S.A. (Lei 6.404/1976), que trata do acordo de acionistas. Nas sociedades limitadas, formato da maioria das startups no Brasil, ele é um contrato atípico, baseado na liberdade de contratar (Código Civil, art. 425), e pode se apoiar nas regras da Lei das S.A. quando o contrato social prevê essa aplicação supletiva (art. 1.053, parágrafo único).</p>
 
-                    <h2>Acordo de sócios x contrato social</h2>
+                    <h2 id="acordo-de-socios-x-contrato-social">Acordo de sócios x contrato social</h2>
                     <div class="tabela-rolagem">
                         <table>
                             <thead><tr><th scope="col"></th><th scope="col">Contrato social</th><th scope="col">Acordo de sócios</th></tr></thead>
@@ -138,7 +155,7 @@
                     <p>Para que algumas regras, como as restrições à venda de quotas, valham também perante a empresa, o ideal é que a sociedade assine o acordo como interveniente e que os pontos essenciais estejam refletidos no contrato social. Regras contraditórias entre os dois documentos são uma fonte clássica de disputa.</p>
                     <p class="opiniao"><strong>Na prática:</strong> o contrato social costuma ser preenchido às pressas para abrir o CNPJ. O acordo de sócios é onde vocês escrevem, com calma, o que realmente combinaram.</p>
 
-                    <h2>Quando fazer o acordo de sócios</h2>
+                    <h2 id="quando-fazer-o-acordo-de-socios">Quando fazer o acordo de sócios</h2>
                     <ul>
                         <li><strong>Na abertura da empresa.</strong> É o melhor momento: todos ainda estão do mesmo lado e ninguém sabe quem vai precisar de cada regra.</li>
                         <li><strong>Antes da entrada de um novo sócio</strong> ou de um colaborador que vai receber participação.</li>
@@ -148,7 +165,7 @@
                     </ul>
                     <p>Se a sociedade já existe e o acordo não foi feito, ainda dá tempo, desde que não haja um conflito aberto. Depois que a briga começa, negociar regras fica muito mais difícil.</p>
 
-                    <h2>As cláusulas que não podem faltar</h2>
+                    <h2 id="as-clausulas-que-nao-podem-faltar">As cláusulas que não podem faltar</h2>
 
                     <h3>1. Dedicação, funções e remuneração</h3>
                     <p>Quem faz o quê, com que dedicação (integral ou parcial), se há exclusividade e como cada sócio é remunerado: por <a href="/glossario#pro-labore">pró-labore</a>, por distribuição de lucros ou por ambos. Parece óbvio, mas é a origem de boa parte dos conflitos — a percepção de que um sócio trabalha mais do que o outro e recebe o mesmo.</p>
@@ -180,7 +197,7 @@
                     <h3>8. Falecimento, incapacidade e divórcio</h3>
                     <p>Sem regra, a morte de um sócio leva, como regra geral, à liquidação da quota (Código Civil, art. 1.028), o que pode obrigar a empresa a pagar aos herdeiros um valor que ela não tem em caixa. O acordo pode prever se os herdeiros entram ou não na sociedade, seguro de vida cruzado entre os sócios para financiar a recompra e regras para o divórcio de um sócio, que também afeta as quotas.</p>
 
-                    <h2>O que acontece se a empresa não tiver acordo de sócios</h2>
+                    <h2 id="o-que-acontece-se-a-empresa-nao-tiver-acordo-de-socios">O que acontece se a empresa não tiver acordo de sócios</h2>
                     <p>A sociedade continua existindo normalmente. O problema só aparece no conflito, e então as respostas vêm das regras gerais:</p>
                     <ul>
                         <li>a venda de quotas a quem não é sócio pode ser barrada por titulares de mais de um quarto do capital (Código Civil, art. 1.057);</li>
@@ -190,7 +207,7 @@
                     </ul>
                     <p>Nenhuma dessas regras é necessariamente ruim. O problema é que elas foram pensadas para qualquer sociedade, e não para a sua.</p>
 
-                    <h2>Erros mais comuns</h2>
+                    <h2 id="erros-mais-comuns">Erros mais comuns</h2>
                     <ul>
                         <li><strong>Copiar um modelo da internet.</strong> O acordo serve para refletir o que vocês combinaram; um modelo descreve outra sociedade.</li>
                         <li><strong>Deixar para depois.</strong> A melhor hora é quando ninguém sabe quem vai precisar da regra.</li>
@@ -199,7 +216,7 @@
                         <li><strong>Cláusulas impossíveis de cumprir.</strong> Multas desproporcionais e não concorrência sem limites tendem a ser revistas na Justiça.</li>
                     </ul>
 
-                    <h2>Checklist para conferir o seu acordo de sócios</h2>
+                    <h2 id="checklist-para-conferir-o-seu-acordo-de-socios">Checklist para conferir o seu acordo de sócios</h2>
                     <ul class="checklist">
                         <li>As funções e a dedicação de cada sócio estão escritas?</li>
                         <li>Existe vesting para quem recebeu participação sem ter investido capital?</li>
@@ -213,7 +230,7 @@
                     </ul>
                     <p>Se a resposta foi "não" para alguma dessas perguntas, vale fazer o <a href="/raio-x">Raio-X Jurídico da Startup</a>: em 3 minutos, ele mostra onde estão os riscos da sua empresa.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>Acordo de sócios precisa ser registrado na Junta Comercial?</h3>
                     <p>Na sociedade limitada, não há obrigação de registro: o acordo vale entre as partes que o assinaram. Na sociedade anônima, ele deve ser arquivado na sede da companhia para que ela seja obrigada a observá-lo (Lei 6.404/1976, art. 118). Em ambos os casos, é recomendável que a própria empresa assine como interveniente.</p>
@@ -245,6 +262,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-ray-ban" class="artigo-card" data-tema="Societário e governança">
+                    <picture><source srcset="/assets/capas/artigo-ray-ban.webp?v=dcfc32f669" type="image/webp"><img src="/assets/capas/artigo-ray-ban.png?v=f646868299" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO SOCIETÁRIO E GOVERNANÇA</p>
+                        <h3 class="artigo-card-titulo">Uma cláusula de votação mal desenhada pode custar € 10 bilhões: o Succession real da família dona da Ray-Ban</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-mutuo-conversivel" class="artigo-card" data-tema="Investimentos">
+                    <picture><source srcset="/assets/capas/artigo-mutuo-conversivel.webp?v=092fbeb3fb" type="image/webp"><img src="/assets/capas/artigo-mutuo-conversivel.png?v=913bf10c67" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">INVESTIMENTOS · GUIA</p>
+                        <h3 class="artigo-card-titulo">Mútuo conversível: como funciona, cláusulas essenciais e cuidados na captação</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-compliance-do-fundador-caso-nvidia" class="artigo-card" data-tema="Societário e governança">
+                    <picture><source srcset="/assets/capas/artigo-compliance-do-fundador-caso-nvidia.webp?v=d5499516da" type="image/webp"><img src="/assets/capas/artigo-compliance-do-fundador-caso-nvidia.png?v=c9228ffd5b" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">COMPLIANCE · GOVERNANÇA CORPORATIVA</p>
+                        <h3 class="artigo-card-titulo">Caso Nvidia e Jensen Huang: o compliance que não alcança o fundador</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

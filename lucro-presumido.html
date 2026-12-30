@@ -66,11 +66,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <!-- dados-estruturados-artigo:inicio -->
     <script type="application/ld+json">
     {
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o guia sobre o lucro presumido em 2027 e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -156,7 +158,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-10">10 de dezembro de 2026</time> · Atualizado em <time datetime="2026-12-14">14 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-10">10 de dezembro de 2026</time> · Atualizado em <time datetime="2026-12-14">14 de dezembro de 2026</time> · 11 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -164,10 +166,27 @@
                 <picture><source srcset="/assets/capas/lucro-presumido.webp?v=cd83c3f1b2" type="image/webp"><img src="/assets/capas/lucro-presumido.png?v=1f04b6c386" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Tributário · Guia, título &quot;Lucro presumido em 2027: o guia.&quot;, referência LC 239/2026 · LC 224/2025 · Lei 9.430/1996 e o logo Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#como-funciona-o-acrescimo-na-presuncao-do-lucro-presumido">Como funciona o acréscimo na presunção do lucro presumido</a></li>
+                            <li><a href="#as-datas-do-lucro-presumido-em-2027">As datas do lucro presumido em 2027</a></li>
+                            <li><a href="#o-trimestre-quebrado-da-csll">O trimestre quebrado da CSLL</a></li>
+                            <li><a href="#do-simples-ao-lucro-presumido-o-degrau-de-quem-cresce">Do Simples ao lucro presumido: o degrau de quem cresce</a></li>
+                            <li><a href="#lucro-presumido-ou-lucro-real-em-2027">Lucro presumido ou lucro real em 2027</a></li>
+                            <li><a href="#a-trava-na-compensacao-de-creditos-tributarios">A trava na compensação de créditos tributários</a></li>
+                            <li><a href="#o-que-revisar-antes-de-2027">O que revisar antes de 2027</a></li>
+                            <li><a href="#artigos-sobre-o-lucro-presumido">Artigos sobre o lucro presumido</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>O <strong>lucro presumido</strong> fica mais caro em 2027 para quem fatura mais de R$ 5 milhões por ano. A Lei Complementar 239/2026, sancionada sem vetos e publicada em 24 de novembro de 2026, dobrou o acréscimo que a LC 224/2025 já tinha criado nos percentuais de presunção do IRPJ e da CSLL: de 10% para 20%, só sobre a receita que passa desse limite. Para empresa de serviços, como a maioria das startups de software, a presunção sobre esse excedente vai a 38,4%.</p>
                     <p>A mesma lei trouxe datas diferentes para cada tributo e uma trava nova na compensação de créditos. Este guia junta o que a startup e a empresa de serviços precisam saber para decidir o regime de 2027, e é atualizado a cada mudança relevante. O detalhe de cada etapa está nos artigos indicados ao longo do texto.</p>
 
-                    <h2>Como funciona o acréscimo na presunção do lucro presumido</h2>
+                    <h2 id="como-funciona-o-acrescimo-na-presuncao-do-lucro-presumido">Como funciona o acréscimo na presunção do lucro presumido</h2>
                     <p>No lucro presumido, o IRPJ e a CSLL não incidem sobre o lucro contábil, e sim sobre uma parte da receita que a lei presume ser lucro. Para serviços em geral, essa presunção é de 32%. A LC 224/2025 passou a tratar o lucro presumido como uma forma de benefício fiscal e aplicou a ele um corte linear: os percentuais de presunção subiram 10% sobre a parcela da receita bruta anual que passa de R$ 5 milhões. A LC 239/2026 elevou esse acréscimo para 20%.</p>
                     <p>Dois detalhes importam. O acréscimo não vale sobre toda a receita, só sobre o excedente. E a conta é feita por trimestre, com o limite de R$ 1,25 milhão por período. As alíquotas não mudam (IRPJ de 15%, com adicional de 10%, e CSLL de 9%): o que cresce é a base.</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Regra</th><th>Presunção de serviços sobre a receita acima de R$ 5 milhões</th><th>IRPJ + CSLL sobre essa receita (aprox.)</th></tr></thead><tbody>
@@ -177,7 +196,7 @@
                     </tbody></table></div>
                     <p>Na mesma lógica, uma presunção de 8% (regra geral de comércio e indústria no IRPJ) vai a 9,6% sobre o excedente. Uma empresa de serviços que fature R$ 8 milhões por ano tem R$ 3 milhões acima do limite. Sobre esse excedente, ela paga cerca de R$ 32,6 mil a mais por ano em relação à regra de 2026, e cerca de R$ 65 mil a mais em relação à regra anterior à LC 224. Expliquei o caminho do projeto até aqui em <a href="/artigo-ajuste-fiscal-lucro-presumido-compensacao">PLP 299/2026: o ajuste fiscal que encarece o lucro presumido de quem cresce</a>.</p>
 
-                    <h2>As datas do lucro presumido em 2027</h2>
+                    <h2 id="as-datas-do-lucro-presumido-em-2027">As datas do lucro presumido em 2027</h2>
                     <p>A LC 239/2026 respeita as regras de anterioridade da Constituição. Por isso, IRPJ e CSLL mudam em datas diferentes. Somadas às regras de opção pelo regime (Lei 9.430/1996), são estas as datas que decidem o ano:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Data</th><th>O que acontece</th><th>Base</th></tr></thead><tbody>
                         <tr><td>1º de janeiro de 2027</td><td>O IRPJ passa a usar a presunção 20% maior sobre o excedente</td><td>LC 239/2026 (anterioridade anual)</td></tr>
@@ -187,15 +206,15 @@
                     </tbody></table></div>
                     <p>A opção vale para o ano inteiro, sem volta. Quem decidir no automático fica com a escolha até dezembro. O calendário completo está em <a href="/artigo-lc-239-lucro-presumido-2027">LC 239/2026: o calendário que define quanto o lucro presumido vai custar em 2027</a>.</p>
 
-                    <h2>O trimestre quebrado da CSLL</h2>
+                    <h2 id="o-trimestre-quebrado-da-csll">O trimestre quebrado da CSLL</h2>
                     <p>O primeiro trimestre de 2027 vai de janeiro a março. A CSLL de janeiro e fevereiro segue com o acréscimo de 10% da LC 224/2025, e a de março já sai com o de 20%. São duas regras no mesmo período de apuração, e a lei não diz como o limite trimestral de R$ 1,25 milhão se divide entre elas. Até a data desta atualização, a Receita Federal não tinha publicado orientação específica sobre esse ponto.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> enquanto a orientação não sai, o critério de reconhecimento de receita da empresa (caixa ou competência) passa a importar mais do que de costume, porque é ele que diz se uma receita é de fevereiro ou de março. O valor em jogo é pequeno para a maioria das startups; o risco maior é errar a apuração e pagar a diferença com juros depois.</p>
 
-                    <h2>Do Simples ao lucro presumido: o degrau de quem cresce</h2>
+                    <h2 id="do-simples-ao-lucro-presumido-o-degrau-de-quem-cresce">Do Simples ao lucro presumido: o degrau de quem cresce</h2>
                     <p>O Simples Nacional continua fora do corte de benefícios. O limite do Simples é de R$ 4,8 milhões de receita por ano, e o acréscimo do presumido começa em R$ 5 milhões. Ou seja: a startup que cresce bem sai do Simples, vai para o lucro presumido (o caminho mais comum) e, pouco depois, entra justamente na faixa que a lei encarece.</p>
                     <p>O lucro presumido sempre foi o regime de passagem da empresa de serviços com margem alta: é simples de operar e, quando a margem real é maior que a presunção, costuma sair mais barato que o lucro real. Cada ponto a mais na presunção encurta essa vantagem.</p>
 
-                    <h2>Lucro presumido ou lucro real em 2027</h2>
+                    <h2 id="lucro-presumido-ou-lucro-real-em-2027">Lucro presumido ou lucro real em 2027</h2>
                     <p>Não existe resposta geral; a decisão depende dos números de cada empresa. Mas alguns fatores pesam mais agora:</p>
                     <ul>
                         <li><strong>A margem real:</strong> empresa em crescimento acelerado costuma ter margem baixa, ou prejuízo. Nesse caso, o lucro real tende a ganhar terreno.</li>
@@ -206,13 +225,13 @@
                     <p class="opiniao"><strong>Minha leitura:</strong> para muitas startups de software, a escolha entre presumido e real em 2027 deixou de ser automática. A presunção mais alta, a CBS e a margem baixa de quem está crescendo podem fazer o lucro real valer a conta antes do que se imaginava. A comparação precisa ser feita com a contabilidade antes de fevereiro.</p>
                     <p>Para quem está no lucro real e acumula prejuízo fiscal, vale ler também sobre <a href="/artigo-transacao-tributaria-prejuizo-fiscal-startups">quando o prejuízo fiscal deixa de pagar dívida com a Receita</a>.</p>
 
-                    <h2>A trava na compensação de créditos tributários</h2>
+                    <h2 id="a-trava-na-compensacao-de-creditos-tributarios">A trava na compensação de créditos tributários</h2>
                     <p>A LC 239/2026 incluiu na lei do arcabouço fiscal (LC 200/2023) o art. 6º-F, que autoriza o Executivo a reduzir a compensação de débitos de tributos da Receita com créditos de outros tributos da Receita (a compensação cruzada da Lei 9.430/1996, art. 74). A trava tem três condições: só pode ser usada nos anos em que o governo adotar as novas medidas de contenção de despesas; tem teto ligado ao valor dessa contenção; e os percentuais dependem de ato do Executivo, que pode diferenciá-los pelo valor ou pelo tipo de crédito.</p>
                     <p>Ficou de fora da trava, segundo as agências oficiais do Senado e da Câmara, a compensação com créditos de PIS e Cofins usados para pagar a CBS. O crédito não some: o que fica limitado é o uso dele no período.</p>
                     <p>A Emenda Constitucional 143/2026, publicada em 13 de dezembro de 2026, criou uma segunda trava, agora na Constituição (art. 166, § 21, V). Nos anos em que o Banco Central apurar crescimento da dívida bruta do governo geral em relação ao PIB, fica vedado pagar contribuições do art. 195, como o INSS patronal, a CSLL e a Cofins, com créditos de outros tributos da Receita. A regra vale a partir da lei orçamentária de 2027 e mantém a mesma exceção para créditos de PIS e Cofins usados na CBS. Detalhei a diferença entre as duas travas em <a href="/artigo-ec-143-compensacao-de-creditos-tributarios">EC 143/2026: a trava na compensação de créditos e o que muda nos incentivos fiscais</a>.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a trava da LC 239 não muda nada no caixa enquanto não houver o ato do Executivo; a da EC 143 depende do gatilho da dívida e da forma como a Receita vai aplicá-la. Mas quem depende de compensação para fechar o mês deve tratar as duas regras como um aviso: em ano de aperto no orçamento, o crédito pode ficar parado mais tempo, e isso pesa no runway.</p>
 
-                    <h2>O que revisar antes de 2027</h2>
+                    <h2 id="o-que-revisar-antes-de-2027">O que revisar antes de 2027</h2>
                     <ul class="checklist">
                         <li>Projete a receita de 2027 por trimestre. Se passar de R$ 1,25 milhão em algum trimestre, refaça a conta com presunção de 38,4% (serviços) para o IRPJ desde janeiro e para a CSLL desde março.</li>
                         <li>Compare presumido e real com a margem real da empresa e com a CBS antes do fim de fevereiro de 2027.</li>
@@ -222,7 +241,7 @@
                     </ul>
                     <p>Se quiser um retrato geral dos pontos jurídicos da empresa antes de 2027, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a organizar o que olhar primeiro.</p>
 
-                    <h2>Artigos sobre o lucro presumido</h2>
+                    <h2 id="artigos-sobre-o-lucro-presumido">Artigos sobre o lucro presumido</h2>
                     <p>Cada mudança na regra vira um artigo, e ele entra aqui. A lista é atualizada a cada publicação.</p>
                     <!-- guia-artigos:inicio -->
                     <ul>
@@ -232,7 +251,7 @@
                     </ul>
                     <!-- guia-artigos:fim -->
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>A LC 239/2026 já está valendo?</h3>
                     <p>Sim. Ela foi sancionada sem vetos e publicada em 24 de novembro de 2026. O aumento no lucro presumido produz efeitos em 1º de janeiro de 2027 para o IRPJ e em 1º de março de 2027 para a CSLL.</p>
                     <h3>O aumento vale sobre toda a receita da empresa?</h3>
@@ -245,7 +264,7 @@
                     <p>A LC 239/2026 autoriza, mas depende de ato do Executivo que fixe os percentuais, e só nos anos em que o governo adotar as medidas de contenção de despesas. Além disso, a EC 143/2026 veda, a partir da lei orçamentária de 2027 e nos anos em que a dívida bruta crescer em relação ao PIB, pagar contribuições como INSS patronal, CSLL e Cofins com créditos de outros tributos da Receita. Nas duas regras, créditos de PIS e Cofins usados para pagar a CBS ficam de fora.</p>
                     <p class="nota"><strong>Nota informativa:</strong> este guia tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Senado, <a href="https://www12.senado.leg.br/noticias/materias/2026/11/24/lei-do-ajuste-fiscal-e-publicada-e-ja-esta-valendo" target="_blank" rel="noopener noreferrer">Lei do ajuste fiscal é publicada e já está valendo</a>, 24/11/2026.</li>
                         <li>Agência Câmara de Notícias, <a href="https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor" target="_blank" rel="noopener noreferrer">Lei do ajuste fiscal é sancionada sem vetos e já está em vigor</a>, 24/11/2026.</li>
@@ -267,6 +286,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-lc-239-lucro-presumido-2027" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-lc-239-lucro-presumido-2027.webp?v=87091bc475" type="image/webp"><img src="/assets/capas/artigo-lc-239-lucro-presumido-2027.png?v=9c33e90ddf" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO E EMPRESARIAL</p>
+                        <h3 class="artigo-card-titulo">LC 239/2026: o calendário que define quanto o lucro presumido vai custar em 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ajuste-fiscal-lucro-presumido-compensacao" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-ajuste-fiscal-lucro-presumido-compensacao.webp?v=1148b68ef7" type="image/webp"><img src="/assets/capas/artigo-ajuste-fiscal-lucro-presumido-compensacao.png?v=e7e5f1ccfc" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO E EMPRESARIAL</p>
+                        <h3 class="artigo-card-titulo">PLP 299/2026: o ajuste fiscal que encarece o lucro presumido de quem cresce</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ec-143-compensacao-de-creditos-tributarios" class="artigo-card" data-tema="Tributário">
+                    <picture><source srcset="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.webp?v=b754c0de3e" type="image/webp"><img src="/assets/capas/artigo-ec-143-compensacao-de-creditos-tributarios.png?v=edfe5319e4" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO TRIBUTÁRIO · AJUSTE FISCAL</p>
+                        <h3 class="artigo-card-titulo">EC 143/2026: a trava na compensação de créditos e o que muda nos incentivos fiscais</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

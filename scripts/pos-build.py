@@ -24,7 +24,7 @@ PRIMEIRAS = ['index.html', 'servicos.html', 'raio-x.html', 'preciso-de-offshore.
 FORA_DA_PUBLICACAO = {'.git', 'node_modules', '.github', 'scripts', 'package.json', 'package-lock.json',
                       'tailwind.config.js', '.gitignore', 'versao.json'}
 
-REFERENCIA = re.compile(r'(/assets/[\w./-]+?\.(?:css|js|png|jpe?g|webp|svg|ico))\?v=[\w.-]*')
+REFERENCIA = re.compile(r'(/assets/[\w./-]+?\.(?:css|js|png|jpe?g|webp|svg|ico|woff2))\?v=[\w.-]*')
 
 
 def hash_arquivo(caminho):

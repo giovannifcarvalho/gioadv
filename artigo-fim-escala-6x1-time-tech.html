@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o fim da escala 6x1 e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,18 +150,32 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-17">17 de novembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-17">17 de novembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-fim-escala-6x1-time-tech.webp?v=bed33e916c" type="image/webp"><img src="/assets/capas/artigo-fim-escala-6x1-time-tech.png?v=0c69c99475" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa verde com moldura dourada: Trabalhista, Startups e Tecnologia. Quem fica de fora da nova jornada. EC 141/2026, ADIs 8.041 e 8.042." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-a-ec-141-2026-mudou-na-jornada">O que a EC 141/2026 mudou na jornada</a></li>
+                            <li><a href="#quem-fica-fora-da-nova-jornada-o-art-8">Quem fica fora da nova jornada: o art. 8º</a></li>
+                            <li><a href="#as-armadilhas-da-excecao-para-o-time-tech">As armadilhas da exceção para o time tech</a></li>
+                            <li><a href="#a-liminar-do-stf-e-o-risco-de-planejar-em-cima-dela">A liminar do STF e o risco de planejar em cima dela</a></li>
+                            <li><a href="#o-que-revisar-antes-de-dezembro-de-2026">O que revisar antes de dezembro de 2026</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>O <strong>fim da escala 6x1</strong> virou sinônimo de "dois dias de folga". Para quem toca uma startup, o nome engana. A mudança que importa é outra: o teto semanal cai de 44 para 42 horas a partir de dezembro de 2026, e para 40 horas um ano depois. E a mesma emenda que reduz a jornada criou uma saída que quase ninguém está discutindo: uma parte do seu time pode simplesmente ficar fora dessas regras.</p>
                     <p class="opiniao"><strong>Guia completo:</strong> este artigo trata de uma etapa. O quadro geral, com todas as datas e regras, está em <a href="/escala-5x2">o guia da escala 5x2</a>, atualizado a cada mudança.</p>
 
                     <p>Em 17 de novembro de 2026, o ministro Flávio Dino, do STF, abriu prazo para que Câmara, Senado, AGU, PGR e entidades se manifestem nas ADIs 8.041 e 8.042 antes do julgamento em plenário presencial. A liminar que ele deu dias antes segue valendo. Ou seja: o calendário está mantido, mas as regras de transição ainda podem mudar.</p>
 
-                    <h2>O que a EC 141/2026 mudou na jornada</h2>
+                    <h2 id="o-que-a-ec-141-2026-mudou-na-jornada">O que a EC 141/2026 mudou na jornada</h2>
                     <p>A Emenda Constitucional 141, publicada em 16 de outubro de 2026, reescreveu o art. 7º da Constituição. Em resumo:</p>
                     <ul>
                         <li>a jornada normal passa a ser de até 8 horas por dia e 40 horas por semana;</li>
@@ -171,7 +187,7 @@
                     </ul>
                     <p>Time que trabalha das 9h às 18h, com uma hora de almoço, de segunda a sexta, já está em 40 horas: para ele, a hora não muda. O que pesa é o resto da operação: suporte com plantão no sábado, operação logística, atendimento, dark stores, field sales. É ali que a escala precisa ser refeita.</p>
 
-                    <h2>Quem fica fora da nova jornada: o art. 8º</h2>
+                    <h2 id="quem-fica-fora-da-nova-jornada-o-art-8">Quem fica fora da nova jornada: o art. 8º</h2>
                     <p>Aqui está o ponto que quase ninguém está olhando. O art. 8º da emenda diz que as regras de duração do trabalho e de controle de jornada não se aplicam ao empregado que reúne duas condições ao mesmo tempo:</p>
                     <ul>
                         <li>tem diploma de nível superior; e</li>
@@ -180,7 +196,7 @@
                     <p>Com o teto de 2026 em R$ 8.475,55, a linha de corte fica em torno de R$ 21,2 mil por mês. Para muita startup, isso descreve boa parte do time de engenharia sênior, de produto e de dados. Essas pessoas continuam com os dois dias de descanso (a emenda ressalva o repouso), mas ficam fora do limite de horas e do controle de ponto.</p>
                     <p>A ideia não é nova. Desde a Reforma Trabalhista de 2017, a CLT trata como "hipersuficiente" quem tem nível superior e ganha pelo menos duas vezes o teto do INSS (art. 444, parágrafo único), permitindo negociação individual mais ampla. E o art. 62 da CLT já deixava fora do controle de jornada os cargos de gestão e o teletrabalho por produção ou tarefa. A emenda sobe a régua para duas vezes e meia e leva a exceção para dentro da Constituição.</p>
 
-                    <h2>As armadilhas da exceção para o time tech</h2>
+                    <h2 id="as-armadilhas-da-excecao-para-o-time-tech">As armadilhas da exceção para o time tech</h2>
                     <p>Na prática, a exceção tem quatro pontos frágeis.</p>
                     <p><strong>1. O diploma.</strong> Tecnologia é a área em que mais gente boa trabalha sem diploma. O dev sênior que veio de bootcamp e ganha R$ 30 mil não preenche a primeira condição. Ele continua sujeito ao limite de 42 e depois 40 horas, ao controle de jornada e às horas extras.</p>
                     <p><strong>2. O teto muda todo ano.</strong> O teto do INSS é reajustado em janeiro. Quem está pouco acima da linha em dezembro pode ficar abaixo dela no mês seguinte, sem que nada no contrato tenha mudado.</p>
@@ -189,12 +205,12 @@
                     <p><strong>4. A "liberalidade do empregador".</strong> O art. 8º afasta as regras de jornada "salvo liberalidade do empregador" ou previsão em acordo ou convenção coletiva. Pense na startup que mantém ponto eletrônico para todo mundo, por hábito.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> controlar a jornada de quem estaria na exceção pode ser lido como opção do empregador por aplicar a regra geral. E aí volta o limite de horas, com as horas extras que vierem junto. Se a ideia é usar a exceção, a política interna precisa dizer isso por escrito, e a prática do dia a dia precisa bater com o que está escrito.</p>
 
-                    <h2>A liminar do STF e o risco de planejar em cima dela</h2>
+                    <h2 id="a-liminar-do-stf-e-o-risco-de-planejar-em-cima-dela">A liminar do STF e o risco de planejar em cima dela</h2>
                     <p>Para quem não está na exceção, a transição depende hoje de uma decisão provisória. A liminar do ministro Dino, de 12 de novembro de 2026, manteve o calendário da emenda e, entre outros pontos, permitiu que empresas sem acordo ou convenção coletiva distribuam as 42 horas em cinco dias de até 8h24, sem pagar os 24 minutos como hora extra, até dezembro de 2027. A decisão também registrou que não autoriza acordos individuais.</p>
                     <p>O julgamento virtual foi interrompido por pedido de destaque do ministro Luiz Fux em 14 de novembro de 2026 e vai recomeçar no plenário presencial, sem data marcada. Até lá, a liminar vale. Depois, o plenário pode confirmá-la ou alterá-la. Há também notícia de que o Ministério do Trabalho prepara um decreto sobre a transição, ainda não publicado.</p>
                     <p class="opiniao"><strong>Na prática:</strong> redesenhar escala com base só na liminar é montar a operação em cima de uma regra que pode mudar em semanas. A própria emenda (art. 7º) aponta o caminho mais estável: um acordo ou convenção coletiva que trate da distribuição das horas na fase de 42 horas. Negociação coletiva leva tempo, e dezembro está perto.</p>
 
-                    <h2>O que revisar antes de dezembro de 2026</h2>
+                    <h2 id="o-que-revisar-antes-de-dezembro-de-2026">O que revisar antes de dezembro de 2026</h2>
                     <ul class="checklist">
                         <li>Mapeie o time em três grupos: quem já está em 40 horas, quem passa de 42 horas hoje e quem pode estar na exceção do art. 8º (diploma e remuneração).</li>
                         <li>Para quem você pretende enquadrar na exceção, guarde o diploma no prontuário e confira a remuneração fixa contra o teto do INSS, com nova checagem a cada janeiro.</li>
@@ -204,7 +220,7 @@
                     </ul>
                     <p>Se a escala nova aumentar a carga sobre o mesmo número de pessoas, vale olhar também para o mapeamento de riscos psicossociais da <a href="/artigo-nova-nr-1-riscos-psicossociais">nova NR-1</a>.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O fim da escala 6x1 vale para startups que já trabalham de segunda a sexta?</h3>
                     <p>Sim. A emenda vale para todo empregado CLT. Quem já trabalha 40 horas ou menos não tem a jornada reduzida em proporção, mas passa a ter dois dias de repouso semanal remunerado. Quem trabalha mais que 42 horas precisa se ajustar já na primeira etapa.</p>
                     <h3>Quem fica fora do limite de jornada pela EC 141/2026?</h3>
@@ -216,7 +232,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Normas Legais, <a href="https://www.normaslegais.com.br/legislacao/emenda-constitucional-141-2026.htm" target="_blank" rel="noopener noreferrer">Emenda Constitucional nº 141, de 16 de outubro de 2026</a> (texto da norma), 16/10/2026.</li>
                         <li>CNI – Conexão Trabalho, <a href="https://conexaotrabalho.portaldaindustria.com.br/noticias/detalhe/trabalhista/-geral/emenda-constitucional-n-1412026/" target="_blank" rel="noopener noreferrer">Emenda Constitucional n° 141/2026</a>, 10/2026.</li>
@@ -238,6 +254,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-escala-5x2-esocial-time-senior" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-escala-5x2-esocial-time-senior.webp?v=98620132fb" type="image/webp"><img src="/assets/capas/artigo-escala-5x2-esocial-time-senior.png?v=bba2f57ba8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Escala 5x2 no eSocial: o que a Portaria 2.041 mudou para o time sênior da startup</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-stf-escala-5x2-regras-de-transicao" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.webp?v=82d2ffdb40" type="image/webp"><img src="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.png?v=2eaccd19ea" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Escala 5x2 no STF: as regras de transição que valem até dezembro de 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-portaria-2184-horistas-escala-5x2" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-portaria-2184-horistas-escala-5x2.webp?v=fca56001cb" type="image/webp"><img src="/assets/capas/artigo-portaria-2184-horistas-escala-5x2.png?v=22b05899ba" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Portaria MTE 2.184/2026: o que muda para o horista e para as folgas na escala 5x2</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

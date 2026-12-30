@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <!-- dados-estruturados-artigo:inicio -->
     <script type="application/ld+json">
     {
@@ -85,9 +86,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre registro de marca e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -108,7 +110,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2025-11-03">3 de novembro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2025-11-03">3 de novembro de 2025</time> · Atualizado em <time datetime="2026-10-17">17 de outubro de 2026</time> · 7 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -116,19 +118,37 @@
                 <picture><source srcset="/assets/capas/artigo-registro-de-marca.webp?v=0cacfb25ac" type="image/webp"><img src="/assets/capas/artigo-registro-de-marca.png?v=800d1696ae" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa do guia: Registro de marca no INPI: passo a passo, prazos e erros comuns" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-registro-de-marca-protege">O que o registro de marca protege</a></li>
+                            <li><a href="#cnpj-e-dominio-nao-protegem-a-marca">CNPJ e domínio não protegem a marca</a></li>
+                            <li><a href="#passo-a-passo-do-registro-no-inpi">Passo a passo do registro no INPI</a></li>
+                            <li><a href="#quanto-tempo-leva">Quanto tempo leva</a></li>
+                            <li><a href="#os-erros-que-fazem-empresas-perderem-o-nome">Os erros que fazem empresas perderem o nome</a></li>
+                            <li><a href="#depois-do-registro-o-que-pode-fazer-a-empresa-perder-a-marca">Depois do registro: o que pode fazer a empresa perder a marca</a></li>
+                            <li><a href="#marca-e-software-duas-protecoes-diferentes">Marca e software: duas proteções diferentes</a></li>
+                            <li><a href="#e-quando-o-conflito-ja-existe">E quando o conflito já existe?</a></li>
+                            <li><a href="#marca-no-exterior">Marca no exterior</a></li>
+                            <li><a href="#checklist-antes-de-lancar-uma-marca">Checklist antes de lançar uma marca</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Muitas empresas descobrem que não são donas da própria marca no pior momento possível: quando recebem uma notificação para parar de usar o nome, quando um investidor pergunta pelo registro ou quando tentam expandir e encontram um concorrente com o mesmo nome. No Brasil, a marca pertence a quem a registra no INPI — e não, necessariamente, a quem a usa há mais tempo.</p>
                     <p>Neste guia, explico o que o registro protege, como funciona o processo no INPI, quanto tempo ele leva e os erros que mais fazem empresas perderem o nome que construíram.</p>
 
-                    <h2>O que o registro de marca protege</h2>
+                    <h2 id="o-que-o-registro-de-marca-protege">O que o registro de marca protege</h2>
                     <p>A Lei de Propriedade Industrial (Lei 9.279/1996) estabelece que a propriedade da marca se adquire pelo registro validamente expedido, que garante ao titular o uso exclusivo em todo o território nacional (art. 129). Com o registro, a empresa pode impedir que concorrentes usem marca idêntica ou semelhante capaz de confundir o consumidor, pode licenciar o uso da marca e pode vendê-la como um ativo.</p>
                     <p>Essa proteção vale para o ramo de atividade em que a marca foi registrada, o chamado princípio da especialidade. Por isso, a escolha das <a href="/glossario#classe-de-marca">classes</a> é tão importante quanto o próprio pedido. A exceção são as marcas de alto renome, protegidas em todos os ramos (art. 125).</p>
 
-                    <h2>CNPJ e domínio não protegem a marca</h2>
+                    <h2 id="cnpj-e-dominio-nao-protegem-a-marca">CNPJ e domínio não protegem a marca</h2>
                     <p>Este é o equívoco mais comum. Ter o nome no CNPJ, um <a href="/glossario#nome-de-dominio">domínio</a> registrado e um perfil nas redes sociais não dá à empresa o direito exclusivo sobre a marca. O nome empresarial tem proteção própria e limitada, e o domínio é concedido por ordem de chegada pelo Registro.br. Nenhum dos dois substitui o registro no INPI.</p>
                     <p>A lei protege o usuário anterior de boa-fé: quem já usava no país, havia pelo menos seis meses, marca idêntica ou semelhante para o mesmo tipo de produto ou serviço pode ter direito de precedência ao registro (art. 129, § 1º). Mas esse direito precisa ser exercido — em geral, por meio de oposição ao pedido do concorrente, dentro do prazo — e depende de prova do uso. Contar com ele é muito mais arriscado do que registrar primeiro.</p>
                     <p class="opiniao"><strong>Na prática:</strong> a pergunta não é "alguém já usa esse nome?", e sim "alguém já pediu esse nome no INPI, na minha classe?". Só a segunda resposta diz se a marca é sua.</p>
 
-                    <h2>Passo a passo do registro no INPI</h2>
+                    <h2 id="passo-a-passo-do-registro-no-inpi">Passo a passo do registro no INPI</h2>
                     <ol>
                         <li><strong>Busca de viabilidade.</strong> Antes de depositar, pesquise na base do INPI se há marcas idênticas ou semelhantes nas classes de interesse. Essa análise evita gastar tempo e taxas com um pedido que tende a ser indeferido e, principalmente, evita investir em uma marca que já pertence a outra empresa.</li>
                         <li><strong>Definição das classes e da especificação.</strong> Produtos e serviços são organizados pela Classificação Internacional de Nice. Uma empresa de software, por exemplo, costuma avaliar a classe 9 (programas de computador, inclusive os baixáveis) e a classe 42 (software como serviço e desenvolvimento), entre outras, conforme o modelo de negócio.</li>
@@ -140,10 +160,10 @@
                         <li><strong>Certificado e acompanhamento.</strong> Concedido, o registro vale por 10 anos a partir da concessão, prorrogáveis por períodos iguais e sucessivos (art. 133).</li>
                     </ol>
 
-                    <h2>Quanto tempo leva</h2>
+                    <h2 id="quanto-tempo-leva">Quanto tempo leva</h2>
                     <p>O prazo depende da fila do INPI e da existência de oposições e exigências. Pedidos sem disputa costumam andar bem mais rápido do que os que enfrentam oposição, mas o processo inteiro pode levar de alguns meses a mais de um ano. Durante esse período, o depósito já garante a prioridade: quem depositou primeiro tem preferência sobre pedidos posteriores.</p>
 
-                    <h2>Os erros que fazem empresas perderem o nome</h2>
+                    <h2 id="os-erros-que-fazem-empresas-perderem-o-nome">Os erros que fazem empresas perderem o nome</h2>
                     <ul>
                         <li><strong>Escolher um nome descritivo ou genérico.</strong> Sinais que apenas descrevem o produto, como "Contabilidade Online" ou "App de Entregas", em regra não podem ser registrados como marca, salvo quando têm forma suficientemente distintiva (art. 124, VI). Nomes distintivos são mais fáceis de proteger e de lembrar.</li>
                         <li><strong>Registrar no nome da pessoa errada.</strong> A marca deve estar em nome de quem exerce a atividade (art. 128, § 1º). Em startups, o ideal é que ela pertença à empresa, e não a um sócio ou à agência que criou o logotipo.</li>
@@ -151,7 +171,7 @@
                         <li><strong>Investir em branding antes da busca.</strong> Descobrir um conflito depois de lançar campanha, site e embalagens é o cenário mais caro.</li>
                     </ul>
 
-                    <h2>Depois do registro: o que pode fazer a empresa perder a marca</h2>
+                    <h2 id="depois-do-registro-o-que-pode-fazer-a-empresa-perder-a-marca">Depois do registro: o que pode fazer a empresa perder a marca</h2>
                     <ul>
                         <li><strong>Falta de uso.</strong> Se, passados cinco anos da concessão, a marca não tiver começado a ser usada, ou se o uso for interrompido por mais de cinco anos consecutivos, qualquer interessado pode pedir a caducidade do registro (art. 143).</li>
                         <li><strong>Uso muito diferente do registrado.</strong> Usar a marca com modificações que alterem o seu caráter distintivo também pode levar à caducidade.</li>
@@ -159,16 +179,16 @@
                         <li><strong>Não acompanhar a RPI.</strong> Pedidos de terceiros parecidos com a sua marca são publicados toda semana. Sem monitoramento, o prazo de oposição passa sem que você perceba.</li>
                     </ul>
 
-                    <h2>Marca e software: duas proteções diferentes</h2>
+                    <h2 id="marca-e-software-duas-protecoes-diferentes">Marca e software: duas proteções diferentes</h2>
                     <p>O registro de marca protege o nome e o sinal visual. O código do seu software é protegido de outra forma: pelo direito autoral (Lei 9.609/1998), independentemente de registro. O registro do programa no INPI é opcional e serve como prova de autoria e de data. E, para que o código pertença de fato à empresa, os contratos com sócios, desenvolvedores e agências precisam prever a <a href="/glossario#cessao-de-direitos-autorais">cessão dos direitos</a>.</p>
 
-                    <h2>E quando o conflito já existe?</h2>
+                    <h2 id="e-quando-o-conflito-ja-existe">E quando o conflito já existe?</h2>
                     <p>Se outra empresa já pediu ou registrou uma marca parecida com a sua, as opções dependem do momento: oposição, se o pedido ainda está no prazo; processo administrativo de nulidade, em até 180 dias da concessão do registro (art. 169); ou ação judicial de nulidade, que prescreve em cinco anos da concessão (art. 174). O caso <a href="/artigo-ozivy-ozempic-inpi">Ozivy x Ozempic</a> mostra como o registro e o contexto de consumo pesam quando duas marcas convivem no mesmo mercado.</p>
 
-                    <h2>Marca no exterior</h2>
+                    <h2 id="marca-no-exterior">Marca no exterior</h2>
                     <p>O registro no INPI vale só no Brasil. Para proteger a marca em outros países, o caminho pode ser o pedido direto em cada país ou o Protocolo de Madri, ao qual o Brasil aderiu em 2019, que permite estender a proteção a vários países a partir de um único pedido.</p>
 
-                    <h2>Checklist antes de lançar uma marca</h2>
+                    <h2 id="checklist-antes-de-lancar-uma-marca">Checklist antes de lançar uma marca</h2>
                     <ul class="checklist">
                         <li>A busca de viabilidade foi feita nas classes certas?</li>
                         <li>O nome é distintivo, e não apenas descritivo?</li>
@@ -178,7 +198,7 @@
                         <li>Há alguém acompanhando a RPI e os prazos?</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 
                     <h3>Quanto tempo vale o registro de marca?</h3>
                     <p>Dez anos, contados da concessão, prorrogáveis por períodos iguais e sucessivos, sem limite de vezes.</p>
@@ -210,6 +230,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-hubmg-gov-startups-desafios-publicos" class="artigo-card" data-tema="Propriedade intelectual">
+                    <picture><source srcset="/assets/capas/artigo-hubmg-gov-startups-desafios-publicos.webp?v=2d66f889f9" type="image/webp"><img src="/assets/capas/artigo-hubmg-gov-startups-desafios-publicos.png?v=fced62d783" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">PROPRIEDADE INTELECTUAL · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">HubMG Gov: o que a startup precisa resolver antes de levar uma solução ao Governo de Minas</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-ozivy-ozempic-inpi" class="artigo-card" data-tema="Propriedade intelectual">
+                    <picture><source srcset="/assets/capas/artigo-ozivy-ozempic-inpi.webp?v=beee1257af" type="image/webp"><img src="/assets/capas/artigo-ozivy-ozempic-inpi.png?v=4e348ba273" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">CONCORRÊNCIA E PROPRIEDADE INDUSTRIAL</p>
+                        <h3 class="artigo-card-titulo">A caneta brasileira que venceu a dona do Ozempic duas vezes na mesma semana</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-gol-vazamento-de-dados-golpe" class="artigo-card" data-tema="LGPD e IA">
+                    <picture><source srcset="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.webp?v=89f0ee47a9" type="image/webp"><img src="/assets/capas/artigo-caso-gol-vazamento-de-dados-golpe.png?v=7f670833ad" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">LGPD · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Gol: o vazamento de dados comuns que vira roteiro de golpe</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

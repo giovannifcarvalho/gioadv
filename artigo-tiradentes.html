@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <style>
         /* Hero decorativo */
         .article-hero {
@@ -193,9 +194,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre empreendedorismo e segurança jurídica e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <!-- ===== Hero do Artigo ===== -->
@@ -220,7 +222,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-04-21">21 de abril de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-04-21">21 de abril de 2026</time> · 5 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -236,6 +238,17 @@
         <article class="py-16">
             <div class="container mx-auto px-6 max-w-4xl">
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#a-derrama-e-o-ponto-de-ruptura">A Derrama e o Ponto de Ruptura</a></li>
+                            <li><a href="#dois-seculos-depois-a-estrutura-permanece">Dois Séculos Depois: A Estrutura Permanece</a></li>
+                            <li><a href="#o-empreendedor-como-ato-de-resistencia">O Empreendedor Como Ato de Resistência</a></li>
+                            <li><a href="#o-que-este-feriado-pode-significar">O Que Este Feriado Pode Significar</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
 
                     <p>Todo dia 21 de abril, o Brasil para. Escolas fecham, tribunais suspendem suas pautas, escritórios apagam as luzes. O país celebra Tiradentes  não apenas um nome no calendário, mas um símbolo que carrega, em si, uma tensão jamais resolvida: a tensão entre quem constrói e quem cobra o preço da construção.</p>
 
@@ -245,7 +258,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>A Derrama e o Ponto de Ruptura</h2>
+                    <h2 id="a-derrama-e-o-ponto-de-ruptura">A Derrama e o Ponto de Ruptura</h2>
 
                     <p>A Inconfidência Mineira não nasceu de um ideal abstrato de liberdade. Ela nasceu de um número: o quinto. A Coroa Portuguesa exigia que 20% de todo o ouro extraído em Minas Gerais fosse entregue à metrópole. Quando a produção caiu e o débito acumulado chegou a cem arrobas de ouro - uma cifra hoje equivalente a centenas de milhões de reais - a Coroa anunciou a <strong>derrama</strong>: a cobrança forçada e imediata de tudo o que era devido, sobre os corpos e os bens de quem quer que fosse.</p>
 
@@ -257,7 +270,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>Dois Séculos Depois: A Estrutura Permanece</h2>
+                    <h2 id="dois-seculos-depois-a-estrutura-permanece">Dois Séculos Depois: A Estrutura Permanece</h2>
 
                     <p>Passaram-se mais de dois séculos. O país se tornou uma república, depois uma democracia. A Coroa foi substituída por ministérios, autarquias, fundos e contribuições. Os devedores de hoje não são mineiros de ouro, mas médicos, construtores, comerciantes, prestadores de serviço, industriais. E, no entanto, algo na lógica permanece perturbadoramente familiar.</p>
 
@@ -267,7 +280,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>O Empreendedor Como Ato de Resistência</h2>
+                    <h2 id="o-empreendedor-como-ato-de-resistencia">O Empreendedor Como Ato de Resistência</h2>
 
                     <p>Abrir uma empresa no Brasil não é, apenas, um projeto econômico. É, em alguma medida, um ato de resistência.</p>
 
@@ -279,7 +292,7 @@
 
                     <div class="ornamental-divider"><span>✦</span></div>
 
-                    <h2>O Que Este Feriado Pode Significar</h2>
+                    <h2 id="o-que-este-feriado-pode-significar">O Que Este Feriado Pode Significar</h2>
 
                     <p>Feriados são pausas. São momentos em que o ritmo acelerado da produção se interrompe e nos permitimos pensar sobre o que estamos construindo - e por quê. Neste 21 de abril, proponho uma reflexão que vai além da historiografia:</p>
 
@@ -322,6 +335,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-dos-postes-provedores-de-internet" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · TELECOM E INFRAESTRUTURA</p>
+                        <h3 class="artigo-card-titulo">Lei dos postes (Lei 15.570/2026): o que muda para provedores de internet e para quem compra um</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline text-sm">&larr; Voltar para todos os artigos</a>
                 </div>

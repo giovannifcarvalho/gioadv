@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -133,9 +134,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a aprovação tácita da Lei de Liberdade Econômica e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -157,17 +159,31 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-03">3 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-03">3 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-stf-liberdade-economica-aprovacao-tacita.webp?v=82f937d007" type="image/webp"><img src="/assets/capas/artigo-stf-liberdade-economica-aprovacao-tacita.png?v=70a7181324" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Regulação · Startups e Tecnologia, título “O silêncio que vale como aprovação.” e referência STF, ADI 6.528 · Lei 13.874/2019, com o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-stf-decidiu-sobre-a-lei-de-liberdade-economica">O que o STF decidiu sobre a Lei de Liberdade Econômica</a></li>
+                            <li><a href="#como-funciona-a-aprovacao-tacita-na-pratica">Como funciona a aprovação tácita na prática</a></li>
+                            <li><a href="#quem-e-afetado-startups-escritorios-e-operacoes-fisicas">Quem é afetado: startups, escritórios e operações físicas</a></li>
+                            <li><a href="#o-angulo-que-quase-ninguem-esta-olhando">O ângulo que quase ninguém está olhando</a></li>
+                            <li><a href="#o-que-revisar-na-sua-operacao-agora">O que revisar na sua operação agora</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 2 de dezembro de 2026, o Plenário do Supremo Tribunal Federal julgou improcedente a ADI 6.528 e manteve três regras da Lei de Liberdade Econômica (Lei 13.874/2019): a dispensa de licença para atividade de baixo risco, a <strong>aprovação tácita</strong> quando o poder público não responde no prazo e o limite às compensações cobradas em estudos de impacto urbanístico. O placar foi de 6 a 3, com o voto do relator, ministro Cristiano Zanin.</p>
 
                     <p>A cobertura tratou o caso como disputa ambiental, e o pedido do PSB era mesmo sobre isso. Mas, para quem abre e opera uma empresa de tecnologia, o recado é outro. A regra de que o silêncio do governo vale como "sim" saiu do julgamento mais firme. E quase nenhuma startup sabe usá-la.</p>
 
-                    <h2>O que o STF decidiu sobre a Lei de Liberdade Econômica</h2>
+                    <h2 id="o-que-o-stf-decidiu-sobre-a-lei-de-liberdade-economica">O que o STF decidiu sobre a Lei de Liberdade Econômica</h2>
                     <p>A ação foi proposta pelo PSB em 2020. O partido dizia que as regras enfraqueciam o controle ambiental e os direitos de povos indígenas, quilombolas e comunidades tradicionais. A maioria rejeitou o pedido: acompanharam o relator os ministros André Mendonça, Nunes Marques, Alexandre de Moraes, Luiz Fux e Dias Toffoli. Ficaram vencidos Cármen Lúcia, Flávio Dino e Edson Fachin.</p>
                     <p>Segundo a notícia publicada pelo próprio STF, o relator deixou três limites claros:</p>
                     <ul>
@@ -177,7 +193,7 @@
                     </ul>
                     <p>Decisão de mérito em ação direta tem eficácia contra todos e efeito vinculante para o Judiciário e a administração pública, nos três níveis (Constituição, art. 102, § 2º). O acórdão ainda não foi publicado.</p>
 
-                    <h2>Como funciona a aprovação tácita na prática</h2>
+                    <h2 id="como-funciona-a-aprovacao-tacita-na-pratica">Como funciona a aprovação tácita na prática</h2>
                     <p>A regra está no art. 3º, inciso IX, da Lei 13.874/2019. Quando você pede um ato público de liberação (licença, autorização, alvará, inscrição, registro, sob qualquer nome), o órgão precisa informar um prazo para decidir. Passado o prazo sem resposta, o silêncio importa aprovação tácita "para todos os efeitos".</p>
                     <p>No plano federal, o Decreto 10.178/2019 detalha o mecanismo:</p>
                     <ul>
@@ -188,7 +204,7 @@
                     </ul>
                     <p>Estados e municípios têm regras próprias sobre prazos e classificação de risco. O decreto federal não vale automaticamente para a prefeitura onde fica seu escritório.</p>
 
-                    <h2>Quem é afetado: startups, escritórios e operações físicas</h2>
+                    <h2 id="quem-e-afetado-startups-escritorios-e-operacoes-fisicas">Quem é afetado: startups, escritórios e operações físicas</h2>
                     <p>A maior parte das startups de software se enquadra em atividades de baixo risco, sem alvará prévio. Mas o tema chega a elas por outros caminhos:</p>
                     <ul>
                         <li>startups de hardware, biotecnologia ou alimentos, que dependem de laboratório, cozinha ou galpão;</li>
@@ -197,7 +213,7 @@
                         <li>qualquer empresa que vai passar por <a href="/glossario#due-diligence">due diligence</a> e precisa provar que funciona regularmente.</li>
                     </ul>
 
-                    <h2>O ângulo que quase ninguém está olhando</h2>
+                    <h2 id="o-angulo-que-quase-ninguem-esta-olhando">O ângulo que quase ninguém está olhando</h2>
                     <h3>1. O relógio só anda com o pedido completo</h3>
                     <p>O detalhe que decide tudo está no art. 12 do decreto: o prazo conta da apresentação de todos os elementos necessários. Pedido incompleto não gera silêncio que vale. Ele gera uma exigência, e o prazo fica suspenso.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> a aprovação tácita premia quem protocola bem. Se a startup trata o pedido como formulário qualquer, entrega um documento faltando e depois discute se o prazo correu, perde a única vantagem que a regra oferece. O protocolo completo, com comprovante de data, é o ativo.</p>
@@ -215,7 +231,7 @@
                     <p>O art. 14 do decreto garante um documento de liberação que não revela a natureza tácita da decisão. Parece burocracia, mas resolve um problema real: em rodada de investimento ou venda da empresa, o investidor pede prova de que a operação é regular. "O órgão não respondeu" não é prova. O documento é.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> depois do julgamento, a discussão deixa de ser se a aprovação tácita vale e passa a ser se você consegue provar que ela aconteceu. Quem guarda protocolo, data de instrução completa e o documento do art. 14 tem uma liberação. Quem não guarda tem uma história para contar.</p>
 
-                    <h2>O que revisar na sua operação agora</h2>
+                    <h2 id="o-que-revisar-na-sua-operacao-agora">O que revisar na sua operação agora</h2>
                     <ul class="checklist">
                         <li>Confira se os CNAEs do contrato social batem com o que a empresa faz e qual nível de risco cada um recebe no seu município.</li>
                         <li>Liste os pedidos de liberação em aberto, com data de protocolo, data em que a instrução ficou completa e prazo informado pelo órgão.</li>
@@ -225,7 +241,7 @@
                     </ul>
                     <p>Para ver esse ponto junto com o resto da casa, o <a href="/raio-x">Raio-X Jurídico da Startup</a> ajuda a organizar as prioridades.</p>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O que é aprovação tácita?</h3>
                     <p>É a regra do art. 3º, IX, da Lei 13.874/2019: se o órgão público não decide no prazo informado um pedido de licença, autorização ou alvará, o silêncio vale como aprovação, salvo nos casos vedados em lei.</p>
                     <h3>O que o STF decidiu na ADI 6.528?</h3>
@@ -239,7 +255,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>STF, <a href="https://noticias.stf.jus.br/postsnoticias/stf-valida-regras-da-lei-de-liberdade-economica-para-atividades-de-baixo-risco/" target="_blank" rel="noopener noreferrer">STF valida regras da Lei de Liberdade Econômica para atividades de baixo risco</a>, 02/12/2026.</li>
                         <li>STF, <a href="https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-2-2/" target="_blank" rel="noopener noreferrer">Confira a pauta do STF desta quarta-feira (2)</a>, 02/12/2026.</li>
@@ -258,6 +274,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-tiktok-moeda-virtual-presentes" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.webp?v=28bb6cb924" type="image/webp"><img src="/assets/capas/artigo-caso-tiktok-moeda-virtual-presentes.png?v=c0954e8a26" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso TikTok: os riscos jurídicos da moeda virtual dentro do app</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-caso-meta-tiktok-anuncios-de-bets" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.webp?v=717d7539cf" type="image/webp"><img src="/assets/capas/artigo-caso-meta-tiktok-anuncios-de-bets.png?v=3bf2fe4982" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Meta e TikTok: quando a receita de anúncio vira passivo</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-dos-postes-provedores-de-internet" class="artigo-card" data-tema="Gestão e negócios">
+                    <picture><source srcset="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.webp?v=65dee78c08" type="image/webp"><img src="/assets/capas/artigo-lei-dos-postes-provedores-de-internet.png?v=dfa535e8c8" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">REGULAÇÃO · TELECOM E INFRAESTRUTURA</p>
+                        <h3 class="artigo-card-titulo">Lei dos postes (Lei 15.570/2026): o que muda para provedores de internet e para quem compra um</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

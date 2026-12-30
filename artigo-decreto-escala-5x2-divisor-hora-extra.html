@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre o decreto da escala 5x2 e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,18 +150,33 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-20">20 de novembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-11-20">20 de novembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
                 <picture><source srcset="/assets/capas/artigo-decreto-escala-5x2-divisor-hora-extra.webp?v=141c4323dd" type="image/webp"><img src="/assets/capas/artigo-decreto-escala-5x2-divisor-hora-extra.png?v=913903e6fd" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com moldura dourada: categoria Trabalhista · Startups e Tecnologia, título "A hora do seu time ficou mais cara.", referência Decreto 13.173/2026 · EC 141/2026 e o monograma GC de Giovanni de Carvalho Advocacia Empresarial." width="1200" height="600" fetchpriority="high"></picture>
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-mudou-desde-17-de-novembro-de-2026">O que mudou desde 17 de novembro de 2026</a></li>
+                            <li><a href="#como-o-divisor-muda-o-custo-da-hora-extra">Como o divisor muda o custo da hora extra</a></li>
+                            <li><a href="#quem-sente-o-divisor-novo-o-time-de-44-horas-nao-o-do-escritorio">Quem sente o divisor novo: o time de 44 horas, não o do escritório</a></li>
+                            <li><a href="#o-que-o-decreto-nao-disse-sobre-o-time-senior">O que o decreto não disse sobre o time sênior</a></li>
+                            <li><a href="#o-que-foi-anunciado-e-nao-esta-no-texto">O que foi anunciado e não está no texto</a></li>
+                            <li><a href="#o-que-revisar-antes-de-16-de-dezembro-de-2026">O que revisar antes de 16 de dezembro de 2026</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>O decreto da escala 5x2 saiu e, à primeira vista, parece só burocracia: sete artigos, quase todos repetindo a emenda ou empurrando o detalhe para o Ministério do Trabalho. Mas um deles mexe direto no caixa. O Decreto 13.173/2026 fixa novos divisores do salário-hora. Na prática, cada hora extra, cada adicional noturno e cada parcela calculada pela hora fica mais cara, mesmo que ninguém trabalhe um minuto a mais.</p>
                     <p class="opiniao"><strong>Guia completo:</strong> este artigo trata de uma etapa. O quadro geral, com todas as datas e regras, está em <a href="/escala-5x2">o guia da escala 5x2</a>, atualizado a cada mudança.</p>
 
                     <p>Em 17 de novembro de 2026, expliquei aqui <a href="/artigo-fim-escala-6x1-time-tech">por que a nova jornada pode não valer para parte do seu time tech</a>. Naquele dia, o decreto ainda era só anúncio. Agora ele existe. E o que ele deixou de dizer importa tanto quanto o que disse.</p>
 
-                    <h2>O que mudou desde 17 de novembro de 2026</h2>
+                    <h2 id="o-que-mudou-desde-17-de-novembro-de-2026">O que mudou desde 17 de novembro de 2026</h2>
                     <p>O Decreto 13.173 foi assinado e publicado em 19 de novembro de 2026, em edição extra do Diário Oficial da União. Ele regulamenta a Emenda Constitucional 141/2026, que reduz o teto semanal para 42 horas em 16 de dezembro de 2026 e para 40 horas em 16 de dezembro de 2027, com dois dias de repouso remunerado por semana.</p>
                     <p>O texto é curto. Em resumo:</p>
                     <ul>
@@ -172,7 +189,7 @@
                     </ul>
                     <p>Segundo o próprio MTE, as portarias para categorias com regimes especiais começam a sair a partir de 23 de novembro de 2026.</p>
 
-                    <h2>Como o divisor muda o custo da hora extra</h2>
+                    <h2 id="como-o-divisor-muda-o-custo-da-hora-extra">Como o divisor muda o custo da hora extra</h2>
                     <p>O divisor é o número pelo qual se divide o salário mensal para achar o valor da hora. Para a jornada de 44 horas, o mercado usa 220. Com 42 horas, passa a 210. Com 40, a 200. O salário do mês não muda, porque a emenda proíbe redução. Muda o valor de cada hora: 220 dividido por 210 dá um aumento de cerca de 4,8%; 220 dividido por 200, de 10%.</p>
                     <p>Veja um exemplo com salário de R$ 6.000 e 20 horas extras por mês, com o adicional mínimo de 50% previsto na Constituição:</p>
                     <div class="tabela-rolagem">
@@ -189,22 +206,22 @@
                     </div>
                     <p>A conta parece pequena por pessoa. Mas ela se soma de dois jeitos. Primeiro, a mesma operação passa a ter menos horas normais disponíveis, então tende a gerar mais horas extras. Segundo, cada uma dessas horas custa mais. O efeito também chega ao adicional noturno e a outras parcelas que usam o valor da hora como base.</p>
 
-                    <h2>Quem sente o divisor novo: o time de 44 horas, não o do escritório</h2>
+                    <h2 id="quem-sente-o-divisor-novo-o-time-de-44-horas-nao-o-do-escritorio">Quem sente o divisor novo: o time de 44 horas, não o do escritório</h2>
                     <p>Aqui está o ponto que quase ninguém está olhando. Para boa parte das startups, o time de escritório já trabalha 40 horas, de segunda a sexta. Para esse grupo, o divisor 200 não é novidade: o TST já aplicava 200 a quem trabalha 40 horas semanais (Súmula 431). E o parágrafo único do art. 5º garante que o divisor menor continua valendo.</p>
                     <p>Quem sente o divisor novo é o time contratado por 44 horas. Em tech, isso costuma ser a parte menos visível da empresa: suporte com turno no sábado, operação logística, atendimento, dark store, field sales, instalação em campo. Segundo o MTE, só nesse formato 5x2 com 44 horas há 21,7 milhões de trabalhadores, além dos 14,8 milhões na escala 6x1.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o orçamento de pessoal de 2027 precisa separar esses dois mundos. Quem projeta custo trabalhista olhando só para o time de produto e engenharia vai achar que o decreto não muda nada. A conta aparece na operação.</p>
 
-                    <h2>O que o decreto não disse sobre o time sênior</h2>
+                    <h2 id="o-que-o-decreto-nao-disse-sobre-o-time-senior">O que o decreto não disse sobre o time sênior</h2>
                     <p>No artigo anterior, mostrei que o art. 8º da emenda deixa fora do limite de jornada e do controle de ponto quem tem nível superior e ganha pelo menos duas vezes e meia o teto do INSS. Também listamos as dúvidas: o que entra na "remuneração", como fica quem não tem diploma, o que acontece quando a empresa mantém o ponto por hábito.</p>
                     <p>O decreto não trata de nada disso. Não define remuneração, não fala em diploma, não menciona controle de jornada nem cargos de confiança. As dúvidas seguem abertas. Pode haver portaria do MTE sobre isso, mas, por enquanto, ela não existe.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o silêncio não muda a recomendação. Até haver regra ou decisão da Justiça do Trabalho, enquadrar alguém na exceção contando bônus variável continua sendo apostar num ponto em aberto. O mais seguro é olhar só a parte fixa e habitual da remuneração.</p>
 
-                    <h2>O que foi anunciado e não está no texto</h2>
+                    <h2 id="o-que-foi-anunciado-e-nao-esta-no-texto">O que foi anunciado e não está no texto</h2>
                     <p>A cobertura oficial do anúncio, na Agência Gov, falou que o empregado pode trabalhar no segundo dia de folga, desde que a folga seja dada em outro dia do mesmo mês, com o dia trabalhado pago como hora extra. Essa regra não aparece no texto do decreto publicado no Planalto. O caminho mais provável é um ato do MTE, já que o art. 4º entrega ao ministro a disciplina do repouso semanal.</p>
                     <p>O decreto também não menciona a liminar do ministro Flávio Dino nas ADIs 8.041 e 8.042, que permite, sem norma coletiva, distribuir as 42 horas em cinco dias de até 8h24 sem pagar os 24 minutos como extra. Ela continua valendo até o plenário presencial do STF julgar, ainda sem data.</p>
                     <p class="opiniao"><strong>Na prática:</strong> escala montada com base em anúncio, entrevista ou liminar pode precisar ser refeita em semanas. Espere o texto do ato do MTE antes de redesenhar a folga do time.</p>
 
-                    <h2>O que revisar antes de 16 de dezembro de 2026</h2>
+                    <h2 id="o-que-revisar-antes-de-16-de-dezembro-de-2026">O que revisar antes de 16 de dezembro de 2026</h2>
                     <ul class="checklist">
                         <li>Mapeie quem está contratado por 44 horas hoje e recalcule o valor da hora com divisor 210 (dezembro de 2026) e 200 (dezembro de 2027).</li>
                         <li>Refaça a projeção de horas extras e adicional noturno de 2027 para a operação, não só para o time de escritório.</li>
@@ -213,7 +230,7 @@
                         <li>Não use o custo maior da hora como motivo para trocar CLT por PJ sem análise: o risco de <a href="/glossario#pejotizacao">pejotização</a> segue o mesmo (veja <a href="/pj-ou-clt">PJ ou CLT: quando cada contratação é segura</a>).</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O que é o Decreto 13.173/2026?</h3>
                     <p>É o decreto de 19 de novembro de 2026 que regulamenta a Emenda Constitucional 141/2026, a do fim da escala 6x1. Ele trata de turnos ininterruptos, 12x36, divisores do salário-hora e delega ao Ministério do Trabalho as regras de repouso semanal e regimes especiais.</p>
                     <h3>Qual é o novo divisor do salário-hora?</h3>
@@ -225,7 +242,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Planalto, <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm" target="_blank" rel="noopener noreferrer">Decreto nº 13.173, de 19 de novembro de 2026</a> (texto da norma; DOU de 19/11/2026, edição extra), 19/11/2026.</li>
                         <li>Ministério do Trabalho e Emprego, <a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-do-brasil-regulamenta-jornada-de-trabalho-na-escala-5x2" target="_blank" rel="noopener noreferrer">Governo do Brasil regulamenta jornada de trabalho na escala 5x2</a>, 19/11/2026.</li>
@@ -245,6 +262,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-stf-escala-5x2-regras-de-transicao" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.webp?v=82d2ffdb40" type="image/webp"><img src="/assets/capas/artigo-stf-escala-5x2-regras-de-transicao.png?v=2eaccd19ea" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Escala 5x2 no STF: as regras de transição que valem até dezembro de 2027</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-portaria-2184-horistas-escala-5x2" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/artigo-portaria-2184-horistas-escala-5x2.webp?v=fca56001cb" type="image/webp"><img src="/assets/capas/artigo-portaria-2184-horistas-escala-5x2.png?v=22b05899ba" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Portaria MTE 2.184/2026: o que muda para o horista e para as folgas na escala 5x2</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/escala-5x2" class="artigo-card" data-tema="Trabalhista e compliance">
+                    <picture><source srcset="/assets/capas/escala-5x2.webp?v=5804ade123" type="image/webp"><img src="/assets/capas/escala-5x2.png?v=c453c9dc5e" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">TRABALHISTA · GUIA</p>
+                        <h3 class="artigo-card-titulo">Escala 5x2 e fim da escala 6x1: o guia para empresas e startups</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>

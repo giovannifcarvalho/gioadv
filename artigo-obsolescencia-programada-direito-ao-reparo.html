@@ -18,11 +18,12 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <script src="/assets/head.js?v=32011f5990"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-garamond-latin-700-normal.woff2?v=21a0fc1c5c" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/lato-latin-400-normal.woff2?v=918b7dc3e2" crossorigin>
+    <link rel="stylesheet" href="/assets/fontes.css?v=00e6ba3cc3">
     <link rel="stylesheet" href="/assets/site.css?v=fd9bba8d96">
-    <link rel="stylesheet" href="/assets/tailwind.css?v=9909146041">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=48bc64f195">
+    <link rel="stylesheet" href="/assets/movimento.css?v=4016a449dd">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,9 +126,10 @@
     }
     </script>
     <!-- trilha-schema:fim -->
+    <script src="/assets/movimento.js?v=78caae9f28" defer></script>
 </head>
 <body class="bg-white text-gray-800" data-page="article" data-wa-message="Olá, Giovanni! Li no seu site o artigo sobre a lei da obsolescência programada e do direito ao reparo e gostaria de conversar sobre a minha empresa.">
-    <script src="/assets/site.js?v=cb26e86390"></script>
+    <script src="/assets/site.js?v=404eb088a6"></script>
 
     <main>
         <article class="py-20">
@@ -148,7 +150,7 @@
                     <img src="/assets/giovanni-avatar-96.webp?v=83cd3a3964" width="48" height="48" alt="" class="artigo-autor-foto">
                     <div>
                         <p class="artigo-autor-nome">Por <a href="/sobre">Giovanni de Carvalho</a> · Advogado · OAB/MG 243.837</p>
-                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-22">22 de dezembro de 2026</time></p>
+                        <p class="artigo-autor-data">Publicado em <time datetime="2026-12-22">22 de dezembro de 2026</time> · 8 min de leitura</p>
                     </div>
                 </div>
                 <!-- autor:fim -->
@@ -156,11 +158,26 @@
                 <picture><source srcset="/assets/capas/artigo-obsolescencia-programada-direito-ao-reparo.webp?v=f88eddb5c9" type="image/webp"><img src="/assets/capas/artigo-obsolescencia-programada-direito-ao-reparo.png?v=f440f731de" class="w-full h-auto object-cover rounded-lg my-8 shadow-md" alt="Capa em fundo verde com o título “A peça que o importador deve por cinco anos.” e a referência PL 805/2024 · Lei 8.078/1990" width="1200" height="600" fetchpriority="high"></picture>
 
                 <div class="article-content text-lg text-gray-800">
+                    <!-- sumario:inicio -->
+                    <details class="sumario">
+                        <summary>Neste artigo</summary>
+                        <ol>
+                            <li><a href="#o-que-o-pl-805-2024-sobre-obsolescencia-programada-muda">O que o PL 805/2024 sobre obsolescência programada muda</a></li>
+                            <li><a href="#quem-e-afetado-pelo-direito-ao-reparo">Quem é afetado pelo direito ao reparo?</a></li>
+                            <li><a href="#o-angulo-que-quase-ninguem-esta-olhando-a-fabrica-e-la-fora-a-obrigacao-e-aqui">O ângulo que quase ninguém está olhando: a fábrica é lá fora, a obrigação é aqui</a></li>
+                            <li><a href="#a-multa-de-r-50-mil-e-o-teto-do-risco">A multa de R$ 50 mil é o teto do risco?</a></li>
+                            <li><a href="#quando-a-lei-do-direito-ao-reparo-comeca-a-valer">Quando a lei do direito ao reparo começa a valer?</a></li>
+                            <li><a href="#o-que-revisar-na-sua-empresa">O que revisar na sua empresa</a></li>
+                            <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+                            <li><a href="#fontes">Fontes</a></li>
+                        </ol>
+                    </details>
+                    <!-- sumario:fim -->
                     <p>Em 21 de dezembro de 2026, a Câmara dos Deputados aprovou o PL 805/2024, que torna a obsolescência programada uma prática abusiva no Código de Defesa do Consumidor (CDC) e cria o direito ao reparo. O texto, que veio do Senado, segue para sanção. Fabricantes e importadores passam a ter de manter peças e ferramentas por pelo menos cinco anos e a dar acesso a informações e manuais também para oficinas independentes.</p>
 
                     <p>A manchete fala de celular. Mas o projeto vale para qualquer produto vendido ao consumidor. E quem mais precisa prestar atenção não é a grande fabricante de celular, que já tem rede de assistência. É a startup que importa um dispositivo de fábrica estrangeira, põe a própria marca e vende no Brasil. Pelo CDC, ela é a importadora. A obrigação cai nela.</p>
 
-                    <h2>O que o PL 805/2024 sobre obsolescência programada muda</h2>
+                    <h2 id="o-que-o-pl-805-2024-sobre-obsolescencia-programada-muda">O que o PL 805/2024 sobre obsolescência programada muda</h2>
                     <p>O projeto é do senador Ciro Nogueira (PP-PI). Foi aprovado em caráter terminativo na Comissão de Transparência, Fiscalização e Controle do Senado em 4 de novembro de 2026 e chegou à Câmara em 19 de novembro. Lá, teve urgência e foi aprovado em Plenário com parecer do relator, deputado Julio Arcoverde (PP-PI). Pelo que a Agência Câmara descreveu, os pontos centrais são estes:</p>
                     <div class="tabela-rolagem"><table><thead><tr><th>Tema</th><th>Texto aprovado</th></tr></thead><tbody>
                         <tr><td>Prática abusiva</td><td>Reduzir artificialmente a durabilidade ou o ciclo de vida do produto ou de seus componentes. Também reduzir funcionalidades ou disparar alertas de erro ou de incompatibilidade que impeçam o reparo com peça de mercado secundário ou usada.</td></tr>
@@ -173,7 +190,7 @@
                     </tbody></table></div>
                     <p>Hoje, o art. 32 do CDC já obriga fabricantes e importadores a ofertar peças enquanto fabricam ou importam o produto. Depois disso, "por período razoável de tempo, na forma da lei". O projeto troca a expressão vaga por um número.</p>
 
-                    <h2>Quem é afetado pelo direito ao reparo?</h2>
+                    <h2 id="quem-e-afetado-pelo-direito-ao-reparo">Quem é afetado pelo direito ao reparo?</h2>
                     <p>A obrigação recai sobre fabricante, produtor, construtor, nacional ou estrangeiro, e importador. É a mesma lista do art. 12 do CDC, que já responde sem culpa por defeito do produto. No ecossistema de tecnologia, isso alcança:</p>
                     <ul>
                         <li>startups de hardware e IoT: fechaduras, sensores, câmeras, rastreadores, wearables;</li>
@@ -183,7 +200,7 @@
                     </ul>
                     <p>O lojista e o marketplace, em regra, não são os obrigados diretos. Mas o art. 13 do CDC faz o comerciante responder quando o importador não pode ser identificado ou o produto não traz identificação clara de quem o fez ou importou. Para quem vende produto estrangeiro sem importador formal no Brasil, a distância entre "não é comigo" e "é comigo" é pequena. O papel de cada um na venda de produto on-line também aparece no artigo sobre a <a href="/artigo-inmetro-portaria-713-marketplaces">Portaria 713 do Inmetro e os marketplaces</a>.</p>
 
-                    <h2>O ângulo que quase ninguém está olhando: a fábrica é lá fora, a obrigação é aqui</h2>
+                    <h2 id="o-angulo-que-quase-ninguem-esta-olhando-a-fabrica-e-la-fora-a-obrigacao-e-aqui">O ângulo que quase ninguém está olhando: a fábrica é lá fora, a obrigação é aqui</h2>
                     <p>A startup que vende dispositivo com marca própria quase nunca fabrica. Ela compra de um fabricante estrangeiro, em contrato de white label ou OEM, e importa. O contrato costuma tratar de preço, lote mínimo e defeito. Raramente fala de peça de reposição por cinco anos depois de o modelo sair de linha, de acesso a esquema elétrico ou de manual de reparo que possa ser entregue a terceiros.</p>
                     <p>Com o projeto, essas três coisas viram obrigação da importadora brasileira perante o consumidor. Se o fabricante descontinuar o modelo, mudar de fornecedor de componente ou simplesmente parar de responder, a conta fica aqui. E o relógio corre da inserção do produto no mercado. O que entrou no varejo em 2027 precisa de peça até 2032, mesmo que a startup já tenha lançado três versões depois.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o ponto mais caro do projeto não é a multa. É o estoque e o contrato. Peça por cinco anos significa comprar e guardar componente, ou ter cláusula que obrigue o fabricante a fornecer, com preço e prazo. Quem não negociar isso agora vai descobrir o problema na primeira reclamação, quando já não há poder de barganha.</p>
@@ -191,13 +208,13 @@
                     <p><strong>A obrigação sobrevive ao produto e, às vezes, à empresa.</strong> A startup que descontinua uma linha ou pivota para software continua com o passivo de peças dos produtos já vendidos. Em uma aquisição, isso precisa aparecer na <a href="/glossario#due-diligence">due diligence</a>. E quem está fechando a empresa precisa incluir isso no plano de encerramento, do mesmo jeito que precisa decidir o destino dos dados, tema do artigo sobre <a href="/artigo-venda-de-dados-startup-que-fecha">a startup que fecha</a>.</p>
                     <p class="opiniao"><strong>Minha leitura:</strong> o texto aprovado não fixa prazo mínimo de atualização de software, e a imprensa especializada informa que a emenda que incluía o fim do suporte de software na definição de obsolescência caiu. Isso não deixa o dispositivo conectado fora de risco. Um aparelho que para de funcionar porque a empresa desligou o servidor continua sujeito às regras gerais de vício do produto (CDC, art. 18) e à vedação de vantagem manifestamente excessiva (art. 39, V). Projetar o produto para continuar útil sem a nuvem é a forma mais barata de não depender dessa discussão.</p>
 
-                    <h2>A multa de R$ 50 mil é o teto do risco?</h2>
+                    <h2 id="a-multa-de-r-50-mil-e-o-teto-do-risco">A multa de R$ 50 mil é o teto do risco?</h2>
                     <p>Não. A multa específica do projeto caiu de R$ 50 milhões para R$ 50 mil, e isso foi lido como esvaziamento. Mas o CDC já tem sanções administrativas próprias (art. 56), e a multa do art. 57 é graduada pela gravidade da infração, pela vantagem obtida e pela condição econômica do fornecedor, entre 200 e 3 milhões de Ufir. Some a isso a responsabilidade civil e as ações coletivas. O valor do projeto é só uma camada.</p>
 
-                    <h2>Quando a lei do direito ao reparo começa a valer?</h2>
+                    <h2 id="quando-a-lei-do-direito-ao-reparo-comeca-a-valer">Quando a lei do direito ao reparo começa a valer?</h2>
                     <p>O presidente tem 15 dias úteis, contados do recebimento do texto, para sancionar ou vetar, no todo ou em parte (Constituição, art. 66, § 1º). Segundo a imprensa, o texto prevê vigência 180 dias depois da publicação. Se for sancionado assim, a regra vale a partir do segundo semestre de 2027: pouco tempo para renegociar contrato com fábrica no exterior e formar estoque.</p>
 
-                    <h2>O que revisar na sua empresa</h2>
+                    <h2 id="o-que-revisar-na-sua-empresa">O que revisar na sua empresa</h2>
                     <ul class="checklist">
                         <li>Liste os produtos que a empresa fabrica ou importa e vende ao consumidor, com a data em que cada modelo entrou no mercado. É desse dia que conta o prazo de cinco anos.</li>
                         <li>Revise o contrato com o fabricante estrangeiro: fornecimento de peças por pelo menos cinco anos depois do fim do modelo, preço, prazo de entrega, acesso a manuais e esquemas que possam ser repassados a oficinas.</li>
@@ -206,7 +223,7 @@
                         <li>Inclua o passivo de peças e reparo no plano de descontinuação de produto e na due diligence de qualquer venda ou fusão.</li>
                     </ul>
 
-                    <h2>Perguntas frequentes</h2>
+                    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
                     <h3>O PL 805/2024 já é lei?</h3>
                     <p>Não. Foi aprovado pela Câmara em 21 de dezembro de 2026 e seguiu para sanção. O presidente pode sancionar, vetar partes ou vetar tudo. Segundo a imprensa, o texto prevê vigência 180 dias após a publicação.</p>
                     <h3>A obsolescência programada vale só para celular?</h3>
@@ -218,7 +235,7 @@
 
                     <p class="nota"><strong>Nota informativa:</strong> este artigo tem caráter exclusivamente informativo e educativo, não constitui consultoria jurídica nem trata de caso concreto, e não sugere qualquer resultado. Os trechos marcados como "Minha leitura" são opinião do autor. Confira sempre o texto oficial das normas citadas.</p>
 
-                    <h2>Fontes</h2>
+                    <h2 id="fontes">Fontes</h2>
                     <ul class="fontes">
                         <li>Agência Câmara, <a href="https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos" target="_blank" rel="noopener noreferrer">Câmara aprova projeto que considera abusiva a conduta do fabricante de limitar a vida útil de produtos</a>, 21/12/2026.</li>
                         <li>Agência Câmara, <a href="https://www.camara.leg.br/noticias/1331912-aprovada-urgencia-para-projeto-que-proibe-a-reducao-proposital-da-vida-util-dos-produtos" target="_blank" rel="noopener noreferrer">Aprovada urgência para projeto que proíbe a redução proposital da vida útil dos produtos</a>, 21/12/2026.</li>
@@ -239,6 +256,37 @@
                         <p class="artigo-cta-autor">Giovanni de Carvalho · Advogado · OAB/MG 243.837</p>
                     </div>
                 </aside>
+                <!-- relacionados:inicio -->
+                <section class="relacionados" aria-labelledby="leia-tambem">
+                    <h2 id="leia-tambem">Leia também</h2>
+                    <div>
+                <a href="/artigo-caso-roblox-promessa-de-seguranca" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-caso-roblox-promessa-de-seguranca.webp?v=bba16b2506" type="image/webp"><img src="/assets/capas/artigo-caso-roblox-promessa-de-seguranca.png?v=8efc2d95a6" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO DO CONSUMIDOR · ANÁLISE DE CASO</p>
+                        <h3 class="artigo-card-titulo">Caso Roblox: a promessa de segurança que vira obrigação</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-lei-mt-teste-gratis-cobranca-automatica" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-lei-mt-teste-gratis-cobranca-automatica.webp?v=10bd635857" type="image/webp"><img src="/assets/capas/artigo-lei-mt-teste-gratis-cobranca-automatica.png?v=b361ae556d" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">DIREITO DO CONSUMIDOR · STARTUPS E TECNOLOGIA</p>
+                        <h3 class="artigo-card-titulo">Teste grátis e cobrança automática: a lei de Mato Grosso que pode mudar o checkout do seu SaaS</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                <a href="/artigo-circuit-breaker-eleicao-contratos-cambio" class="artigo-card" data-tema="Contratos">
+                    <picture><source srcset="/assets/capas/artigo-circuit-breaker-eleicao-contratos-cambio.webp?v=159c01d9ca" type="image/webp"><img src="/assets/capas/artigo-circuit-breaker-eleicao-contratos-cambio.png?v=80fc39ccc1" width="1200" height="600" loading="lazy" alt="" class="artigo-card-img"></picture>
+                    <div class="artigo-card-corpo">
+                        <p class="artigo-card-categoria">CONTRATOS · ANÁLISE</p>
+                        <h3 class="artigo-card-titulo">Circuit breaker na B3: o que a volatilidade pós-eleição muda nos seus contratos</h3>
+                        <span class="artigo-card-ler">Ler artigo <span aria-hidden="true">&rarr;</span></span>
+                    </div>
+                </a>
+                    </div>
+                </section>
+                <!-- relacionados:fim -->
                 <div class="mt-12 border-t pt-8">
                     <a href="/blog" class="font-bold text-brand-gold hover:underline">&larr; Voltar para todos os artigos</a>
                 </div>
