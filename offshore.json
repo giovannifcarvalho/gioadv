@@ -1,0 +1,66 @@
+{
+  "_instrucoes": "Conteúdo do diagnóstico Preciso de uma offshore? (preciso-de-offshore.html). Pode editar os textos aqui sem mexer no código. Não mude os campos id, v e pontos sem rever as regras em assets/offshore.js.",
+  "perguntas": [
+    { "id": "objetivo", "area": "Objetivo", "pergunta": "Qual é o principal motivo para ter uma empresa fora do Brasil?",
+      "opcoes": [
+        { "v": "investidor", "texto": "Receber investimento de fora" },
+        { "v": "operar", "texto": "Vender, contratar ou operar em outro país" },
+        { "v": "pi", "texto": "Guardar ou licenciar marca e software" },
+        { "v": "patrimonio", "texto": "Organizar patrimônio ou sucessão" },
+        { "v": "dolar", "texto": "Só receber pagamentos em dólar" },
+        { "v": "imposto", "texto": "Pagar menos imposto" }
+      ] },
+    { "id": "existente", "area": "Situação atual", "pergunta": "Você ou a sua empresa já tem LLC ou offshore?",
+      "opcoes": [
+        { "v": "nao", "texto": "Não" },
+        { "v": "emdia", "texto": "Sim, e está declarada e em dia" },
+        { "v": "duvida", "texto": "Sim, mas não tenho certeza de que está tudo certo" }
+      ] },
+    { "id": "concreto", "area": "Necessidade", "pergunta": "Alguém ou algo já exige essa empresa hoje?",
+      "opcoes": [
+        { "v": "sim", "pontos": 2, "texto": "Sim: proposta, contrato ou ativo que depende dela" },
+        { "v": "conversa", "pontos": 1, "texto": "Há conversas, mas nada formal" },
+        { "v": "nao", "pontos": 0, "texto": "Não, estou me antecipando" }
+      ] },
+    { "id": "presenca", "area": "Necessidade", "pergunta": "O que a empresa já tem, ou terá em até 12 meses, fora do Brasil?",
+      "opcoes": [
+        { "v": "operacao", "pontos": 2, "texto": "Equipe, sócios, operação ou patrimônio relevante" },
+        { "v": "clientes", "pontos": 1, "texto": "Só clientes ou recebimentos" },
+        { "v": "nada", "pontos": 0, "texto": "Nada por enquanto" }
+      ] },
+    { "id": "custo", "area": "Manutenção", "pergunta": "Há orçamento para manter a empresa todo ano, com taxas, agente registrado e contador nos dois países?",
+      "opcoes": [
+        { "v": "sim", "pontos": 2, "texto": "Sim, já está na conta" },
+        { "v": "aperta", "pontos": 1, "texto": "Dá, mas pesa" },
+        { "v": "nao", "pontos": 0, "texto": "Não, ou nunca calculei" }
+      ] },
+    { "id": "brasil", "area": "Lado brasileiro", "pergunta": "Você sabe como essa empresa seria declarada e tributada no Brasil?",
+      "opcoes": [
+        { "v": "sim", "texto": "Sim, com contador ou advogado" },
+        { "v": "parcial", "texto": "Mais ou menos" },
+        { "v": "nao", "texto": "Não" }
+      ] }
+  ],
+  "resultados": {
+    "sim": { "faixa": "ok", "selo": "Há motivo", "titulo": "Uma estrutura no exterior parece ter motivo.", "texto": "Suas respostas mostram uma necessidade concreta e condição de manter a empresa. O próximo passo é escolher jurisdição e tipo de empresa junto com o efeito no Brasil." },
+    "depende": { "faixa": "atencao", "selo": "Ainda depende", "titulo": "Talvez, mas ainda não.", "texto": "Existe um motivo possível, só que falta algo para ele justificar o custo. Prepare o terreno e volte à decisão quando a necessidade ficar concreta." },
+    "nao": { "faixa": "na", "selo": "Provavelmente não", "titulo": "Pelas suas respostas, você provavelmente não precisa de uma offshore agora.", "texto": "Abrir sem necessidade cria taxas, declarações e risco de multa sem resolver um problema real." },
+    "revisar": { "faixa": "risco", "selo": "Revisar primeiro", "titulo": "Antes de abrir outra empresa, revise a que já existe.", "texto": "Dúvida sobre declaração ou imposto é o ponto mais urgente. Uma pendência antiga pode atrapalhar uma rodada, uma venda ou o Imposto de Renda." },
+    "manter": { "faixa": "atencao", "selo": "Conferir se ainda serve", "titulo": "A empresa já existe. A pergunta é se ela ainda serve.", "texto": "As regras brasileiras mudaram em 2024 e em 2026. Confira se a estrutura atual atende ao objetivo antes de criar outra ou de encerrar esta." }
+  },
+  "objetivos": {
+    "investidor": { "titulo": "Investimento de fora", "texto": "Fundos costumam indicar a estrutura que aceitam. Delaware e Cayman são as mais citadas. Sem investidor definido, mudar a sede cedo demais pode custar uma segunda mudança." },
+    "operar": { "titulo": "Operação em outro país", "texto": "Em geral, a empresa deve ficar onde estão os clientes, a equipe ou o contrato. Estados Unidos, Uruguai e Emirados são exemplos comuns, conforme a região." },
+    "pi": { "titulo": "Marca e software", "texto": "Transferir marca ou código para fora tem efeito tributário e precisa de contrato. Royalties contam como renda passiva, o que pode levar a imposto anual no Brasil." },
+    "patrimonio": { "titulo": "Patrimônio e sucessão", "texto": "BVI, Cayman e Estados Unidos costumam aparecer aqui. A conta depende do valor investido, dos herdeiros e do custo de manter a estrutura." },
+    "dolar": { "titulo": "Receber em dólar", "texto": "A empresa brasileira pode exportar serviços, faturar em moeda estrangeira e manter essa receita no exterior, pela Lei 14.286/2021. Só isso raramente justifica outra empresa." },
+    "imposto": { "titulo": "Pagar menos imposto", "texto": "Desde 2024, o lucro de muitas empresas controladas no exterior por pessoa física paga 15% no Brasil todo ano, mesmo sem distribuição. Imposto, sozinho, é um motivo fraco." }
+  },
+  "antes": {
+    "brasil": { "titulo": "Lado brasileiro em aberto", "texto": "Descubra antes como a empresa entra no Imposto de Renda, se o lucro será tributado todo ano e se haverá declaração ao Banco Central." },
+    "custo": { "titulo": "Custo anual sem dono", "texto": "Some taxa do governo, agente registrado, contador e declarações nos dois países. A abertura é a parte barata." },
+    "concreto": { "titulo": "Necessidade ainda não formalizada", "texto": "Espere a proposta, o contrato ou a exigência por escrito. É ela que define país e tipo de empresa." },
+    "socios": { "titulo": "Regras entre os sócios", "texto": "Contrato social, acordo de sócios e titularidade de marca e código precisam estar em ordem antes de colocar uma empresa por cima." },
+    "documentos": { "titulo": "Documentos para separar", "texto": "Reúna contrato social da empresa estrangeira, extratos, Imposto de Renda dos últimos anos e declarações entregues lá fora." }
+  }
+}

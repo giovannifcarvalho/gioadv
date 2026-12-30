@@ -19,7 +19,7 @@ os.chdir(RAIZ)
 # Páginas que não entram no sitemap (além das marcadas com noindex)
 FORA_DO_SITEMAP = {'artigo-modelo.html', '404.html'}
 # Ordem de importância no sitemap (o restante vem depois)
-PRIMEIRAS = ['index.html', 'servicos.html', 'raio-x.html', 'glossario.html', 'sobre.html', 'blog.html']
+PRIMEIRAS = ['index.html', 'servicos.html', 'raio-x.html', 'preciso-de-offshore.html', 'glossario.html', 'sobre.html', 'blog.html']
 # O que não faz parte do site publicado (não entra na impressão digital)
 FORA_DA_PUBLICACAO = {'.git', 'node_modules', '.github', 'scripts', 'package.json', 'package-lock.json',
                       'tailwind.config.js', '.gitignore', 'versao.json'}
