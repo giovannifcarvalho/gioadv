@@ -1,5 +1,13 @@
 [
   {
+    "title": "Reforma tributária: o guia da CBS e do IBS para startups e empresas de tecnologia",
+    "category": "TRIBUTÁRIO · GUIA",
+    "tema": "Tributário",
+    "date": "2027-01-01",
+    "image": "/assets/capas/reforma-tributaria.png",
+    "link": "/reforma-tributaria"
+  },
+  {
     "title": "Lei 15.622/2026: o que os 25 anos de proteção de cultivares mudam para agtechs",
     "category": "PROPRIEDADE INTELECTUAL · AGTECH",
     "tema": "Propriedade intelectual",
@@ -45,7 +53,8 @@
     "tema": "Tributário",
     "date": "2026-12-26",
     "image": "/assets/capas/artigo-cbs-ibs-adiadas-para-marco.png",
-    "link": "/artigo-cbs-ibs-adiadas-para-marco"
+    "link": "/artigo-cbs-ibs-adiadas-para-marco",
+    "guia": "/reforma-tributaria"
   },
   {
     "title": "Licença-paternidade de 10 dias em 2027: o que o Decreto 13.213 muda para a startup",
@@ -126,7 +135,8 @@
     "tema": "Tributário",
     "date": "2026-12-15",
     "image": "/assets/capas/artigo-ato-conjunto-12-nota-fiscal-cbs-ibs.png",
-    "link": "/artigo-ato-conjunto-12-nota-fiscal-cbs-ibs"
+    "link": "/artigo-ato-conjunto-12-nota-fiscal-cbs-ibs",
+    "guia": "/reforma-tributaria"
   },
   {
     "title": "HubMG Gov: o que a startup precisa resolver antes de levar uma solução ao Governo de Minas",
@@ -326,7 +336,8 @@
     "date": "2026-10-08",
     "atualizado": "2026-10-17",
     "image": "/assets/capas/artigo-split-payment-reforma-tributaria.png",
-    "link": "/artigo-split-payment-reforma-tributaria"
+    "link": "/artigo-split-payment-reforma-tributaria",
+    "guia": "/reforma-tributaria"
   },
   {
     "title": "A Pressão dos Juros Altos e a Recuperação Extrajudicial: Casas Bahia, Chilli Beans e Habib’s",
